@@ -161,8 +161,17 @@ def build_steps(seeds: tuple[int, ...]) -> tuple[list[Step], list[Step]]:
 
 
 # --------------------------------------------------------------------------- #
-def resolve_deadline(spec: str) -> datetime:
-    hour, minute = (int(x) for x in spec.split(":"))
+NO_DEADLINE_TOKENS = {"none", "off", "no", "0", "-", ""}
+
+
+def resolve_deadline(spec: str) -> datetime | None:
+    """Return the deadline instant, or None when the queue must run until stopped."""
+    token = (spec or "").strip().lower()
+    if token in NO_DEADLINE_TOKENS:
+        return None
+    hour, minute = (int(x) for x in token.split(":"))
+    if not (0 <= hour <= 23 and 0 <= minute <= 59):
+        raise ValueError(spec)
     now = datetime.now()
     deadline = now.replace(hour=hour, minute=minute, second=0, microsecond=0)
     if deadline <= now:
@@ -189,7 +198,7 @@ def epoch_status(seed: int | None) -> str:
 
 
 class Supervisor:
-    def __init__(self, deadline: datetime, parallel: int) -> None:
+    def __init__(self, deadline: datetime | None, parallel: int) -> None:
         self.deadline = deadline
         self.parallel = parallel
         self.active: dict[subprocess.Popen, Step] = {}
@@ -199,7 +208,7 @@ class Supervisor:
 
     # -- deadline / process helpers ---------------------------------------
     def expired(self) -> bool:
-        return datetime.now() >= self.deadline
+        return False if self.deadline is None else datetime.now() >= self.deadline
 
     def start(self, step: Step) -> None:
         log = ROOT / "logs" / f"run_until_11pm.{step.label.replace(' ', '_')}.log"
@@ -224,9 +233,13 @@ class Supervisor:
         if time.time() - self.last_report < 60:
             return
         self.last_report = time.time()
-        left = (self.deadline - datetime.now()).total_seconds() / 3600
+        left = (
+            "no deadline (runs until you stop it)"
+            if self.deadline is None
+            else f"{(self.deadline - datetime.now()).total_seconds() / 3600:.2f} h left"
+        )
         parts = [f"{step.label} {epoch_status(step.seed)}" for step in self.active.values()]
-        print(f"  ...   {' | '.join(parts)} | {left:.2f} h left", flush=True)
+        print(f"  ...   {' | '.join(parts)} | {left}", flush=True)
 
     # -- phases -----------------------------------------------------------
     def run_trains(self, trains: list[Step]) -> None:
@@ -293,7 +306,11 @@ class Supervisor:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description="item-G queue with a wall-clock deadline")
-    ap.add_argument("--deadline", default="23:00", help="local HH:MM at which all compute stops")
+    ap.add_argument(
+        "--deadline",
+        default="23:00",
+        help="local HH:MM at which all compute stops; 'none' runs until you stop it",
+    )
     ap.add_argument("--seeds", nargs="*", type=int, default=list(DEFAULT_SEEDS))
     ap.add_argument(
         "--parallel",
@@ -315,8 +332,11 @@ def main() -> int:
         print(f"invalid --deadline {args.deadline!r}: expected HH:MM in 00:00..23:59", flush=True)
         return 2
 
-    remaining = (deadline - datetime.now()).total_seconds() / 3600
-    print(f"deadline : {deadline:%Y-%m-%d %H:%M} local ({remaining:.1f} h from now)", flush=True)
+    if deadline is None:
+        print("deadline : none - runs until you stop it (shutdown is safe: every stage resumes)", flush=True)
+    else:
+        remaining = (deadline - datetime.now()).total_seconds() / 3600
+        print(f"deadline : {deadline:%Y-%m-%d %H:%M} local ({remaining:.1f} h from now)", flush=True)
     print(f"seeds    : {', '.join(map(str, seeds))} | parallel trainings: {args.parallel}", flush=True)
     print("resumable: training -> checkpoint_last.pt; eval/aggregate -> skip-if-present", flush=True)
 
