@@ -1,0 +1,14 @@
+{
+  "run_name": "tamnet_clean_s43+iaug+pnorm",
+  "finished_at": "2026-11-29T05:24:06+00:00",
+  "duration_s": 613.2,
+  "best_val_f1_weighted": 0.9438365935864508,
+  "best_epoch": 28,
+  "epochs_run": 30,
+  "checkpoint": "results/phase3/runs/tamnet_clean_s43+iaug+pnorm/best.pt",
+  "git": {
+    "commit": "a6fe198",
+    "dirty": true
+  },
+  "seed": 43
+}

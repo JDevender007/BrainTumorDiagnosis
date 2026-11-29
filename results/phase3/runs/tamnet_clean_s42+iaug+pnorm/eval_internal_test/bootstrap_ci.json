@@ -1,0 +1,60 @@
+{
+  "kind": "phase3_bootstrap_ci",
+  "run": "tamnet_clean_s42+iaug+pnorm",
+  "n": 1672,
+  "splits": 1000,
+  "method": "percentile bootstrap over test images (i.i.d. resampling)",
+  "caveat": "resamples test images, not patients; splits are image-level (see Phase 1)",
+  "created_at": "2026-11-29T05:37:26+00:00",
+  "accuracy": {
+    "point": 0.9324162679425837,
+    "ci95_low": 0.9204395933014353,
+    "ci95_high": 0.94377990430622,
+    "boot_mean": 0.932254784688995,
+    "boot_std": 0.006193653030387979
+  },
+  "macro_f1": {
+    "point": 0.932408497269384,
+    "ci95_low": 0.9198844317925869,
+    "ci95_high": 0.9441750730560549,
+    "boot_mean": 0.9321929549143358,
+    "boot_std": 0.00618096691900044
+  },
+  "weighted_f1": {
+    "point": 0.9329104169082935,
+    "ci95_low": 0.9208165840695872,
+    "ci95_high": 0.944045944648276,
+    "boot_mean": 0.9327435092458408,
+    "boot_std": 0.006122115118084389
+  },
+  "mcc": {
+    "point": 0.9091500725404142,
+    "ci95_low": 0.8926392310787263,
+    "ci95_high": 0.924405261601941,
+    "boot_mean": 0.9089214572925755,
+    "boot_std": 0.008312309877467068
+  },
+  "per_class": {
+    "Glioma": {
+      "support": 543,
+      "roc_auc": 0.9858102233597098,
+      "pr_auc": 0.9705384424965632
+    },
+    "Meningioma": {
+      "support": 393,
+      "roc_auc": 0.9680909266343976,
+      "pr_auc": 0.9212189710249163
+    },
+    "Pituitary": {
+      "support": 386,
+      "roc_auc": 0.9956979911199928,
+      "pr_auc": 0.991850307978196
+    },
+    "No Tumor": {
+      "support": 350,
+      "roc_auc": 0.9824335422519991,
+      "pr_auc": 0.9158115875245683
+    }
+  },
+  "source": "results/phase3/runs/tamnet_clean_s42+iaug+pnorm/eval_internal_test/predictions.csv"
+}

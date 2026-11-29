@@ -309,3 +309,43 @@ from the body text.
    reproduction entry points above; `run_all.ps1 -Stages check` runs the QA
    gate, `run_all.ps1` with no arguments runs the whole pipeline in the
    documented order.
+
+---
+
+## Item G retrain - PROVISIONAL (2 of 5 seeds, 2026-11-29)
+
+New training experiment (not a re-measurement): intensity augmentation +
+per-image normalization, protocol `clean`, 30 epochs, batch 8, seeds 42-46,
+run names `tamnet_clean_s<seed>+iaug+pnorm`. Pipeline commits `37e0baa`,
+`a6fe198`, `63b8527`, `ce19ade`, `1a9f917`. TEST is evaluated once per final
+config; `results/phase3/bootstrap_ci.json` (published global) was backed up
+and restored byte-identically (sha256 `2B6C2DA5...`) after generating per-run
+CIs, so no published artifact was altered.
+
+| Run | Epochs | Best val F1 | TEST acc | TEST macro-F1 | 95% CI (acc) |
+|---|---|---|---|---|---|
+| s42 | 30/30 | 0.9528 @ 27 | 0.9324 | 0.9324 | 0.9204 - 0.9438 |
+| s43 | 30/30 | 0.9438 @ 28 | 0.9432 | 0.9435 | 0.9324 - 0.9539 |
+| s44 | 17/30 (checkpointed) | - | - | - | - |
+| s45 | 1/30 (checkpointed) | - | - | - | - |
+| s46 | not started | - | - | - | - |
+
+Matched-seed comparison against the clean runs (same seed, same test set,
+only preprocessing differs):
+
+| Seed | clean acc | iaug+pnorm acc | delta |
+|---|---|---|---|
+| 42 | 0.9270 | 0.9324 | +0.0054 |
+| 43 | 0.9300 | 0.9432 | +0.0132 |
+
+Mean delta **+0.0093**. Both deltas are positive, but this is **not a result**:
+n = 2, and s42/s43 are the two weakest clean seeds (0.9270 and 0.9300 against
+the 0.9360 five-seed mean), so regression to the mean explains part of the
+gain. No claim is made and no paper text changed - the paper makes no
+augmentation claim, so item G cannot contradict it either way.
+
+Not written yet, by design: `results/phase3/intensity_aug_retrain_summary.json`
+and `results/phase3/robustness_iaug.json`. Both must be produced from all five
+seeds; a two-seed file would look final and would not be. Remaining work is
+72 epochs, roughly 4 h at the measured 2-wide rate (~200 s/epoch aggregate),
+and every stage resumes from `checkpoint_last.pt`.

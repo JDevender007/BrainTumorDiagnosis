@@ -1,0 +1,84 @@
+{
+  "n": 1672,
+  "accuracy": 0.9431818181818182,
+  "macro_f1": 0.9435044418402506,
+  "weighted_f1": 0.9433888599992649,
+  "per_class": {
+    "Glioma": {
+      "precision": 0.9551401869158879,
+      "recall": 0.9410681399631676,
+      "f1": 0.948051948051948,
+      "support": 543
+    },
+    "Meningioma": {
+      "precision": 0.8897058823529411,
+      "recall": 0.9236641221374046,
+      "f1": 0.9063670411985019,
+      "support": 393
+    },
+    "Pituitary": {
+      "precision": 0.9682539682539683,
+      "recall": 0.9481865284974094,
+      "f1": 0.9581151832460733,
+      "support": 386
+    },
+    "No Tumor": {
+      "precision": 0.9601139601139601,
+      "recall": 0.9628571428571429,
+      "f1": 0.9614835948644793,
+      "support": 350
+    }
+  },
+  "confusion_matrix": [
+    [
+      511,
+      27,
+      1,
+      4
+    ],
+    [
+      19,
+      363,
+      6,
+      5
+    ],
+    [
+      1,
+      14,
+      366,
+      5
+    ],
+    [
+      4,
+      4,
+      5,
+      337
+    ]
+  ],
+  "confusion_matrix_order": [
+    "Glioma",
+    "Meningioma",
+    "Pituitary",
+    "No Tumor"
+  ],
+  "checkpoint_best_epoch": 28,
+  "checkpoint_val_f1": 0.9438365935864508,
+  "provenance": {
+    "evaluated_at": "2026-11-29T05:26:05+00:00",
+    "run_name": "tamnet_clean_s43+iaug+pnorm",
+    "run_git": {
+      "commit": "a6fe198",
+      "dirty": true
+    },
+    "seed": 43,
+    "checkpoint": "results\\phase3\\runs\\tamnet_clean_s43+iaug+pnorm\\best.pt",
+    "checkpoint_sha256": "6a87a70c35b3ecac93e0a61f868fb398e78c1b2fc90eb80aec316c7f7d80f023",
+    "run_config_sha256": "1d58d80a16f79a512ca7594b44884e8544b4fd6087808c4e872ee3da95b0753c",
+    "evaluator": "scripts/phase3_evaluate.py",
+    "dataset": "internal",
+    "split": "test",
+    "manifest": "results\\phase3\\split_manifest_clean.json",
+    "manifest_sha256": "205c8e6f851070e56be42caad05c1613371a69c3f6b19f19e802ff643e939af6",
+    "dedup_applied": false
+  }
+}

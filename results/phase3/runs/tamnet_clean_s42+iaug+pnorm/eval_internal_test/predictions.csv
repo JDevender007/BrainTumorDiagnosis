@@ -1,0 +1,1673 @@
+path,y_true,y_pred,p_Glioma,p_Meningioma,p_Pituitary,p_No_Tumor
+data/raw/classification/Train/glioma/G_675_BR_.jpg,0,0,0.925355,0.025431,0.023493,0.025722
+data/raw/classification/Train/glioma/G_706_DA_.jpg,0,0,0.915973,0.028239,0.022773,0.033015
+data/raw/classification/Train/glioma/G_709.jpg,0,1,0.043909,0.856797,0.060821,0.038473
+data/raw/classification/Train/glioma/G_709_BR_.jpg,0,1,0.044642,0.855523,0.065922,0.033914
+data/raw/classification/Train/glioma/G_709_DA_.jpg,0,1,0.224367,0.683852,0.059695,0.032086
+data/raw/classification/Train/glioma/G_709_RO_.jpg,0,0,0.527168,0.384666,0.053707,0.034459
+data/raw/classification/Train/glioma/G_709_SP_.jpg,0,1,0.045165,0.676980,0.250429,0.027426
+data/raw/classification/Train/glioma/G_710.jpg,0,0,0.942940,0.019777,0.015524,0.021759
+data/raw/classification/Train/glioma/G_710_BR_.jpg,0,0,0.946612,0.018853,0.014254,0.020280
+data/raw/classification/Train/glioma/G_710_RO_.jpg,0,0,0.936840,0.020599,0.017075,0.025486
+data/raw/classification/Train/glioma/G_710_SP_.jpg,0,0,0.782406,0.164256,0.032285,0.021052
+data/raw/classification/Train/glioma/G_711_HF_.jpg,0,0,0.920090,0.026205,0.022517,0.031188
+data/raw/classification/Train/glioma/G_712.jpg,0,0,0.597960,0.312783,0.050496,0.038761
+data/raw/classification/Train/glioma/G_712_BR_.jpg,0,1,0.178591,0.678919,0.082127,0.060362
+data/raw/classification/Train/glioma/G_712_DA_.jpg,0,0,0.487977,0.382706,0.080512,0.048805
+data/raw/classification/Train/glioma/G_712_RO_.jpg,0,0,0.914352,0.026372,0.024098,0.035178
+data/raw/classification/Train/glioma/G_712_SP_.jpg,0,1,0.338468,0.549986,0.065797,0.045748
+data/raw/classification/Train/glioma/G_712_VF_.jpg,0,1,0.203481,0.538603,0.103630,0.154287
+data/raw/classification/Train/glioma/G_713.jpg,0,0,0.932422,0.023788,0.019121,0.024670
+data/raw/classification/Train/glioma/G_713_BR_.jpg,0,0,0.933647,0.023165,0.018689,0.024499
+data/raw/classification/Train/glioma/G_713_SP_.jpg,0,0,0.924227,0.026283,0.022838,0.026652
+data/raw/classification/Train/glioma/G_713_VF_.jpg,0,0,0.937879,0.018972,0.017919,0.025230
+data/raw/classification/Train/glioma/G_714.jpg,0,0,0.929369,0.024346,0.020857,0.025428
+data/raw/classification/Train/glioma/G_714_BR_.jpg,0,0,0.929396,0.024157,0.020982,0.025466
+data/raw/classification/Train/glioma/G_714_SP_.jpg,0,0,0.921666,0.026691,0.023132,0.028510
+data/raw/classification/Train/glioma/G_715_VF_.jpg,0,0,0.931039,0.022747,0.020295,0.025918
+data/raw/classification/Train/glioma/G_718_RO_.jpg,0,0,0.916662,0.027316,0.025387,0.030635
+data/raw/classification/Train/glioma/G_719_DA_.jpg,0,0,0.910565,0.030833,0.027376,0.031226
+data/raw/classification/Train/glioma/G_730_RO_.jpg,0,0,0.929476,0.027727,0.018696,0.024101
+data/raw/classification/Train/glioma/G_730_VF_.jpg,0,0,0.916475,0.031863,0.021345,0.030317
+data/raw/classification/Train/glioma/G_731_RO_.jpg,0,0,0.921324,0.027044,0.024001,0.027631
+data/raw/classification/Train/glioma/G_733_RO_.jpg,0,0,0.925162,0.025501,0.022381,0.026956
+data/raw/classification/Train/glioma/G_734_RO_.jpg,0,0,0.925130,0.025336,0.019448,0.030086
+data/raw/classification/Train/glioma/G_740_RO_.jpg,0,0,0.914341,0.028812,0.026846,0.030001
+data/raw/classification/Train/glioma/G_741_RO_.jpg,0,0,0.903055,0.032318,0.030890,0.033736
+data/raw/classification/Train/glioma/G_742_HF_.jpg,0,0,0.915288,0.031987,0.024077,0.028648
+data/raw/classification/Train/glioma/G_742_RO_.jpg,0,0,0.903841,0.034560,0.027669,0.033930
+data/raw/classification/Train/glioma/G_743_RO_.jpg,0,0,0.905364,0.031742,0.030418,0.032477
+data/raw/classification/Train/glioma/G_744_RO_.jpg,0,0,0.906265,0.030988,0.029495,0.033252
+data/raw/classification/Train/glioma/G_745_HF_.jpg,0,0,0.908282,0.027897,0.026968,0.036853
+data/raw/classification/Train/glioma/G_746_DA_.jpg,0,0,0.918260,0.025123,0.020231,0.036385
+data/raw/classification/Train/glioma/G_747_RO_.jpg,0,0,0.913029,0.028665,0.026952,0.031354
+data/raw/classification/Train/glioma/G_752_VF_.jpg,0,0,0.925560,0.024865,0.022770,0.026805
+data/raw/classification/Train/glioma/G_753_HF_.jpg,0,0,0.932122,0.023879,0.019298,0.024701
+data/raw/classification/Train/glioma/G_753_VF_.jpg,0,0,0.926498,0.025088,0.022349,0.026064
+data/raw/classification/Train/glioma/G_754_HF_.jpg,0,0,0.915761,0.032181,0.024010,0.028048
+data/raw/classification/Train/glioma/G_754_RO_.jpg,0,0,0.914061,0.031188,0.023055,0.031696
+data/raw/classification/Train/glioma/G_754_VF_.jpg,0,0,0.918081,0.029110,0.021595,0.031214
+data/raw/classification/Train/glioma/G_756_HF_.jpg,0,0,0.905058,0.029310,0.029414,0.036219
+data/raw/classification/Train/glioma/G_756_RO_.jpg,0,0,0.872080,0.041446,0.037958,0.048516
+data/raw/classification/Train/glioma/G_756_VF_.jpg,0,0,0.905510,0.030410,0.031436,0.032645
+data/raw/classification/Train/glioma/G_761_DA_.jpg,0,0,0.920323,0.025235,0.024007,0.030434
+data/raw/classification/Train/glioma/G_764_DA_.jpg,0,0,0.906765,0.032011,0.028158,0.033066
+data/raw/classification/Train/glioma/G_764_HF_.jpg,0,0,0.913140,0.031010,0.026866,0.028984
+data/raw/classification/Train/glioma/G_765_RO_.jpg,0,0,0.919576,0.027037,0.022506,0.030880
+data/raw/classification/Train/glioma/G_766_VF_.jpg,0,0,0.924329,0.026713,0.022141,0.026817
+data/raw/classification/Train/glioma/G_768_VF_.jpg,0,0,0.920129,0.028214,0.022528,0.029129
+data/raw/classification/Train/glioma/G_769_VF_.jpg,0,0,0.916933,0.029198,0.023847,0.030021
+data/raw/classification/Train/glioma/G_770_VF_.jpg,0,0,0.919825,0.028256,0.022508,0.029411
+data/raw/classification/Train/glioma/G_771_DA_.jpg,0,0,0.914475,0.027965,0.023249,0.034311
+data/raw/classification/Train/glioma/G_772_VF_.jpg,0,0,0.912330,0.030022,0.026254,0.031394
+data/raw/classification/Train/glioma/G_773_VF_.jpg,0,0,0.917350,0.028527,0.023120,0.031002
+data/raw/classification/Train/glioma/G_774_DA_.jpg,0,0,0.904731,0.032093,0.028454,0.034721
+data/raw/classification/Train/glioma/G_774_RO_.jpg,0,0,0.897033,0.035457,0.030755,0.036755
+data/raw/classification/Train/glioma/G_775_DA_.jpg,0,0,0.922238,0.026379,0.022365,0.029018
+data/raw/classification/Train/glioma/G_775_RO_.jpg,0,0,0.906307,0.032501,0.027568,0.033623
+data/raw/classification/Train/glioma/G_776_RO_.jpg,0,0,0.900595,0.034371,0.030291,0.034743
+data/raw/classification/Train/glioma/G_777_RO_.jpg,0,0,0.913318,0.030898,0.023037,0.032746
+data/raw/classification/Train/glioma/G_778.jpg,0,0,0.921349,0.025692,0.023195,0.029764
+data/raw/classification/Train/glioma/G_778_BR_.jpg,0,0,0.909806,0.027993,0.027823,0.034378
+data/raw/classification/Train/glioma/G_778_DA_.jpg,0,0,0.921011,0.025268,0.023829,0.029892
+data/raw/classification/Train/glioma/G_778_SP_.jpg,0,0,0.900019,0.030909,0.029957,0.039116
+data/raw/classification/Train/glioma/G_778_VF_.jpg,0,0,0.882599,0.032366,0.037239,0.047796
+data/raw/classification/Train/glioma/G_779.jpg,0,0,0.914817,0.028345,0.025154,0.031684
+data/raw/classification/Train/glioma/G_779_BR_.jpg,0,0,0.912387,0.027491,0.026228,0.033894
+data/raw/classification/Train/glioma/G_779_DA_.jpg,0,0,0.911740,0.027590,0.028101,0.032569
+data/raw/classification/Train/glioma/G_779_HF_.jpg,0,0,0.923611,0.025723,0.023691,0.026975
+data/raw/classification/Train/glioma/G_779_SP_.jpg,0,0,0.917548,0.028273,0.025006,0.029173
+data/raw/classification/Train/glioma/G_780_DA_.jpg,0,0,0.915536,0.027677,0.025861,0.030926
+data/raw/classification/Train/glioma/G_781_VF_.jpg,0,0,0.875735,0.049697,0.037536,0.037032
+data/raw/classification/Train/glioma/G_782_VF_.jpg,0,0,0.912013,0.029535,0.027197,0.031256
+data/raw/classification/Train/glioma/G_783_VF_.jpg,0,0,0.924991,0.025280,0.021996,0.027732
+data/raw/classification/Train/glioma/G_784_VF_.jpg,0,0,0.931380,0.022251,0.019791,0.026578
+data/raw/classification/Train/glioma/G_786_VF_.jpg,0,0,0.931281,0.022099,0.020100,0.026520
+data/raw/classification/Train/glioma/G_790_VF_.jpg,0,0,0.910906,0.039708,0.021819,0.027567
+data/raw/classification/Train/glioma/G_791.jpg,0,0,0.917687,0.030001,0.022641,0.029671
+data/raw/classification/Train/glioma/G_791_BR_.jpg,0,0,0.916255,0.030425,0.023037,0.030282
+data/raw/classification/Train/glioma/G_791_RO_.jpg,0,0,0.922609,0.029431,0.022059,0.025901
+data/raw/classification/Train/glioma/G_791_SP_.jpg,0,0,0.913813,0.031228,0.025693,0.029266
+data/raw/classification/Train/glioma/G_792_VF_.jpg,0,0,0.917633,0.026480,0.025554,0.030333
+data/raw/classification/Train/glioma/G_793_VF_.jpg,0,0,0.928609,0.022397,0.021389,0.027605
+data/raw/classification/Train/glioma/G_796_VF_.jpg,0,0,0.922236,0.026612,0.021858,0.029294
+data/raw/classification/Train/glioma/G_798_VF_.jpg,0,0,0.902365,0.034320,0.029887,0.033428
+data/raw/classification/Train/glioma/G_807_HF_.jpg,0,0,0.930964,0.022550,0.019359,0.027128
+data/raw/classification/Train/glioma/G_811_VF_.jpg,0,0,0.925864,0.024610,0.023692,0.025834
+data/raw/classification/Train/glioma/G_812_RO_.jpg,0,0,0.916320,0.028500,0.025612,0.029567
+data/raw/classification/Train/glioma/G_813_VF_.jpg,0,0,0.918228,0.030231,0.021684,0.029857
+data/raw/classification/Train/glioma/G_814_HF_.jpg,0,0,0.918045,0.030472,0.024458,0.027025
+data/raw/classification/Train/glioma/G_814_VF_.jpg,0,0,0.907807,0.031064,0.027461,0.033668
+data/raw/classification/Train/glioma/G_816_VF_.jpg,0,0,0.926275,0.024458,0.022379,0.026889
+data/raw/classification/Train/glioma/G_817_VF_.jpg,0,0,0.917057,0.027674,0.024963,0.030306
+data/raw/classification/Train/glioma/G_818_VF_.jpg,0,0,0.934897,0.020615,0.018376,0.026112
+data/raw/classification/Train/glioma/G_819_VF_.jpg,0,0,0.935505,0.019930,0.018614,0.025951
+data/raw/classification/Train/glioma/G_820_VF_.jpg,0,0,0.936451,0.020294,0.018358,0.024897
+data/raw/classification/Train/glioma/G_821_VF_.jpg,0,0,0.930353,0.021972,0.020753,0.026923
+data/raw/classification/Train/glioma/G_822_VF_.jpg,0,1,0.048423,0.861139,0.042357,0.048082
+data/raw/classification/Train/glioma/G_824_VF_.jpg,0,0,0.933598,0.021926,0.019934,0.024542
+data/raw/classification/Train/glioma/G_825_RO_.jpg,0,0,0.909037,0.032886,0.026251,0.031826
+data/raw/classification/Train/glioma/G_828_RO_.jpg,0,0,0.910855,0.031343,0.026340,0.031462
+data/raw/classification/Train/glioma/G_828_VF_.jpg,0,0,0.924085,0.025791,0.022450,0.027674
+data/raw/classification/Train/glioma/G_829_RO_.jpg,0,0,0.911765,0.031743,0.026026,0.030467
+data/raw/classification/Train/glioma/G_830_RO_.jpg,0,0,0.915245,0.029829,0.024905,0.030021
+data/raw/classification/Train/glioma/G_831_VF_.jpg,0,0,0.916591,0.026915,0.026065,0.030430
+data/raw/classification/Train/glioma/G_832_VF_.jpg,0,0,0.921103,0.027448,0.024763,0.026686
+data/raw/classification/Train/glioma/G_833_VF_.jpg,0,0,0.929311,0.023721,0.021247,0.025720
+data/raw/classification/Train/glioma/G_834_VF_.jpg,0,1,0.072347,0.855785,0.035513,0.036355
+data/raw/classification/Train/glioma/G_835_VF_.jpg,0,0,0.917884,0.027791,0.025344,0.028980
+data/raw/classification/Train/glioma/G_836_VF_.jpg,0,0,0.919756,0.026698,0.024717,0.028829
+data/raw/classification/Train/glioma/G_837_RO_.jpg,0,0,0.920561,0.025874,0.022843,0.030722
+data/raw/classification/Train/glioma/G_838_DA_.jpg,0,0,0.926614,0.023450,0.020751,0.029186
+data/raw/classification/Train/glioma/G_838_VF_.jpg,0,0,0.923105,0.025262,0.023772,0.027862
+data/raw/classification/Train/glioma/G_839_HF_.jpg,0,0,0.916384,0.027989,0.025334,0.030294
+data/raw/classification/Train/glioma/G_839_RO_.jpg,0,0,0.924400,0.024209,0.022777,0.028614
+data/raw/classification/Train/glioma/G_844_VF_.jpg,0,0,0.916064,0.027218,0.026885,0.029833
+data/raw/classification/Train/glioma/G_845.jpg,0,0,0.923198,0.026115,0.021483,0.029203
+data/raw/classification/Train/glioma/G_845_BR_.jpg,0,0,0.923304,0.026177,0.021391,0.029128
+data/raw/classification/Train/glioma/G_845_DA_.jpg,0,0,0.919281,0.027050,0.022561,0.031108
+data/raw/classification/Train/glioma/G_845_SP_.jpg,0,0,0.924265,0.025115,0.021511,0.029110
+data/raw/classification/Train/glioma/G_845_VF_.jpg,0,0,0.926206,0.023801,0.021458,0.028536
+data/raw/classification/Train/glioma/G_846_DA_.jpg,0,0,0.911904,0.027192,0.025718,0.035187
+data/raw/classification/Train/glioma/G_846_HF_.jpg,0,0,0.921364,0.023852,0.023138,0.031646
+data/raw/classification/Train/glioma/G_847_HF_.jpg,0,0,0.932901,0.020209,0.018851,0.028038
+data/raw/classification/Train/glioma/G_848_RO_.jpg,0,0,0.894139,0.038461,0.033016,0.034384
+data/raw/classification/Train/glioma/G_849_RO_.jpg,0,0,0.902817,0.032798,0.029869,0.034515
+data/raw/classification/Train/glioma/G_849_VF_.jpg,0,0,0.917058,0.027182,0.024220,0.031540
+data/raw/classification/Train/glioma/G_853_HF_.jpg,0,0,0.910142,0.033290,0.025619,0.030950
+data/raw/classification/Train/glioma/G_853_RO_.jpg,0,0,0.913314,0.031015,0.023536,0.032135
+data/raw/classification/Train/glioma/G_853_VF_.jpg,0,0,0.922532,0.028345,0.021603,0.027520
+data/raw/classification/Train/glioma/G_854.jpg,0,0,0.918624,0.028085,0.025456,0.027836
+data/raw/classification/Train/glioma/G_854_BR_.jpg,0,0,0.919543,0.027600,0.025022,0.027835
+data/raw/classification/Train/glioma/G_854_SP_.jpg,0,0,0.918131,0.028194,0.026116,0.027560
+data/raw/classification/Train/glioma/G_854_VF_.jpg,0,0,0.915790,0.027655,0.026280,0.030275
+data/raw/classification/Train/glioma/G_855_HF_.jpg,0,0,0.915058,0.030875,0.022937,0.031129
+data/raw/classification/Train/glioma/G_855_RO_.jpg,0,0,0.915011,0.031159,0.021074,0.032756
+data/raw/classification/Train/glioma/G_857_RO_.jpg,0,0,0.922955,0.029080,0.020193,0.027772
+data/raw/classification/Train/glioma/G_857_VF_.jpg,0,0,0.933309,0.024794,0.017551,0.024346
+data/raw/classification/Train/glioma/G_858_HF_.jpg,0,0,0.915305,0.032427,0.022927,0.029342
+data/raw/classification/Train/glioma/G_858_RO_.jpg,0,0,0.913918,0.032492,0.023176,0.030414
+data/raw/classification/Train/glioma/G_859_VF_.jpg,0,0,0.922483,0.026375,0.025189,0.025954
+data/raw/classification/Train/glioma/G_85_RO_.jpg,0,0,0.924430,0.025800,0.023655,0.026115
+data/raw/classification/Train/glioma/G_85_VF_.jpg,0,0,0.915112,0.027715,0.026369,0.030804
+data/raw/classification/Train/glioma/G_860_RO_.jpg,0,0,0.910985,0.032707,0.024403,0.031905
+data/raw/classification/Train/glioma/G_861_DA_.jpg,0,0,0.918433,0.029414,0.021262,0.030891
+data/raw/classification/Train/glioma/G_864_RO_.jpg,0,0,0.922933,0.025889,0.022416,0.028762
+data/raw/classification/Train/glioma/G_864_VF_.jpg,0,0,0.933483,0.022052,0.019161,0.025304
+data/raw/classification/Train/glioma/G_866.jpg,0,0,0.911222,0.030927,0.024637,0.033214
+data/raw/classification/Train/glioma/G_866_BR_.jpg,0,0,0.914422,0.029609,0.023067,0.032903
+data/raw/classification/Train/glioma/G_866_HF_.jpg,0,0,0.910166,0.032218,0.024080,0.033536
+data/raw/classification/Train/glioma/G_866_SP_.jpg,0,0,0.909634,0.030528,0.027771,0.032066
+data/raw/classification/Train/glioma/G_867_RO_.jpg,0,0,0.917152,0.028733,0.023909,0.030205
+data/raw/classification/Train/glioma/G_868_HF_.jpg,0,0,0.922363,0.028678,0.019011,0.029948
+data/raw/classification/Train/glioma/G_868_RO_.jpg,0,0,0.915587,0.030894,0.021777,0.031742
+data/raw/classification/Train/glioma/G_869_RO_.jpg,0,0,0.919585,0.029263,0.021143,0.030009
+data/raw/classification/Train/glioma/G_86_RO_.jpg,0,0,0.926461,0.026302,0.022958,0.024279
+data/raw/classification/Train/glioma/G_86_VF_.jpg,0,0,0.910043,0.037061,0.024734,0.028162
+data/raw/classification/Train/glioma/G_87.jpg,0,0,0.932527,0.023034,0.020213,0.024226
+data/raw/classification/Train/glioma/G_870.jpg,0,0,0.916664,0.029728,0.024400,0.029207
+data/raw/classification/Train/glioma/G_870_BR_.jpg,0,0,0.915756,0.030301,0.024711,0.029233
+data/raw/classification/Train/glioma/G_870_DA_.jpg,0,0,0.915097,0.029014,0.023989,0.031900
+data/raw/classification/Train/glioma/G_870_RO_.jpg,0,0,0.916621,0.028120,0.024457,0.030802
+data/raw/classification/Train/glioma/G_870_SP_.jpg,0,0,0.928484,0.023060,0.020564,0.027892
+data/raw/classification/Train/glioma/G_871_RO_.jpg,0,0,0.928750,0.023818,0.021476,0.025957
+data/raw/classification/Train/glioma/G_872_RO_.jpg,0,0,0.924458,0.025382,0.022248,0.027913
+data/raw/classification/Train/glioma/G_874_VF_.jpg,0,0,0.911443,0.030870,0.025026,0.032661
+data/raw/classification/Train/glioma/G_875_DA_.jpg,0,0,0.909106,0.032744,0.024550,0.033600
+data/raw/classification/Train/glioma/G_876.jpg,0,0,0.917274,0.030850,0.023124,0.028752
+data/raw/classification/Train/glioma/G_876_BR_.jpg,0,0,0.917820,0.030764,0.022072,0.029344
+data/raw/classification/Train/glioma/G_876_DA_.jpg,0,0,0.919370,0.029049,0.020071,0.031510
+data/raw/classification/Train/glioma/G_876_SP_.jpg,0,0,0.914581,0.032081,0.024898,0.028440
+data/raw/classification/Train/glioma/G_877.jpg,0,0,0.916892,0.030853,0.022227,0.030028
+data/raw/classification/Train/glioma/G_877_BR_.jpg,0,0,0.916690,0.031136,0.022079,0.030095
+data/raw/classification/Train/glioma/G_877_SP_.jpg,0,0,0.921019,0.030307,0.021965,0.026709
+data/raw/classification/Train/glioma/G_878_VF_.jpg,0,0,0.909439,0.031092,0.026179,0.033290
+data/raw/classification/Train/glioma/G_87_BR_.jpg,0,0,0.935063,0.022249,0.019585,0.023103
+data/raw/classification/Train/glioma/G_87_DA_.jpg,0,0,0.933621,0.022371,0.019866,0.024142
+data/raw/classification/Train/glioma/G_87_SP_.jpg,0,0,0.932859,0.024070,0.020796,0.022276
+data/raw/classification/Train/glioma/G_87_VF_.jpg,0,0,0.929055,0.023281,0.021356,0.026308
+data/raw/classification/Train/glioma/G_880_HF_.jpg,0,0,0.915159,0.028133,0.024910,0.031799
+data/raw/classification/Train/glioma/G_880_RO_.jpg,0,0,0.917892,0.027591,0.023167,0.031349
+data/raw/classification/Train/glioma/G_881_VF_.jpg,0,0,0.930129,0.023602,0.019683,0.026586
+data/raw/classification/Train/glioma/G_882_RO_.jpg,0,0,0.922254,0.026077,0.021448,0.030221
+data/raw/classification/Train/glioma/G_882_VF_.jpg,0,0,0.923102,0.025745,0.021859,0.029294
+data/raw/classification/Train/glioma/G_883_RO_.jpg,0,0,0.925164,0.025852,0.020344,0.028640
+data/raw/classification/Train/glioma/G_883_VF_.jpg,0,0,0.927794,0.025362,0.019814,0.027030
+data/raw/classification/Train/glioma/G_884_VF_.jpg,0,0,0.917857,0.028658,0.024692,0.028793
+data/raw/classification/Train/glioma/G_886_RO_.jpg,0,0,0.913150,0.026804,0.027162,0.032883
+data/raw/classification/Train/glioma/G_889_HF_.jpg,0,0,0.898775,0.031249,0.031884,0.038092
+data/raw/classification/Train/glioma/G_889_RO_.jpg,0,0,0.908504,0.026222,0.027018,0.038255
+data/raw/classification/Train/glioma/G_889_VF_.jpg,0,0,0.762712,0.069121,0.041695,0.126471
+data/raw/classification/Train/glioma/G_88_RO_.jpg,0,0,0.917528,0.027835,0.024559,0.030077
+data/raw/classification/Train/glioma/G_88_VF_.jpg,0,0,0.929047,0.024463,0.019808,0.026682
+data/raw/classification/Train/glioma/G_890_VF_.jpg,0,0,0.913660,0.030545,0.023651,0.032144
+data/raw/classification/Train/glioma/G_891_VF_.jpg,0,0,0.924101,0.027044,0.021118,0.027738
+data/raw/classification/Train/glioma/gg (341).jpg,0,0,0.926092,0.025740,0.021351,0.026817
+data/raw/classification/Train/glioma/gg (344).jpg,0,0,0.922476,0.026959,0.022144,0.028421
+data/raw/classification/Train/glioma/gg (345).jpg,0,0,0.913064,0.030732,0.025139,0.031065
+data/raw/classification/Train/glioma/gg (346).jpg,0,0,0.907641,0.032501,0.027724,0.032134
+data/raw/classification/Train/glioma/gg (347).jpg,0,0,0.909744,0.031415,0.026390,0.032451
+data/raw/classification/Train/glioma/gg (348).jpg,0,0,0.907729,0.032245,0.027667,0.032359
+data/raw/classification/Train/glioma/gg (349).jpg,0,0,0.913086,0.031446,0.024109,0.031360
+data/raw/classification/Train/glioma/gg (35).jpg,0,0,0.915769,0.028548,0.025494,0.030189
+data/raw/classification/Train/glioma/gg (350).jpg,0,0,0.932321,0.022813,0.019202,0.025663
+data/raw/classification/Train/glioma/gg (369).jpg,0,0,0.929776,0.022811,0.018526,0.028887
+data/raw/classification/Train/glioma/gg (372).jpg,0,0,0.922785,0.027407,0.023198,0.026610
+data/raw/classification/Train/glioma/gg (385).jpg,0,0,0.920037,0.027845,0.022371,0.029746
+data/raw/classification/Train/glioma/gg (39).jpg,0,0,0.934732,0.022263,0.019062,0.023943
+data/raw/classification/Train/glioma/gg (391).jpg,0,0,0.905841,0.034085,0.028120,0.031954
+data/raw/classification/Train/glioma/gg (394).jpg,0,0,0.899317,0.035995,0.032569,0.032120
+data/raw/classification/Train/glioma/gg (413).jpg,0,0,0.926688,0.025273,0.020416,0.027623
+data/raw/classification/Train/glioma/gg (414).jpg,0,0,0.924007,0.025849,0.022175,0.027970
+data/raw/classification/Train/glioma/gg (429).jpg,0,0,0.928916,0.026984,0.019015,0.025085
+data/raw/classification/Train/glioma/gg (430).jpg,0,0,0.936772,0.023881,0.017272,0.022075
+data/raw/classification/Train/glioma/gg (432).jpg,0,0,0.931654,0.025550,0.018819,0.023977
+data/raw/classification/Train/glioma/gg (433).jpg,0,0,0.935035,0.023013,0.016808,0.025144
+data/raw/classification/Train/glioma/gg (44).jpg,0,0,0.901007,0.034170,0.031480,0.033343
+data/raw/classification/Train/glioma/gg (444).jpg,0,0,0.930048,0.024033,0.019727,0.026192
+data/raw/classification/Train/glioma/gg (446).jpg,0,1,0.370762,0.501119,0.076332,0.051786
+data/raw/classification/Train/glioma/gg (45).jpg,0,0,0.912192,0.031249,0.027931,0.028628
+data/raw/classification/Train/glioma/gg (454).jpg,0,0,0.939715,0.021493,0.016932,0.021859
+data/raw/classification/Train/glioma/gg (457).jpg,0,0,0.938311,0.021389,0.016119,0.024181
+data/raw/classification/Train/glioma/gg (48).jpg,0,0,0.928658,0.023791,0.021098,0.026452
+data/raw/classification/Train/glioma/gg (483).jpg,0,0,0.931910,0.022812,0.021181,0.024096
+data/raw/classification/Train/glioma/gg (484).jpg,0,0,0.942727,0.018815,0.017326,0.021132
+data/raw/classification/Train/glioma/gg (503).jpg,0,0,0.935068,0.020184,0.018337,0.026411
+data/raw/classification/Train/glioma/gg (52).jpg,0,0,0.915670,0.029193,0.025428,0.029709
+data/raw/classification/Train/glioma/gg (558).jpg,0,0,0.919499,0.025807,0.023914,0.030779
+data/raw/classification/Train/glioma/gg (573).jpg,0,0,0.925365,0.026080,0.021994,0.026562
+data/raw/classification/Train/glioma/gg (582).jpg,0,0,0.919398,0.027134,0.026259,0.027208
+data/raw/classification/Train/glioma/gg (648).jpg,0,0,0.906412,0.028278,0.028008,0.037302
+data/raw/classification/Train/glioma/gg (674).jpg,0,0,0.864583,0.064092,0.035083,0.036243
+data/raw/classification/Train/glioma/gg (675).jpg,0,0,0.911595,0.031322,0.027409,0.029674
+data/raw/classification/Train/glioma/gg (676).jpg,0,0,0.903376,0.033320,0.030362,0.032942
+data/raw/classification/Train/glioma/gg (677).jpg,0,0,0.905192,0.033333,0.029235,0.032240
+data/raw/classification/Train/glioma/image(20).jpg,0,0,0.911831,0.029490,0.027272,0.031407
+data/raw/classification/Train/glioma/image(21).jpg,0,0,0.914817,0.028345,0.025154,0.031684
+data/raw/classification/Train/glioma/image(23).jpg,0,0,0.897133,0.033066,0.027041,0.042760
+data/raw/classification/Train/glioma/image(24).jpg,0,0,0.921349,0.025692,0.023195,0.029764
+data/raw/classification/Train/glioma/image(27).jpg,0,1,0.096446,0.689037,0.081502,0.133015
+data/raw/classification/Train/glioma/image(3).jpg,0,1,0.114505,0.633115,0.080357,0.172024
+data/raw/classification/Train/glioma/image(31).jpg,0,0,0.907103,0.029782,0.029179,0.033936
+data/raw/classification/Train/glioma/image(34).jpg,0,0,0.917937,0.029486,0.024485,0.028092
+data/raw/classification/Train/glioma/image(4).jpg,0,0,0.940506,0.018967,0.017403,0.023124
+data/raw/classification/Train/glioma/image(55).jpg,0,0,0.935321,0.018291,0.019797,0.026591
+data/raw/classification/Train/glioma/image(56).jpg,0,3,0.103720,0.390016,0.093706,0.412558
+data/raw/classification/Train/glioma/image(57).jpg,0,1,0.075185,0.764461,0.062587,0.097767
+data/raw/classification/Train/glioma/image(58).jpg,0,0,0.898067,0.038228,0.029095,0.034610
+data/raw/classification/Train/glioma/image(59).jpg,0,0,0.930048,0.024033,0.019727,0.026192
+data/raw/classification/Train/glioma/image(64).jpg,0,0,0.929776,0.022811,0.018526,0.028887
+data/raw/classification/Train/glioma/image(65).jpg,0,0,0.929776,0.022811,0.018526,0.028887
+data/raw/classification/Train/glioma/image(82).jpg,0,1,0.107291,0.599211,0.071337,0.222161
+data/raw/classification/Train/glioma/image(83).jpg,0,1,0.128448,0.527076,0.076363,0.268114
+data/raw/classification/Train/glioma/Te-gl_0138.jpg,0,0,0.899039,0.050340,0.022394,0.028227
+data/raw/classification/Train/glioma/Te-gl_0139.jpg,0,0,0.917288,0.028013,0.024727,0.029972
+data/raw/classification/Train/glioma/Te-gl_0147.jpg,0,0,0.910042,0.030539,0.026003,0.033416
+data/raw/classification/Train/glioma/Te-gl_0168.jpg,0,0,0.921932,0.026293,0.022168,0.029607
+data/raw/classification/Train/glioma/Te-gl_0169.jpg,0,0,0.920491,0.030229,0.022628,0.026653
+data/raw/classification/Train/glioma/Te-gl_0171.jpg,0,0,0.917283,0.031099,0.023498,0.028120
+data/raw/classification/Train/glioma/Te-gl_0174.jpg,0,0,0.690728,0.237279,0.038277,0.033716
+data/raw/classification/Train/glioma/Te-gl_0185.jpg,0,0,0.915693,0.032738,0.021388,0.030181
+data/raw/classification/Train/glioma/Te-gl_0187.jpg,0,0,0.907074,0.033312,0.026271,0.033342
+data/raw/classification/Train/glioma/Te-gl_0189.jpg,0,0,0.919531,0.029252,0.022500,0.028717
+data/raw/classification/Train/glioma/Te-gl_0199.jpg,0,0,0.907859,0.032324,0.027019,0.032798
+data/raw/classification/Train/glioma/Te-gl_0205.jpg,0,0,0.919618,0.030265,0.021610,0.028506
+data/raw/classification/Train/glioma/Te-gl_0210.jpg,0,0,0.909633,0.033178,0.024743,0.032445
+data/raw/classification/Train/glioma/Te-gl_0219.jpg,0,0,0.917977,0.030213,0.020926,0.030884
+data/raw/classification/Train/glioma/Te-gl_0224.jpg,0,0,0.916896,0.028268,0.025019,0.029817
+data/raw/classification/Train/glioma/Te-gl_0234.jpg,0,0,0.937954,0.022064,0.017794,0.022188
+data/raw/classification/Train/glioma/Te-gl_0235.jpg,0,0,0.926774,0.023635,0.021726,0.027865
+data/raw/classification/Train/glioma/Te-gl_0237.jpg,0,0,0.940170,0.022899,0.017513,0.019418
+data/raw/classification/Train/glioma/Te-gl_0243.jpg,0,0,0.921058,0.025933,0.021941,0.031068
+data/raw/classification/Train/glioma/Te-gl_0248.jpg,0,0,0.930731,0.022606,0.018138,0.028525
+data/raw/classification/Train/glioma/Te-gl_0249.jpg,0,0,0.936755,0.019149,0.016573,0.027522
+data/raw/classification/Train/glioma/Te-gl_0258.jpg,0,0,0.945690,0.019392,0.014168,0.020750
+data/raw/classification/Train/glioma/Te-gl_0284.jpg,0,0,0.935020,0.022425,0.017144,0.025411
+data/raw/classification/Train/glioma/Te-gl_0290.jpg,0,0,0.938995,0.020992,0.018254,0.021759
+data/raw/classification/Train/glioma/Tr-gl_0092.jpg,0,0,0.903376,0.033320,0.030362,0.032942
+data/raw/classification/Train/glioma/Tr-gl_0096.jpg,0,0,0.927898,0.024674,0.022315,0.025113
+data/raw/classification/Train/glioma/Tr-gl_0128.jpg,0,0,0.894774,0.035436,0.033401,0.036388
+data/raw/classification/Train/glioma/Tr-gl_0140.jpg,0,0,0.883913,0.036874,0.035201,0.044012
+data/raw/classification/Train/glioma/Tr-gl_0146.jpg,0,0,0.906568,0.031336,0.029157,0.032939
+data/raw/classification/Train/glioma/Tr-gl_0147.jpg,0,0,0.904978,0.033718,0.030189,0.031114
+data/raw/classification/Train/glioma/Tr-gl_0185.jpg,0,0,0.938030,0.021919,0.016996,0.023055
+data/raw/classification/Train/glioma/Tr-gl_0186.jpg,0,0,0.905472,0.027975,0.026526,0.040027
+data/raw/classification/Train/glioma/Tr-gl_0187.jpg,0,0,0.907713,0.026826,0.027836,0.037625
+data/raw/classification/Train/glioma/Tr-gl_0248.jpg,0,0,0.932957,0.020911,0.019416,0.026716
+data/raw/classification/Train/glioma/Tr-gl_0287.jpg,0,0,0.902822,0.034714,0.029360,0.033105
+data/raw/classification/Train/glioma/Tr-gl_0301.jpg,0,0,0.915888,0.028383,0.027304,0.028425
+data/raw/classification/Train/glioma/Tr-gl_0305.jpg,0,0,0.926163,0.023229,0.019382,0.031227
+data/raw/classification/Train/glioma/Tr-gl_0329.jpg,0,0,0.908815,0.030902,0.028893,0.031390
+data/raw/classification/Train/glioma/Tr-gl_0330.jpg,0,0,0.898566,0.035562,0.032727,0.033146
+data/raw/classification/Train/glioma/Tr-gl_0338.jpg,0,0,0.931006,0.023098,0.020955,0.024940
+data/raw/classification/Train/glioma/Tr-gl_0339.jpg,0,0,0.929134,0.022240,0.021075,0.027551
+data/raw/classification/Train/glioma/Tr-gl_0340.jpg,0,0,0.934868,0.019744,0.018281,0.027107
+data/raw/classification/Train/glioma/Tr-gl_0392.jpg,0,0,0.896622,0.035736,0.035370,0.032273
+data/raw/classification/Train/glioma/Tr-gl_0393.jpg,0,0,0.902687,0.034296,0.031637,0.031381
+data/raw/classification/Train/glioma/Tr-gl_0417.jpg,0,0,0.931655,0.023837,0.019746,0.024762
+data/raw/classification/Train/glioma/Tr-gl_0423.jpg,0,0,0.913594,0.031051,0.026907,0.028448
+data/raw/classification/Train/glioma/Tr-gl_0436.jpg,0,0,0.909386,0.032929,0.027946,0.029739
+data/raw/classification/Train/glioma/Tr-gl_0447.jpg,0,0,0.912676,0.030815,0.026063,0.030446
+data/raw/classification/Train/glioma/Tr-gl_0454.jpg,0,0,0.934090,0.024085,0.018200,0.023624
+data/raw/classification/Train/glioma/Tr-gl_0462.jpg,0,0,0.936682,0.022223,0.018963,0.022132
+data/raw/classification/Train/glioma/Tr-gl_0466.jpg,0,0,0.931222,0.022499,0.019385,0.026895
+data/raw/classification/Train/glioma/Tr-gl_0470.jpg,0,0,0.918520,0.030409,0.024255,0.026816
+data/raw/classification/Train/glioma/Tr-gl_0480.jpg,0,0,0.564639,0.064711,0.029642,0.341007
+data/raw/classification/Train/glioma/Tr-gl_0481.jpg,0,0,0.929782,0.020289,0.020814,0.029115
+data/raw/classification/Train/glioma/Tr-gl_0495.jpg,0,0,0.927805,0.024745,0.022354,0.025096
+data/raw/classification/Train/glioma/Tr-gl_0509.jpg,0,0,0.919347,0.024726,0.024328,0.031599
+data/raw/classification/Train/glioma/Tr-gl_0510.jpg,0,0,0.933076,0.020111,0.018898,0.027915
+data/raw/classification/Train/glioma/Tr-gl_0555.jpg,0,0,0.923637,0.025167,0.023132,0.028063
+data/raw/classification/Train/glioma/Tr-gl_0564.jpg,0,0,0.916230,0.027453,0.026610,0.029706
+data/raw/classification/Train/glioma/Tr-gl_0565.jpg,0,0,0.916271,0.027561,0.026593,0.029576
+data/raw/classification/Train/glioma/Tr-gl_0566.jpg,0,0,0.916111,0.028028,0.026146,0.029715
+data/raw/classification/Train/glioma/Tr-gl_0567.jpg,0,0,0.908922,0.033692,0.026186,0.031200
+data/raw/classification/Train/glioma/Tr-gl_0569.jpg,0,0,0.918916,0.029286,0.023418,0.028379
+data/raw/classification/Train/glioma/Tr-gl_0570.jpg,0,1,0.069122,0.863916,0.034575,0.032386
+data/raw/classification/Train/glioma/Tr-gl_0571.jpg,0,0,0.645404,0.282374,0.039396,0.032825
+data/raw/classification/Train/glioma/Tr-gl_0576.jpg,0,0,0.918956,0.030466,0.023154,0.027425
+data/raw/classification/Train/glioma/Tr-gl_0578.jpg,0,0,0.915946,0.028822,0.027340,0.027891
+data/raw/classification/Train/glioma/Tr-gl_0579.jpg,0,0,0.916278,0.028902,0.027230,0.027590
+data/raw/classification/Train/glioma/Tr-gl_0583.jpg,0,0,0.921793,0.026539,0.023583,0.028086
+data/raw/classification/Train/glioma/Tr-gl_0584.jpg,0,0,0.918424,0.027640,0.025064,0.028871
+data/raw/classification/Train/glioma/Tr-gl_0585.jpg,0,0,0.917051,0.028218,0.025513,0.029218
+data/raw/classification/Train/glioma/Tr-gl_0597.jpg,0,0,0.927071,0.026479,0.022190,0.024260
+data/raw/classification/Train/glioma/Tr-gl_0598.jpg,0,0,0.924060,0.027433,0.023233,0.025274
+data/raw/classification/Train/glioma/Tr-gl_0599.jpg,0,0,0.928518,0.026129,0.020804,0.024549
+data/raw/classification/Train/glioma/Tr-gl_0606.jpg,0,0,0.922164,0.028255,0.020920,0.028661
+data/raw/classification/Train/glioma/Tr-gl_0619.jpg,0,0,0.935698,0.021856,0.017893,0.024553
+data/raw/classification/Train/glioma/Tr-gl_0640.jpg,0,0,0.901226,0.033947,0.029225,0.035602
+data/raw/classification/Train/glioma/Tr-gl_0688.jpg,0,0,0.922778,0.036676,0.018138,0.022408
+data/raw/classification/Train/glioma/Tr-gl_0689.jpg,0,0,0.926425,0.024691,0.020459,0.028426
+data/raw/classification/Train/glioma/Tr-gl_0798.jpg,0,0,0.927277,0.024016,0.020037,0.028669
+data/raw/classification/Train/glioma/Tr-gl_0800.jpg,0,0,0.925144,0.025942,0.020956,0.027957
+data/raw/classification/Train/glioma/Tr-gl_0809.jpg,0,0,0.907120,0.034306,0.028113,0.030461
+data/raw/classification/Train/glioma/Tr-gl_0810.jpg,0,0,0.902423,0.035584,0.029259,0.032734
+data/raw/classification/Train/glioma/Tr-gl_0816.jpg,0,0,0.906117,0.033889,0.029039,0.030956
+data/raw/classification/Train/glioma/Tr-gl_0847.jpg,0,0,0.918165,0.028985,0.023621,0.029229
+data/raw/classification/Train/glioma/Tr-gl_0848.jpg,0,0,0.930690,0.024315,0.019878,0.025117
+data/raw/classification/Train/glioma/Tr-gl_0851.jpg,0,0,0.938120,0.021488,0.017165,0.023227
+data/raw/classification/Train/glioma/Tr-gl_0852.jpg,0,0,0.928487,0.024666,0.020405,0.026442
+data/raw/classification/Train/glioma/Tr-gl_0863.jpg,0,0,0.901482,0.033732,0.029521,0.035266
+data/raw/classification/Train/glioma/Tr-gl_0867.jpg,0,0,0.930761,0.022538,0.020107,0.026593
+data/raw/classification/Train/glioma/Tr-gl_0872.jpg,0,0,0.910067,0.033632,0.025279,0.031021
+data/raw/classification/Train/glioma/Tr-gl_0873.jpg,0,0,0.914453,0.031468,0.024848,0.029232
+data/raw/classification/Train/glioma/Tr-gl_0875.jpg,0,0,0.924453,0.026405,0.022569,0.026573
+data/raw/classification/Train/glioma/Tr-gl_0876.jpg,0,0,0.914309,0.031154,0.022031,0.032507
+data/raw/classification/Train/glioma/Tr-gl_0877.jpg,0,0,0.912460,0.033192,0.022870,0.031478
+data/raw/classification/Train/glioma/Tr-gl_0883.jpg,0,0,0.911244,0.031738,0.025495,0.031522
+data/raw/classification/Train/glioma/Tr-gl_0885.jpg,0,0,0.915142,0.032147,0.026121,0.026590
+data/raw/classification/Train/glioma/Tr-gl_0887.jpg,0,0,0.926113,0.025112,0.019380,0.029394
+data/raw/classification/Train/glioma/Tr-gl_0889.jpg,0,0,0.920245,0.028322,0.023259,0.028174
+data/raw/classification/Train/glioma/Tr-gl_0900.jpg,0,0,0.928213,0.024430,0.020688,0.026669
+data/raw/classification/Train/glioma/Tr-gl_0908.jpg,0,0,0.913602,0.033072,0.025104,0.028223
+data/raw/classification/Train/glioma/Tr-gl_0924.jpg,0,0,0.921716,0.029381,0.021602,0.027301
+data/raw/classification/Train/glioma/Tr-gl_0944.jpg,0,0,0.920957,0.028407,0.022934,0.027702
+data/raw/classification/Train/glioma/Tr-gl_0947.jpg,0,0,0.935683,0.020721,0.018071,0.025525
+data/raw/classification/Train/glioma/Tr-gl_0948.jpg,0,1,0.416984,0.474893,0.056427,0.051696
+data/raw/classification/Train/glioma/Tr-gl_0949.jpg,0,1,0.119693,0.786408,0.048067,0.045832
+data/raw/classification/Train/glioma/Tr-gl_0950.jpg,0,1,0.276608,0.628877,0.048123,0.046393
+data/raw/classification/Train/glioma/Tr-gl_0951.jpg,0,0,0.912404,0.032610,0.025450,0.029536
+data/raw/classification/Train/glioma/Tr-gl_0954.jpg,0,0,0.939410,0.020498,0.016039,0.024053
+data/raw/classification/Train/glioma/Tr-gl_0963.jpg,0,0,0.915759,0.028476,0.024807,0.030958
+data/raw/classification/Train/glioma/Tr-gl_0964.jpg,0,0,0.913539,0.029014,0.025778,0.031668
+data/raw/classification/Train/glioma/Tr-gl_0973.jpg,0,0,0.912500,0.032911,0.023442,0.031147
+data/raw/classification/Train/glioma/Tr-gl_0977.jpg,0,0,0.929761,0.025831,0.020302,0.024106
+data/raw/classification/Train/glioma/Tr-gl_0982.jpg,0,0,0.921742,0.026764,0.022526,0.028968
+data/raw/classification/Train/glioma/Tr-gl_0995.jpg,0,0,0.923038,0.027781,0.021002,0.028179
+data/raw/classification/Train/glioma/Tr-gl_0996.jpg,0,0,0.925061,0.025637,0.021646,0.027655
+data/raw/classification/Train/glioma/Tr-gl_1007.jpg,0,0,0.927547,0.024394,0.020991,0.027068
+data/raw/classification/Train/glioma/Tr-gl_1020.jpg,0,0,0.921543,0.030181,0.021350,0.026926
+data/raw/classification/Train/glioma/Tr-gl_1025.jpg,0,0,0.942869,0.019697,0.016325,0.021108
+data/raw/classification/Train/glioma/Tr-gl_1029.jpg,0,0,0.912232,0.030158,0.025926,0.031684
+data/raw/classification/Train/glioma/Tr-gl_1030.jpg,0,0,0.913862,0.028849,0.025405,0.031884
+data/raw/classification/Train/glioma/Tr-gl_1037.jpg,0,0,0.918315,0.029514,0.024710,0.027461
+data/raw/classification/Train/glioma/Tr-gl_1038.jpg,0,0,0.921421,0.027013,0.022916,0.028650
+data/raw/classification/Train/glioma/Tr-gl_1042.jpg,0,0,0.921887,0.028745,0.021764,0.027603
+data/raw/classification/Train/glioma/Tr-gl_1043.jpg,0,0,0.922735,0.028394,0.020859,0.028012
+data/raw/classification/Train/glioma/Tr-gl_1053.jpg,0,0,0.916656,0.031135,0.021320,0.030890
+data/raw/classification/Train/glioma/Tr-gl_1054.jpg,0,0,0.911384,0.032693,0.022790,0.033133
+data/raw/classification/Train/glioma/Tr-gl_1055.jpg,0,0,0.907757,0.033923,0.024924,0.033395
+data/raw/classification/Train/glioma/Tr-gl_1056.jpg,0,0,0.921880,0.029938,0.020237,0.027946
+data/raw/classification/Train/glioma/Tr-gl_1057.jpg,0,0,0.928903,0.026899,0.017867,0.026331
+data/raw/classification/Train/glioma/Tr-gl_1058.jpg,0,0,0.929618,0.026361,0.017689,0.026332
+data/raw/classification/Train/glioma/Tr-gl_1059.jpg,0,0,0.934680,0.024156,0.016265,0.024899
+data/raw/classification/Train/glioma/Tr-gl_1069.jpg,0,0,0.905987,0.034417,0.027800,0.031795
+data/raw/classification/Train/glioma/Tr-gl_1071.jpg,0,0,0.913446,0.031258,0.023949,0.031347
+data/raw/classification/Train/glioma/Tr-gl_1072.jpg,0,0,0.909572,0.033655,0.024066,0.032706
+data/raw/classification/Train/glioma/Tr-gl_1074.jpg,0,0,0.914517,0.033196,0.023429,0.028858
+data/raw/classification/Train/glioma/Tr-gl_1078.jpg,0,0,0.929709,0.024180,0.019974,0.026137
+data/raw/classification/Train/glioma/Tr-gl_1080.jpg,0,0,0.933374,0.020657,0.018611,0.027358
+data/raw/classification/Train/glioma/Tr-gl_1082.jpg,0,0,0.910004,0.032094,0.024404,0.033499
+data/raw/classification/Train/glioma/Tr-gl_1084.jpg,0,0,0.919197,0.030338,0.020216,0.030249
+data/raw/classification/Train/glioma/Tr-gl_1091.jpg,0,0,0.907869,0.033796,0.026728,0.031608
+data/raw/classification/Train/glioma/Tr-gl_1092.jpg,0,0,0.914332,0.031852,0.024961,0.028855
+data/raw/classification/Train/glioma/Tr-gl_1099.jpg,0,0,0.911454,0.029369,0.026295,0.032883
+data/raw/classification/Train/glioma/Tr-gl_1101.jpg,0,0,0.933005,0.021027,0.018616,0.027351
+data/raw/classification/Train/glioma/Tr-gl_1102.jpg,0,0,0.902947,0.034411,0.026977,0.035666
+data/raw/classification/Train/glioma/Tr-gl_1110.jpg,0,0,0.927068,0.024925,0.021152,0.026855
+data/raw/classification/Train/glioma/Tr-gl_1111.jpg,0,0,0.937099,0.020446,0.017428,0.025027
+data/raw/classification/Train/glioma/Tr-gl_1115.jpg,0,0,0.908377,0.035207,0.024535,0.031882
+data/raw/classification/Train/glioma/Tr-gl_1116.jpg,0,0,0.915636,0.031247,0.021687,0.031431
+data/raw/classification/Train/glioma/Tr-gl_1128.jpg,0,0,0.903786,0.035573,0.027719,0.032923
+data/raw/classification/Train/glioma/Tr-gl_1129.jpg,0,0,0.902818,0.035918,0.027705,0.033559
+data/raw/classification/Train/glioma/Tr-gl_1132.jpg,0,0,0.945110,0.018205,0.015230,0.021455
+data/raw/classification/Train/glioma/Tr-gl_1157.jpg,0,0,0.941343,0.018020,0.017014,0.023623
+data/raw/classification/Train/glioma/Tr-gl_1159.jpg,0,0,0.942182,0.020448,0.016588,0.020783
+data/raw/classification/Train/glioma/Tr-gl_1168.jpg,0,0,0.923720,0.026504,0.022182,0.027595
+data/raw/classification/Train/glioma/Tr-gl_1190.jpg,0,0,0.942273,0.020898,0.016296,0.020533
+data/raw/classification/Train/glioma/Tr-gl_1207.jpg,0,0,0.930160,0.024814,0.019082,0.025944
+data/raw/classification/Train/glioma/Tr-gl_1208.jpg,0,0,0.942600,0.019220,0.015660,0.022521
+data/raw/classification/Train/glioma/Tr-gl_1209.jpg,0,0,0.936242,0.022835,0.017517,0.023405
+data/raw/classification/Train/glioma/Tr-gl_1210.jpg,0,0,0.934079,0.023456,0.018334,0.024131
+data/raw/classification/Train/glioma/Tr-gl_1212.jpg,0,1,0.055425,0.847979,0.048304,0.048292
+data/raw/classification/Train/glioma/Tr-gl_1214.jpg,0,0,0.933384,0.023432,0.018867,0.024317
+data/raw/classification/Train/glioma/Tr-gl_1225.jpg,0,0,0.932647,0.020367,0.016256,0.030730
+data/raw/classification/Train/glioma/Tr-gl_1227.jpg,0,0,0.916568,0.027609,0.023614,0.032209
+data/raw/classification/Train/glioma/Tr-gl_1229.jpg,0,0,0.933243,0.023606,0.018071,0.025081
+data/raw/classification/Train/glioma/Tr-gl_1233.jpg,0,0,0.940249,0.023051,0.017249,0.019451
+data/raw/classification/Train/glioma/Tr-gl_1240.jpg,0,0,0.941307,0.020902,0.015246,0.022544
+data/raw/classification/Train/glioma/Tr-gl_1241.jpg,0,0,0.933313,0.024607,0.017355,0.024725
+data/raw/classification/Train/glioma/Tr-gl_1259.jpg,0,0,0.935210,0.024592,0.015889,0.024308
+data/raw/classification/Train/glioma/Tr-gl_1260.jpg,0,0,0.929929,0.027524,0.017744,0.024803
+data/raw/classification/Train/glioma/Tr-gl_1267.jpg,0,0,0.936870,0.022774,0.017073,0.023283
+data/raw/classification/Train/glioma/Tr-gl_1269.jpg,0,0,0.935433,0.021860,0.017817,0.024890
+data/raw/classification/Train/meningioma/1301.jpg,1,1,0.050343,0.847032,0.043305,0.059320
+data/raw/classification/Train/meningioma/1302.jpg,1,0,0.921252,0.028754,0.024159,0.025835
+data/raw/classification/Train/meningioma/1303.jpg,1,1,0.032349,0.897396,0.032149,0.038106
+data/raw/classification/Train/meningioma/1309.jpg,1,1,0.042675,0.866820,0.040935,0.049570
+data/raw/classification/Train/meningioma/1323.jpg,1,1,0.121532,0.571948,0.068712,0.237808
+data/raw/classification/Train/meningioma/1324.jpg,1,1,0.054582,0.851814,0.045208,0.048397
+data/raw/classification/Train/meningioma/1328.jpg,1,1,0.050293,0.871406,0.046946,0.031355
+data/raw/classification/Train/meningioma/1329.jpg,1,1,0.033662,0.890943,0.034722,0.040674
+data/raw/classification/Train/meningioma/1331.jpg,1,3,0.034435,0.032587,0.030622,0.902356
+data/raw/classification/Train/meningioma/1337.jpg,1,1,0.050088,0.839807,0.044132,0.065974
+data/raw/classification/Train/meningioma/1338.jpg,1,1,0.049535,0.854559,0.042128,0.053777
+data/raw/classification/Train/meningioma/1340.jpg,1,1,0.046768,0.851331,0.039605,0.062296
+data/raw/classification/Train/meningioma/1356.jpg,1,1,0.043110,0.875896,0.038988,0.042007
+data/raw/classification/Train/meningioma/1360.jpg,1,1,0.036501,0.886248,0.034679,0.042571
+data/raw/classification/Train/meningioma/1361.jpg,1,1,0.040577,0.877469,0.038469,0.043486
+data/raw/classification/Train/meningioma/1364.jpg,1,1,0.044680,0.857484,0.042644,0.055192
+data/raw/classification/Train/meningioma/1368.jpg,1,3,0.034435,0.032587,0.030622,0.902356
+data/raw/classification/Train/meningioma/1372.jpg,1,1,0.041445,0.869035,0.039370,0.050149
+data/raw/classification/Train/meningioma/1379.jpg,1,1,0.036412,0.892898,0.033362,0.037328
+data/raw/classification/Train/meningioma/1381.jpg,1,0,0.808531,0.066762,0.051068,0.073639
+data/raw/classification/Train/meningioma/1384.jpg,1,1,0.072551,0.823380,0.058995,0.045073
+data/raw/classification/Train/meningioma/1388.jpg,1,1,0.041402,0.859615,0.042483,0.056500
+data/raw/classification/Train/meningioma/1390.jpg,1,1,0.063226,0.822003,0.051789,0.062982
+data/raw/classification/Train/meningioma/1393.jpg,1,1,0.072815,0.827111,0.052769,0.047305
+data/raw/classification/Train/meningioma/1396.jpg,1,1,0.043466,0.872747,0.039738,0.044048
+data/raw/classification/Train/meningioma/1404.jpg,1,1,0.036639,0.883139,0.038605,0.041617
+data/raw/classification/Train/meningioma/1413.jpg,1,1,0.040128,0.869585,0.038122,0.052164
+data/raw/classification/Train/meningioma/1422.jpg,1,1,0.112027,0.696080,0.101999,0.089893
+data/raw/classification/Train/meningioma/1428.jpg,1,1,0.043086,0.869868,0.037551,0.049495
+data/raw/classification/Train/meningioma/1433.jpg,1,1,0.039761,0.869386,0.039243,0.051610
+data/raw/classification/Train/meningioma/1439.jpg,1,1,0.035893,0.887509,0.032933,0.043665
+data/raw/classification/Train/meningioma/1446.jpg,1,1,0.047185,0.874836,0.036753,0.041226
+data/raw/classification/Train/meningioma/m1(91).jpg,1,3,0.025081,0.032891,0.028565,0.913463
+data/raw/classification/Train/meningioma/m1(92).jpg,1,3,0.032704,0.039131,0.028241,0.899925
+data/raw/classification/Train/meningioma/m1(94).jpg,1,1,0.068401,0.810036,0.063692,0.057871
+data/raw/classification/Train/meningioma/m2 (105).jpg,1,1,0.042355,0.873481,0.041718,0.042446
+data/raw/classification/Train/meningioma/m2 (116).jpg,1,1,0.043565,0.860410,0.041051,0.054974
+data/raw/classification/Train/meningioma/m2 (126).jpg,1,1,0.042179,0.863674,0.041271,0.052876
+data/raw/classification/Train/meningioma/m2 (13).jpg,1,1,0.034923,0.891570,0.032839,0.040668
+data/raw/classification/Train/meningioma/m2 (14).jpg,1,1,0.034306,0.892724,0.032881,0.040090
+data/raw/classification/Train/meningioma/m2 (142).jpg,1,1,0.040438,0.878099,0.037418,0.044045
+data/raw/classification/Train/meningioma/m2 (151).jpg,1,1,0.042297,0.869452,0.038076,0.050176
+data/raw/classification/Train/meningioma/m2 (163).jpg,1,1,0.032820,0.894145,0.034095,0.038940
+data/raw/classification/Train/meningioma/m2 (167).jpg,1,1,0.038411,0.878016,0.037605,0.045968
+data/raw/classification/Train/meningioma/m2 (168).jpg,1,1,0.035465,0.883179,0.036713,0.044643
+data/raw/classification/Train/meningioma/m2 (177).jpg,1,1,0.043991,0.859559,0.040342,0.056108
+data/raw/classification/Train/meningioma/m2 (32).jpg,1,1,0.035509,0.888372,0.035082,0.041037
+data/raw/classification/Train/meningioma/m2 (38).jpg,1,1,0.042283,0.865311,0.038681,0.053726
+data/raw/classification/Train/meningioma/m2 (43).jpg,1,1,0.033771,0.895114,0.030557,0.040559
+data/raw/classification/Train/meningioma/m2 (49).jpg,1,1,0.040178,0.878123,0.037560,0.044139
+data/raw/classification/Train/meningioma/m2 (50).jpg,1,1,0.041895,0.869100,0.039779,0.049226
+data/raw/classification/Train/meningioma/m2 (53).jpg,1,1,0.036818,0.882924,0.037327,0.042931
+data/raw/classification/Train/meningioma/m2 (54).jpg,1,1,0.032990,0.898671,0.034169,0.034169
+data/raw/classification/Train/meningioma/m2 (55).jpg,1,1,0.045960,0.863351,0.041719,0.048969
+data/raw/classification/Train/meningioma/m2 (78).jpg,1,1,0.040140,0.882878,0.034371,0.042611
+data/raw/classification/Train/meningioma/m2 (80).jpg,1,1,0.039700,0.877113,0.035795,0.047392
+data/raw/classification/Train/meningioma/m2 (84).jpg,1,1,0.036741,0.887839,0.033676,0.041744
+data/raw/classification/Train/meningioma/m2 (87).jpg,1,1,0.033680,0.890876,0.034737,0.040707
+data/raw/classification/Train/meningioma/m2 (92).jpg,1,1,0.036750,0.876363,0.037161,0.049726
+data/raw/classification/Train/meningioma/m2 (94).jpg,1,1,0.039449,0.871668,0.037482,0.051401
+data/raw/classification/Train/meningioma/m2 (99).jpg,1,1,0.039214,0.877493,0.036491,0.046803
+data/raw/classification/Train/meningioma/m3 (100).jpg,1,1,0.035797,0.885693,0.033042,0.045468
+data/raw/classification/Train/meningioma/m3 (101).jpg,1,1,0.035911,0.885786,0.033124,0.045178
+data/raw/classification/Train/meningioma/m3 (104).jpg,1,1,0.038580,0.883205,0.033902,0.044313
+data/raw/classification/Train/meningioma/m3 (109).jpg,1,1,0.036878,0.881369,0.036152,0.045601
+data/raw/classification/Train/meningioma/m3 (130).jpg,1,1,0.045983,0.854516,0.042824,0.056678
+data/raw/classification/Train/meningioma/m3 (131).jpg,1,1,0.071565,0.753907,0.063497,0.111032
+data/raw/classification/Train/meningioma/m3 (138).jpg,1,1,0.048563,0.855112,0.040560,0.055765
+data/raw/classification/Train/meningioma/m3 (143).jpg,1,1,0.121090,0.574372,0.068491,0.236048
+data/raw/classification/Train/meningioma/m3 (15).jpg,1,1,0.031438,0.906640,0.030113,0.031808
+data/raw/classification/Train/meningioma/m3 (158).jpg,1,1,0.039934,0.879709,0.036159,0.044198
+data/raw/classification/Train/meningioma/m3 (159).jpg,1,1,0.039961,0.873838,0.037676,0.048524
+data/raw/classification/Train/meningioma/m3 (16).jpg,1,1,0.031918,0.903045,0.030416,0.034622
+data/raw/classification/Train/meningioma/m3 (160).jpg,1,1,0.041653,0.871974,0.038459,0.047913
+data/raw/classification/Train/meningioma/m3 (176).jpg,1,1,0.047551,0.862759,0.044454,0.045235
+data/raw/classification/Train/meningioma/m3 (177).jpg,1,1,0.046434,0.859475,0.041138,0.052953
+data/raw/classification/Train/meningioma/M_821_VF_.jpg,1,0,0.903428,0.028622,0.030625,0.037325
+data/raw/classification/Train/meningioma/M_823_HF_.jpg,1,1,0.045564,0.851757,0.040736,0.061943
+data/raw/classification/Train/meningioma/M_823_VF_.jpg,1,1,0.046817,0.847429,0.039786,0.065968
+data/raw/classification/Train/meningioma/M_824_VF_.jpg,1,1,0.040485,0.878056,0.037427,0.044032
+data/raw/classification/Train/meningioma/M_825_VF_.jpg,1,1,0.043462,0.871012,0.038704,0.046823
+data/raw/classification/Train/meningioma/M_826_VF_.jpg,1,1,0.044039,0.873129,0.038409,0.044422
+data/raw/classification/Train/meningioma/M_830_RO_.jpg,1,1,0.036363,0.888303,0.057614,0.017719
+data/raw/classification/Train/meningioma/M_831_HF_.jpg,1,1,0.036140,0.884470,0.038218,0.041172
+data/raw/classification/Train/meningioma/M_832_HF_.jpg,1,1,0.040376,0.877223,0.037805,0.044596
+data/raw/classification/Train/meningioma/M_834_HF_.jpg,1,1,0.045645,0.872083,0.034605,0.047667
+data/raw/classification/Train/meningioma/M_835_HF_.jpg,1,1,0.040834,0.878810,0.038527,0.041829
+data/raw/classification/Train/meningioma/M_835_VF_.jpg,1,1,0.058375,0.838660,0.040387,0.062578
+data/raw/classification/Train/meningioma/M_836_RO_.jpg,1,1,0.046738,0.867247,0.038958,0.047056
+data/raw/classification/Train/meningioma/M_837_RO_.jpg,1,1,0.050742,0.847506,0.043307,0.058446
+data/raw/classification/Train/meningioma/M_838_HF_.jpg,1,1,0.044823,0.866793,0.040862,0.047522
+data/raw/classification/Train/meningioma/M_838_RO_.jpg,1,1,0.048220,0.857401,0.041238,0.053141
+data/raw/classification/Train/meningioma/M_838_VF_.jpg,1,1,0.044946,0.868589,0.036715,0.049751
+data/raw/classification/Train/meningioma/M_839_RO_.jpg,1,1,0.045034,0.867444,0.038174,0.049348
+data/raw/classification/Train/meningioma/M_840_VF_.jpg,1,1,0.053614,0.847311,0.044555,0.054520
+data/raw/classification/Train/meningioma/M_841_VF_.jpg,1,1,0.056374,0.853061,0.044241,0.046324
+data/raw/classification/Train/meningioma/M_842.jpg,1,1,0.042259,0.872281,0.036531,0.048930
+data/raw/classification/Train/meningioma/M_842_BR_.jpg,1,1,0.041947,0.871693,0.036708,0.049652
+data/raw/classification/Train/meningioma/M_842_DA_.jpg,1,1,0.043036,0.868816,0.036940,0.051208
+data/raw/classification/Train/meningioma/M_842_RO_.jpg,1,1,0.041213,0.877284,0.035883,0.045620
+data/raw/classification/Train/meningioma/M_842_SP_.jpg,1,1,0.040405,0.878327,0.035806,0.045462
+data/raw/classification/Train/meningioma/M_842_VF_.jpg,1,1,0.043581,0.863059,0.038586,0.054775
+data/raw/classification/Train/meningioma/M_845_HF_.jpg,1,0,0.918516,0.029886,0.025036,0.026562
+data/raw/classification/Train/meningioma/M_845_RO_.jpg,1,1,0.049467,0.855935,0.039407,0.055192
+data/raw/classification/Train/meningioma/M_848_VF_.jpg,1,1,0.039537,0.878433,0.035884,0.046147
+data/raw/classification/Train/meningioma/M_849_RO_.jpg,1,1,0.033972,0.889938,0.034358,0.041732
+data/raw/classification/Train/meningioma/M_849_VF_.jpg,1,1,0.037048,0.889452,0.034198,0.039301
+data/raw/classification/Train/meningioma/M_850_RO_.jpg,1,1,0.033632,0.891250,0.033298,0.041820
+data/raw/classification/Train/meningioma/M_850_VF_.jpg,1,1,0.035908,0.895659,0.032134,0.036300
+data/raw/classification/Train/meningioma/M_851_HF_.jpg,1,1,0.033460,0.894830,0.033168,0.038542
+data/raw/classification/Train/meningioma/M_851_RO_.jpg,1,1,0.038465,0.880771,0.036391,0.044373
+data/raw/classification/Train/meningioma/M_851_VF_.jpg,1,1,0.040212,0.879974,0.035480,0.044335
+data/raw/classification/Train/meningioma/M_852_VF_.jpg,1,1,0.047969,0.859078,0.041338,0.051615
+data/raw/classification/Train/meningioma/M_853_HF_.jpg,1,1,0.040586,0.874934,0.038534,0.045946
+data/raw/classification/Train/meningioma/M_853_RO_.jpg,1,1,0.037049,0.889925,0.033364,0.039662
+data/raw/classification/Train/meningioma/M_854_DA_.jpg,1,1,0.045284,0.859128,0.040008,0.055580
+data/raw/classification/Train/meningioma/M_854_HF_.jpg,1,1,0.043484,0.862215,0.041399,0.052902
+data/raw/classification/Train/meningioma/M_856_HF_.jpg,1,1,0.053397,0.843508,0.043355,0.059740
+data/raw/classification/Train/meningioma/M_856_RO_.jpg,1,1,0.056650,0.829884,0.046780,0.066686
+data/raw/classification/Train/meningioma/M_856_VF_.jpg,1,1,0.063425,0.816394,0.051491,0.068691
+data/raw/classification/Train/meningioma/M_863_RO_.jpg,1,1,0.037957,0.882626,0.036440,0.042977
+data/raw/classification/Train/meningioma/M_865_VF_.jpg,1,1,0.039294,0.883937,0.035224,0.041545
+data/raw/classification/Train/meningioma/M_866_RO_.jpg,1,1,0.037250,0.878003,0.034740,0.050007
+data/raw/classification/Train/meningioma/M_866_VF_.jpg,1,1,0.042271,0.874341,0.036962,0.046426
+data/raw/classification/Train/meningioma/M_868_RO_.jpg,1,1,0.034883,0.888031,0.033283,0.043803
+data/raw/classification/Train/meningioma/M_868_VF_.jpg,1,1,0.040469,0.878583,0.037394,0.043554
+data/raw/classification/Train/meningioma/M_869_VF_.jpg,1,1,0.042671,0.872983,0.039211,0.045134
+data/raw/classification/Train/meningioma/M_879_HF_.jpg,1,1,0.039459,0.877341,0.037791,0.045409
+data/raw/classification/Train/meningioma/M_880_VF_.jpg,1,1,0.041868,0.871087,0.036991,0.050054
+data/raw/classification/Train/meningioma/M_881.jpg,1,1,0.037767,0.877880,0.036496,0.047856
+data/raw/classification/Train/meningioma/M_881_BR_.jpg,1,1,0.038390,0.875091,0.037198,0.049322
+data/raw/classification/Train/meningioma/M_881_DA_.jpg,1,1,0.040994,0.871467,0.038312,0.049228
+data/raw/classification/Train/meningioma/M_881_SP_.jpg,1,1,0.038398,0.876676,0.035925,0.049001
+data/raw/classification/Train/meningioma/M_881_VF_.jpg,1,1,0.041651,0.871024,0.035142,0.052183
+data/raw/classification/Train/meningioma/M_882_RO_.jpg,1,1,0.039155,0.878512,0.036626,0.045707
+data/raw/classification/Train/meningioma/M_884_RO_.jpg,1,1,0.039013,0.880728,0.036158,0.044101
+data/raw/classification/Train/meningioma/M_884_VF_.jpg,1,1,0.041910,0.868206,0.039046,0.050838
+data/raw/classification/Train/meningioma/M_885.jpg,1,1,0.037312,0.884199,0.033031,0.045459
+data/raw/classification/Train/meningioma/M_885_BR_.jpg,1,1,0.037817,0.881760,0.033498,0.046925
+data/raw/classification/Train/meningioma/M_885_DA_.jpg,1,1,0.037969,0.884776,0.033184,0.044071
+data/raw/classification/Train/meningioma/M_885_SP_.jpg,1,1,0.038129,0.881390,0.034040,0.046442
+data/raw/classification/Train/meningioma/M_887_VF_.jpg,1,1,0.036617,0.887253,0.034146,0.041984
+data/raw/classification/Train/meningioma/Te-me_0064.jpg,1,0,0.927918,0.023589,0.019872,0.028621
+data/raw/classification/Train/meningioma/Te-me_0067.jpg,1,1,0.065607,0.814394,0.058270,0.061729
+data/raw/classification/Train/meningioma/Te-me_0085.jpg,1,1,0.063108,0.821373,0.047596,0.067923
+data/raw/classification/Train/meningioma/Te-me_0092.jpg,1,1,0.063421,0.821500,0.051959,0.063120
+data/raw/classification/Train/meningioma/Te-me_0099.jpg,1,1,0.057252,0.805469,0.055257,0.082023
+data/raw/classification/Train/meningioma/Te-me_0100.jpg,1,1,0.064395,0.815822,0.044396,0.075386
+data/raw/classification/Train/meningioma/Te-me_0115.jpg,1,2,0.102294,0.219252,0.582946,0.095508
+data/raw/classification/Train/meningioma/Te-me_0129.jpg,1,1,0.034218,0.883280,0.036090,0.046412
+data/raw/classification/Train/meningioma/Te-me_0141.jpg,1,1,0.073100,0.820918,0.054071,0.051912
+data/raw/classification/Train/meningioma/Te-me_0173.jpg,1,1,0.047849,0.856094,0.038996,0.057061
+data/raw/classification/Train/meningioma/Te-me_0184.jpg,1,1,0.038688,0.872105,0.037448,0.051759
+data/raw/classification/Train/meningioma/Te-me_0187.jpg,1,1,0.035318,0.894993,0.032552,0.037137
+data/raw/classification/Train/meningioma/Te-me_0195.jpg,1,1,0.035867,0.887589,0.032943,0.043601
+data/raw/classification/Train/meningioma/Te-me_0202.jpg,1,1,0.044694,0.857281,0.042689,0.055337
+data/raw/classification/Train/meningioma/Te-me_0204.jpg,1,1,0.041297,0.859942,0.042400,0.056361
+data/raw/classification/Train/meningioma/Te-me_0210.jpg,1,1,0.040121,0.869801,0.038070,0.052008
+data/raw/classification/Train/meningioma/Te-me_0211.jpg,1,1,0.036112,0.881957,0.034233,0.047698
+data/raw/classification/Train/meningioma/Te-me_0214.jpg,1,1,0.032785,0.896728,0.031908,0.038579
+data/raw/classification/Train/meningioma/Te-me_0215.jpg,1,1,0.035471,0.886134,0.034136,0.044259
+data/raw/classification/Train/meningioma/Te-me_0227.jpg,1,1,0.041393,0.869245,0.039314,0.050048
+data/raw/classification/Train/meningioma/Te-me_0228.jpg,1,1,0.036205,0.887455,0.036400,0.039940
+data/raw/classification/Train/meningioma/Te-me_0229.jpg,1,1,0.039722,0.869501,0.039200,0.051577
+data/raw/classification/Train/meningioma/Te-me_0230.jpg,1,1,0.043186,0.875752,0.039066,0.041996
+data/raw/classification/Train/meningioma/Te-me_0232.jpg,1,1,0.037174,0.878907,0.037869,0.046050
+data/raw/classification/Train/meningioma/Te-me_0242.jpg,1,1,0.035005,0.889528,0.034207,0.041261
+data/raw/classification/Train/meningioma/Te-me_0251.jpg,1,1,0.047365,0.848641,0.055166,0.048829
+data/raw/classification/Train/meningioma/Te-me_0254.jpg,1,0,0.516957,0.361330,0.066556,0.055157
+data/raw/classification/Train/meningioma/Te-me_0255.jpg,1,1,0.036631,0.883289,0.038597,0.041484
+data/raw/classification/Train/meningioma/Te-me_0260.jpg,1,1,0.043853,0.873167,0.037715,0.045265
+data/raw/classification/Train/meningioma/Te-me_0265.jpg,1,1,0.040961,0.871577,0.037264,0.050197
+data/raw/classification/Train/meningioma/Te-me_0285.jpg,1,1,0.036491,0.886233,0.034686,0.042591
+data/raw/classification/Train/meningioma/Te-me_0297.jpg,1,1,0.051206,0.832257,0.051451,0.065086
+data/raw/classification/Train/meningioma/Tr-me_0104.jpg,1,1,0.044765,0.851632,0.049418,0.054185
+data/raw/classification/Train/meningioma/Tr-me_0105.jpg,1,1,0.041818,0.874917,0.040304,0.042961
+data/raw/classification/Train/meningioma/Tr-me_0112.jpg,1,1,0.039578,0.881473,0.036112,0.042838
+data/raw/classification/Train/meningioma/Tr-me_0119.jpg,1,1,0.049461,0.854832,0.042068,0.053639
+data/raw/classification/Train/meningioma/Tr-me_0155.jpg,1,1,0.034934,0.895384,0.032995,0.036687
+data/raw/classification/Train/meningioma/Tr-me_0156.jpg,1,1,0.033021,0.895756,0.032441,0.038782
+data/raw/classification/Train/meningioma/Tr-me_0157.jpg,1,1,0.032297,0.898899,0.031573,0.037231
+data/raw/classification/Train/meningioma/Tr-me_0158.jpg,1,1,0.033330,0.897320,0.032825,0.036525
+data/raw/classification/Train/meningioma/Tr-me_0172.jpg,1,1,0.052733,0.836027,0.048701,0.062539
+data/raw/classification/Train/meningioma/Tr-me_0173.jpg,1,1,0.046607,0.852038,0.040594,0.060761
+data/raw/classification/Train/meningioma/Tr-me_0174.jpg,1,1,0.048917,0.843228,0.047522,0.060334
+data/raw/classification/Train/meningioma/Tr-me_0175.jpg,1,1,0.055815,0.850103,0.051081,0.043000
+data/raw/classification/Train/meningioma/Tr-me_0185.jpg,1,1,0.055092,0.843284,0.045851,0.055773
+data/raw/classification/Train/meningioma/Tr-me_0193.jpg,1,1,0.063421,0.821500,0.051959,0.063120
+data/raw/classification/Train/meningioma/Tr-me_0195.jpg,1,0,0.921240,0.028780,0.024133,0.025848
+data/raw/classification/Train/meningioma/Tr-me_0200.jpg,1,1,0.056287,0.822623,0.047419,0.073671
+data/raw/classification/Train/meningioma/Tr-me_0202.jpg,1,0,0.815610,0.064607,0.047676,0.072106
+data/raw/classification/Train/meningioma/Tr-me_0204.jpg,1,1,0.111333,0.696718,0.101982,0.089967
+data/raw/classification/Train/meningioma/Tr-me_0205.jpg,1,1,0.070806,0.826210,0.058165,0.044819
+data/raw/classification/Train/meningioma/Tr-me_0216.jpg,1,3,0.034480,0.032634,0.030614,0.902271
+data/raw/classification/Train/meningioma/Tr-me_0221.jpg,1,1,0.043964,0.868840,0.038358,0.048838
+data/raw/classification/Train/meningioma/Tr-me_0224.jpg,1,1,0.072899,0.826310,0.053027,0.047764
+data/raw/classification/Train/meningioma/Tr-me_0225.jpg,1,1,0.043431,0.872805,0.039739,0.044025
+data/raw/classification/Train/meningioma/Tr-me_0229.jpg,1,1,0.047279,0.874647,0.036753,0.041321
+data/raw/classification/Train/meningioma/Tr-me_0230.jpg,1,1,0.067904,0.825852,0.047057,0.059186
+data/raw/classification/Train/meningioma/Tr-me_0231.jpg,1,1,0.043123,0.869760,0.037539,0.049579
+data/raw/classification/Train/meningioma/Tr-me_0233.jpg,1,1,0.043654,0.869701,0.038163,0.048483
+data/raw/classification/Train/meningioma/Tr-me_0235.jpg,1,1,0.048755,0.860176,0.041754,0.049315
+data/raw/classification/Train/meningioma/Tr-me_0236.jpg,1,1,0.057934,0.842037,0.045612,0.054417
+data/raw/classification/Train/meningioma/Tr-me_0239.jpg,1,0,0.885877,0.049232,0.033534,0.031357
+data/raw/classification/Train/meningioma/Tr-me_0240.jpg,1,1,0.039188,0.886348,0.035091,0.039374
+data/raw/classification/Train/meningioma/Tr-me_0241.jpg,1,1,0.046746,0.851402,0.039540,0.062312
+data/raw/classification/Train/meningioma/Tr-me_0245.jpg,1,1,0.065607,0.814394,0.058270,0.061729
+data/raw/classification/Train/meningioma/Tr-me_0262.jpg,1,1,0.063108,0.821373,0.047596,0.067923
+data/raw/classification/Train/meningioma/Tr-me_0276.jpg,1,1,0.057252,0.805469,0.055257,0.082023
+data/raw/classification/Train/meningioma/Tr-me_0277.jpg,1,1,0.064395,0.815822,0.044396,0.075386
+data/raw/classification/Train/meningioma/Tr-me_0281.jpg,1,1,0.055815,0.850103,0.051081,0.043000
+data/raw/classification/Train/meningioma/Tr-me_0288.jpg,1,1,0.036889,0.890003,0.033198,0.039910
+data/raw/classification/Train/meningioma/Tr-me_0315.jpg,1,1,0.048335,0.859199,0.046964,0.045502
+data/raw/classification/Train/meningioma/Tr-me_0330.jpg,1,1,0.042866,0.863354,0.039053,0.054727
+data/raw/classification/Train/meningioma/Tr-me_0334.jpg,1,1,0.040056,0.876135,0.036377,0.047432
+data/raw/classification/Train/meningioma/Tr-me_0359.jpg,1,3,0.025081,0.032891,0.028565,0.913463
+data/raw/classification/Train/meningioma/Tr-me_0360.jpg,1,3,0.032704,0.039131,0.028241,0.899925
+data/raw/classification/Train/meningioma/Tr-me_0362.jpg,1,1,0.068401,0.810036,0.063692,0.057871
+data/raw/classification/Train/meningioma/Tr-me_0375.jpg,1,1,0.042355,0.873481,0.041718,0.042446
+data/raw/classification/Train/meningioma/Tr-me_0387.jpg,1,1,0.043565,0.860410,0.041051,0.054974
+data/raw/classification/Train/meningioma/Tr-me_0398.jpg,1,1,0.042179,0.863674,0.041271,0.052876
+data/raw/classification/Train/meningioma/Tr-me_0402.jpg,1,1,0.034923,0.891570,0.032839,0.040668
+data/raw/classification/Train/meningioma/Tr-me_0413.jpg,1,1,0.034306,0.892724,0.032881,0.040090
+data/raw/classification/Train/meningioma/Tr-me_0416.jpg,1,1,0.040438,0.878099,0.037418,0.044045
+data/raw/classification/Train/meningioma/Tr-me_0426.jpg,1,1,0.042297,0.869452,0.038076,0.050176
+data/raw/classification/Train/meningioma/Tr-me_0439.jpg,1,1,0.032820,0.894145,0.034095,0.038940
+data/raw/classification/Train/meningioma/Tr-me_0443.jpg,1,1,0.038411,0.878016,0.037605,0.045968
+data/raw/classification/Train/meningioma/Tr-me_0444.jpg,1,1,0.035465,0.883179,0.036713,0.044643
+data/raw/classification/Train/meningioma/Tr-me_0454.jpg,1,1,0.043991,0.859559,0.040342,0.056108
+data/raw/classification/Train/meningioma/Tr-me_0471.jpg,1,1,0.035509,0.888372,0.035082,0.041037
+data/raw/classification/Train/meningioma/Tr-me_0477.jpg,1,1,0.042283,0.865311,0.038681,0.053726
+data/raw/classification/Train/meningioma/Tr-me_0483.jpg,1,1,0.033771,0.895114,0.030557,0.040559
+data/raw/classification/Train/meningioma/Tr-me_0489.jpg,1,1,0.040178,0.878123,0.037560,0.044139
+data/raw/classification/Train/meningioma/Tr-me_0491.jpg,1,1,0.041895,0.869100,0.039779,0.049226
+data/raw/classification/Train/meningioma/Tr-me_0494.jpg,1,1,0.036818,0.882924,0.037327,0.042931
+data/raw/classification/Train/meningioma/Tr-me_0495.jpg,1,1,0.032990,0.898671,0.034169,0.034169
+data/raw/classification/Train/meningioma/Tr-me_0496.jpg,1,1,0.045960,0.863351,0.041719,0.048969
+data/raw/classification/Train/meningioma/Tr-me_0521.jpg,1,1,0.040140,0.882878,0.034371,0.042611
+data/raw/classification/Train/meningioma/Tr-me_0524.jpg,1,1,0.039700,0.877113,0.035795,0.047392
+data/raw/classification/Train/meningioma/Tr-me_0528.jpg,1,1,0.036741,0.887839,0.033676,0.041744
+data/raw/classification/Train/meningioma/Tr-me_0531.jpg,1,1,0.033680,0.890876,0.034737,0.040707
+data/raw/classification/Train/meningioma/Tr-me_0537.jpg,1,1,0.036750,0.876363,0.037161,0.049726
+data/raw/classification/Train/meningioma/Tr-me_0539.jpg,1,1,0.039449,0.871668,0.037482,0.051401
+data/raw/classification/Train/meningioma/Tr-me_0544.jpg,1,1,0.039214,0.877493,0.036491,0.046803
+data/raw/classification/Train/meningioma/Tr-me_0547.jpg,1,1,0.035797,0.885693,0.033042,0.045468
+data/raw/classification/Train/meningioma/Tr-me_0548.jpg,1,1,0.035911,0.885786,0.033124,0.045178
+data/raw/classification/Train/meningioma/Tr-me_0551.jpg,1,1,0.038580,0.883205,0.033902,0.044313
+data/raw/classification/Train/meningioma/Tr-me_0556.jpg,1,1,0.036878,0.881369,0.036152,0.045601
+data/raw/classification/Train/meningioma/Tr-me_0594.jpg,1,1,0.121090,0.574372,0.068491,0.236048
+data/raw/classification/Train/meningioma/Tr-me_0600.jpg,1,1,0.031438,0.906640,0.030113,0.031808
+data/raw/classification/Train/meningioma/Tr-me_0609.jpg,1,1,0.039934,0.879709,0.036159,0.044198
+data/raw/classification/Train/meningioma/Tr-me_0610.jpg,1,1,0.039961,0.873838,0.037676,0.048524
+data/raw/classification/Train/meningioma/Tr-me_0611.jpg,1,1,0.031918,0.903045,0.030416,0.034622
+data/raw/classification/Train/meningioma/Tr-me_0612.jpg,1,1,0.041653,0.871974,0.038459,0.047913
+data/raw/classification/Train/meningioma/Tr-me_0613.jpg,1,2,0.057252,0.404863,0.519409,0.018476
+data/raw/classification/Train/meningioma/Tr-me_0839.jpg,1,1,0.038229,0.876042,0.037606,0.048123
+data/raw/classification/Train/meningioma/Tr-me_0849.jpg,1,1,0.041828,0.866833,0.037765,0.053574
+data/raw/classification/Train/meningioma/Tr-me_0853.jpg,1,1,0.050144,0.839605,0.044189,0.066062
+data/raw/classification/Train/meningioma/Tr-me_0857.jpg,1,1,0.048612,0.851547,0.039996,0.059845
+data/raw/classification/Train/meningioma/Tr-me_0893.jpg,1,1,0.039583,0.868261,0.037873,0.054283
+data/raw/classification/Train/meningioma/Tr-me_0896.jpg,1,1,0.038029,0.869462,0.040194,0.052315
+data/raw/classification/Train/meningioma/Tr-me_0907.jpg,1,1,0.040168,0.869462,0.039059,0.051311
+data/raw/classification/Train/meningioma/Tr-me_0908.jpg,1,1,0.042660,0.866854,0.040916,0.049570
+data/raw/classification/Train/meningioma/Tr-me_0909.jpg,1,1,0.038607,0.880627,0.033970,0.046797
+data/raw/classification/Train/meningioma/Tr-me_0913.jpg,1,1,0.041062,0.869542,0.039021,0.050375
+data/raw/classification/Train/meningioma/Tr-me_0918.jpg,1,1,0.038962,0.878636,0.037767,0.044635
+data/raw/classification/Train/meningioma/Tr-me_0933.jpg,1,1,0.035991,0.891821,0.034177,0.038011
+data/raw/classification/Train/meningioma/Tr-me_0948.jpg,1,1,0.038766,0.884922,0.035195,0.041117
+data/raw/classification/Train/meningioma/Tr-me_0957.jpg,1,1,0.039675,0.875717,0.036737,0.047872
+data/raw/classification/Train/meningioma/Tr-me_0959.jpg,1,1,0.038905,0.877577,0.034964,0.048553
+data/raw/classification/Train/meningioma/Tr-me_0973.jpg,1,1,0.035201,0.885172,0.035383,0.044245
+data/raw/classification/Train/meningioma/Tr-me_0974.jpg,1,1,0.034187,0.885805,0.034292,0.045716
+data/raw/classification/Train/meningioma/Tr-me_0975.jpg,1,1,0.033685,0.887115,0.034016,0.045184
+data/raw/classification/Train/meningioma/Tr-me_0977.jpg,1,1,0.042364,0.859330,0.041575,0.056731
+data/raw/classification/Train/meningioma/Tr-me_0978.jpg,1,1,0.039812,0.871752,0.039304,0.049132
+data/raw/classification/Train/meningioma/Tr-me_0981.jpg,1,1,0.043663,0.864967,0.039197,0.052173
+data/raw/classification/Train/meningioma/Tr-me_0990.jpg,1,1,0.034138,0.890088,0.032607,0.043167
+data/raw/classification/Train/meningioma/Tr-me_1000.jpg,1,1,0.038670,0.880434,0.035395,0.045500
+data/raw/classification/Train/meningioma/Tr-me_1001.jpg,1,1,0.038047,0.880408,0.035656,0.045889
+data/raw/classification/Train/meningioma/Tr-me_1004.jpg,1,0,0.470285,0.405663,0.064075,0.059977
+data/raw/classification/Train/meningioma/Tr-me_1010.jpg,1,1,0.040547,0.869915,0.039880,0.049658
+data/raw/classification/Train/meningioma/Tr-me_1017.jpg,1,1,0.035218,0.886871,0.035340,0.042571
+data/raw/classification/Train/meningioma/Tr-me_1019.jpg,1,1,0.038955,0.871702,0.037405,0.051938
+data/raw/classification/Train/meningioma/Tr-me_1020.jpg,1,1,0.040996,0.866648,0.039234,0.053121
+data/raw/classification/Train/meningioma/Tr-me_1021.jpg,1,1,0.039544,0.871648,0.039881,0.048926
+data/raw/classification/Train/meningioma/Tr-me_1025.jpg,1,1,0.055915,0.823146,0.067508,0.053431
+data/raw/classification/Train/meningioma/Tr-me_1026.jpg,1,1,0.046913,0.860801,0.045943,0.046344
+data/raw/classification/Train/meningioma/Tr-me_1053.jpg,1,1,0.043122,0.872189,0.037679,0.047011
+data/raw/classification/Train/meningioma/Tr-me_1055.jpg,1,1,0.041987,0.870520,0.038148,0.049345
+data/raw/classification/Train/meningioma/Tr-me_1056.jpg,1,1,0.052537,0.844962,0.062118,0.040383
+data/raw/classification/Train/meningioma/Tr-me_1057.jpg,1,1,0.036840,0.893876,0.034118,0.035166
+data/raw/classification/Train/meningioma/Tr-me_1062.jpg,1,1,0.051248,0.844863,0.048297,0.055592
+data/raw/classification/Train/meningioma/Tr-me_1064.jpg,1,0,0.545725,0.371323,0.045803,0.037149
+data/raw/classification/Train/meningioma/Tr-me_1102.jpg,1,1,0.036059,0.882587,0.034866,0.046488
+data/raw/classification/Train/meningioma/Tr-me_1103.jpg,1,1,0.035518,0.892701,0.032502,0.039279
+data/raw/classification/Train/meningioma/Tr-me_1105.jpg,1,1,0.076887,0.833984,0.042899,0.046230
+data/raw/classification/Train/meningioma/Tr-me_1119.jpg,1,1,0.050521,0.872834,0.045905,0.030740
+data/raw/classification/Train/meningioma/Tr-me_1127.jpg,1,1,0.047084,0.850265,0.041411,0.061240
+data/raw/classification/Train/meningioma/Tr-me_1128.jpg,1,1,0.042816,0.868413,0.040272,0.048499
+data/raw/classification/Train/meningioma/Tr-me_1131.jpg,1,1,0.042305,0.870338,0.036102,0.051255
+data/raw/classification/Train/meningioma/Tr-me_1132.jpg,1,1,0.035831,0.893355,0.033038,0.037777
+data/raw/classification/Train/meningioma/Tr-me_1133.jpg,1,1,0.035254,0.892122,0.033355,0.039268
+data/raw/classification/Train/meningioma/Tr-me_1138.jpg,1,1,0.039944,0.874875,0.039179,0.046002
+data/raw/classification/Train/meningioma/Tr-me_1142.jpg,1,1,0.051671,0.845107,0.043865,0.059357
+data/raw/classification/Train/meningioma/Tr-me_1146.jpg,1,1,0.040113,0.869814,0.039631,0.050443
+data/raw/classification/Train/meningioma/Tr-me_1156.jpg,1,1,0.042638,0.876820,0.036990,0.043552
+data/raw/classification/Train/meningioma/Tr-me_1157.jpg,1,1,0.041074,0.879507,0.037199,0.042221
+data/raw/classification/Train/meningioma/Tr-me_1172.jpg,1,1,0.042366,0.862723,0.044356,0.050556
+data/raw/classification/Train/meningioma/Tr-me_1174.jpg,1,1,0.114157,0.774600,0.058333,0.052910
+data/raw/classification/Train/meningioma/Tr-me_1188.jpg,1,1,0.040750,0.876236,0.037235,0.045778
+data/raw/classification/Train/meningioma/Tr-me_1191.jpg,1,1,0.043479,0.871733,0.039694,0.045094
+data/raw/classification/Train/meningioma/Tr-me_1199.jpg,1,1,0.032378,0.897325,0.032180,0.038116
+data/raw/classification/Train/meningioma/Tr-me_1201.jpg,1,1,0.043430,0.863771,0.040801,0.051999
+data/raw/classification/Train/meningioma/Tr-me_1206.jpg,1,2,0.065761,0.233385,0.658135,0.042719
+data/raw/classification/Train/meningioma/Tr-me_1217.jpg,1,1,0.039902,0.876182,0.038074,0.045842
+data/raw/classification/Train/meningioma/Tr-me_1227.jpg,1,1,0.042942,0.870985,0.040210,0.045863
+data/raw/classification/Train/meningioma/Tr-me_1231.jpg,1,1,0.034327,0.891239,0.033604,0.040830
+data/raw/classification/Train/meningioma/Tr-me_1242.jpg,1,1,0.035561,0.892922,0.033022,0.038495
+data/raw/classification/Train/meningioma/Tr-me_1299.jpg,1,1,0.041648,0.875058,0.037161,0.046133
+data/raw/classification/Train/meningioma/Tr-me_1336.jpg,1,2,0.052971,0.040615,0.883052,0.023362
+data/raw/classification/Train/no tumor/1587.jpg,3,3,0.042008,0.039573,0.038285,0.880133
+data/raw/classification/Train/no tumor/1614.jpg,3,0,0.715152,0.062528,0.048782,0.173538
+data/raw/classification/Train/no tumor/1621.jpg,3,3,0.034425,0.041031,0.038560,0.885985
+data/raw/classification/Train/no tumor/1628.jpg,3,3,0.041721,0.048687,0.035735,0.873857
+data/raw/classification/Train/no tumor/1632.jpg,3,0,0.715152,0.062528,0.048782,0.173538
+data/raw/classification/Train/no tumor/1633.jpg,3,3,0.041608,0.052332,0.038111,0.867949
+data/raw/classification/Train/no tumor/1645.jpg,3,3,0.040523,0.050438,0.037106,0.871934
+data/raw/classification/Train/no tumor/1657.jpg,3,3,0.032615,0.041013,0.029112,0.897261
+data/raw/classification/Train/no tumor/1672.jpg,3,3,0.039563,0.044364,0.032669,0.883404
+data/raw/classification/Train/no tumor/1674.jpg,3,3,0.030293,0.037543,0.028203,0.903961
+data/raw/classification/Train/no tumor/1677.jpg,3,3,0.034660,0.045700,0.033358,0.886281
+data/raw/classification/Train/no tumor/1691.jpg,3,3,0.035978,0.046129,0.034804,0.883088
+data/raw/classification/Train/no tumor/1692.jpg,3,3,0.034824,0.040679,0.035340,0.889157
+data/raw/classification/Train/no tumor/1697.jpg,3,3,0.035620,0.042218,0.028216,0.893946
+data/raw/classification/Train/no tumor/1706.jpg,3,3,0.328544,0.071615,0.059275,0.540566
+data/raw/classification/Train/no tumor/1711.jpg,3,3,0.034434,0.042215,0.034674,0.888677
+data/raw/classification/Train/no tumor/1723.jpg,3,3,0.038135,0.048580,0.034770,0.878515
+data/raw/classification/Train/no tumor/1727.jpg,3,3,0.037025,0.045220,0.031791,0.885964
+data/raw/classification/Train/no tumor/1736.jpg,3,3,0.038771,0.040514,0.029805,0.890910
+data/raw/classification/Train/no tumor/1741.jpg,3,3,0.038761,0.039822,0.033528,0.887889
+data/raw/classification/Train/no tumor/1762.jpg,3,3,0.086592,0.045337,0.039032,0.829039
+data/raw/classification/Train/no tumor/1770.jpg,3,3,0.042037,0.044512,0.035939,0.877513
+data/raw/classification/Train/no tumor/1771.jpg,3,3,0.038691,0.043798,0.032040,0.885471
+data/raw/classification/Train/no tumor/1777.jpg,3,3,0.035124,0.038209,0.029299,0.897368
+data/raw/classification/Train/no tumor/1801.jpg,3,3,0.040092,0.042151,0.037776,0.879981
+data/raw/classification/Train/no tumor/1804.jpg,3,3,0.032967,0.034865,0.032075,0.900093
+data/raw/classification/Train/no tumor/1817.jpg,3,1,0.061305,0.591975,0.310461,0.036259
+data/raw/classification/Train/no tumor/1821.jpg,3,0,0.909040,0.024561,0.026658,0.039741
+data/raw/classification/Train/no tumor/1831.jpg,3,3,0.041640,0.050572,0.035210,0.872578
+data/raw/classification/Train/no tumor/1832.jpg,3,3,0.033257,0.041532,0.028897,0.896313
+data/raw/classification/Train/no tumor/1835.jpg,3,3,0.042131,0.044973,0.035850,0.877047
+data/raw/classification/Train/no tumor/1838.jpg,3,3,0.031958,0.038206,0.031908,0.897929
+data/raw/classification/Train/no tumor/1845.jpg,3,3,0.037550,0.047884,0.034254,0.880312
+data/raw/classification/Train/no tumor/1847.jpg,3,3,0.035296,0.038920,0.027728,0.898056
+data/raw/classification/Train/no tumor/1854.jpg,3,3,0.048559,0.059698,0.040848,0.850895
+data/raw/classification/Train/no tumor/1855.jpg,3,3,0.033622,0.038876,0.028872,0.898630
+data/raw/classification/Train/no tumor/1860.jpg,3,3,0.035117,0.038231,0.029347,0.897305
+data/raw/classification/Train/no tumor/1872.jpg,3,3,0.038871,0.047673,0.034512,0.878944
+data/raw/classification/Train/no tumor/1874.jpg,3,3,0.043806,0.051922,0.038045,0.866226
+data/raw/classification/Train/no tumor/1879.jpg,3,3,0.040158,0.046500,0.032870,0.880473
+data/raw/classification/Train/no tumor/1924.jpg,3,3,0.032124,0.034802,0.029485,0.903589
+data/raw/classification/Train/no tumor/35 no.jpg,3,3,0.036349,0.041238,0.031150,0.891264
+data/raw/classification/Train/no tumor/image(13).jpg,3,3,0.034295,0.042084,0.034734,0.888887
+data/raw/classification/Train/no tumor/image(140) - Copy.jpg,3,3,0.042128,0.043047,0.036043,0.878782
+data/raw/classification/Train/no tumor/image(140).jpg,3,3,0.042128,0.043047,0.036043,0.878782
+data/raw/classification/Train/no tumor/image(147) - Copy.jpg,3,3,0.041978,0.042762,0.034382,0.880878
+data/raw/classification/Train/no tumor/image(147).jpg,3,3,0.041978,0.042762,0.034382,0.880878
+data/raw/classification/Train/no tumor/image(158) - Copy.jpg,3,3,0.044475,0.041218,0.032725,0.881582
+data/raw/classification/Train/no tumor/image(158).jpg,3,3,0.044475,0.041218,0.032725,0.881582
+data/raw/classification/Train/no tumor/image(16) - Copy.jpg,3,0,0.747106,0.059853,0.044484,0.148557
+data/raw/classification/Train/no tumor/image(16).jpg,3,0,0.747106,0.059853,0.044484,0.148557
+data/raw/classification/Train/no tumor/image(162).jpg,3,3,0.029215,0.033634,0.028357,0.908793
+data/raw/classification/Train/no tumor/image(179).jpg,3,3,0.043396,0.053054,0.035395,0.868155
+data/raw/classification/Train/no tumor/image(191).jpg,3,3,0.043670,0.052392,0.033488,0.870449
+data/raw/classification/Train/no tumor/N16.jpg,3,1,0.064554,0.805464,0.072060,0.057923
+data/raw/classification/Train/no tumor/N17.jpg,3,1,0.066038,0.799613,0.077628,0.056721
+data/raw/classification/Train/no tumor/N22.JPG,3,1,0.115393,0.569772,0.078183,0.236652
+data/raw/classification/Train/no tumor/N_368_RO_.jpg,3,3,0.038681,0.039309,0.040384,0.881627
+data/raw/classification/Train/no tumor/N_369_RO_.jpg,3,3,0.043497,0.044091,0.035681,0.876731
+data/raw/classification/Train/no tumor/N_371.jpg,3,3,0.032513,0.034626,0.032584,0.900278
+data/raw/classification/Train/no tumor/N_371_BR_.jpg,3,3,0.032055,0.034056,0.034451,0.899438
+data/raw/classification/Train/no tumor/N_371_DA_.jpg,3,3,0.033975,0.036220,0.034581,0.895225
+data/raw/classification/Train/no tumor/N_371_SP_.jpg,3,3,0.046850,0.047277,0.046672,0.859201
+data/raw/classification/Train/no tumor/N_375_RO_.jpg,3,3,0.024011,0.029449,0.038396,0.908144
+data/raw/classification/Train/no tumor/N_376_VF_.jpg,3,3,0.030668,0.035578,0.027864,0.905889
+data/raw/classification/Train/no tumor/N_377_RO_.jpg,3,3,0.036632,0.036895,0.034376,0.892097
+data/raw/classification/Train/no tumor/N_378_RO_.jpg,3,3,0.039545,0.031469,0.033185,0.895800
+data/raw/classification/Train/no tumor/N_379.jpg,3,3,0.032698,0.035627,0.029926,0.901749
+data/raw/classification/Train/no tumor/N_379_BR_.jpg,3,3,0.031637,0.034972,0.030026,0.903365
+data/raw/classification/Train/no tumor/N_379_DA_.jpg,3,3,0.033378,0.034704,0.033591,0.898327
+data/raw/classification/Train/no tumor/N_379_SP_.jpg,3,3,0.041734,0.039085,0.035498,0.883684
+data/raw/classification/Train/no tumor/N_381_HF_.jpg,3,3,0.044628,0.053468,0.038056,0.863848
+data/raw/classification/Train/no tumor/N_381_VF_.jpg,3,3,0.043056,0.050694,0.037308,0.868941
+data/raw/classification/Train/no tumor/N_382_HF_.jpg,3,3,0.043927,0.053328,0.037074,0.865671
+data/raw/classification/Train/no tumor/N_382_VF_.jpg,3,3,0.043223,0.051140,0.037252,0.868385
+data/raw/classification/Train/no tumor/N_383.jpg,3,3,0.035444,0.043483,0.035956,0.885117
+data/raw/classification/Train/no tumor/N_383_BR_.jpg,3,3,0.034423,0.042884,0.036790,0.885903
+data/raw/classification/Train/no tumor/N_383_DA_.jpg,3,3,0.037575,0.045168,0.035392,0.881866
+data/raw/classification/Train/no tumor/N_383_SP_.jpg,3,3,0.036736,0.036852,0.039530,0.886882
+data/raw/classification/Train/no tumor/N_384_HF_.jpg,3,3,0.034637,0.043087,0.034248,0.888027
+data/raw/classification/Train/no tumor/N_384_VF_.jpg,3,3,0.041282,0.045403,0.036604,0.876712
+data/raw/classification/Train/no tumor/N_385_HF_.jpg,3,3,0.043332,0.055198,0.035423,0.866047
+data/raw/classification/Train/no tumor/N_387_HF_.jpg,3,3,0.037601,0.042605,0.029898,0.889897
+data/raw/classification/Train/no tumor/N_390_HF_.jpg,3,3,0.037468,0.043893,0.035050,0.883589
+data/raw/classification/Train/no tumor/N_390_VF_.jpg,3,3,0.039159,0.044431,0.037126,0.879284
+data/raw/classification/Train/no tumor/N_391.jpg,3,3,0.036228,0.042831,0.030081,0.890860
+data/raw/classification/Train/no tumor/N_391_BR_.jpg,3,3,0.036525,0.043192,0.030029,0.890255
+data/raw/classification/Train/no tumor/N_391_DA_.jpg,3,3,0.038538,0.044616,0.031061,0.885785
+data/raw/classification/Train/no tumor/N_391_SP_.jpg,3,3,0.037735,0.046260,0.034644,0.881362
+data/raw/classification/Train/no tumor/N_391_VF_.jpg,3,3,0.034628,0.041826,0.029059,0.894487
+data/raw/classification/Train/no tumor/N_392.jpg,3,3,0.042157,0.050615,0.037301,0.869928
+data/raw/classification/Train/no tumor/N_392_BR_.jpg,3,3,0.041796,0.050215,0.036817,0.871172
+data/raw/classification/Train/no tumor/N_392_DA_.jpg,3,3,0.040148,0.048271,0.035389,0.876191
+data/raw/classification/Train/no tumor/N_392_RO_.jpg,3,3,0.036523,0.042729,0.035857,0.884891
+data/raw/classification/Train/no tumor/N_392_SP_.jpg,3,3,0.034772,0.044978,0.040081,0.880169
+data/raw/classification/Train/no tumor/N_393_HF_.jpg,3,3,0.036770,0.040584,0.032095,0.890551
+data/raw/classification/Train/no tumor/N_393_RO_.jpg,3,3,0.036427,0.040083,0.031406,0.892083
+data/raw/classification/Train/no tumor/N_397_RO_.jpg,3,3,0.036878,0.036439,0.028483,0.898200
+data/raw/classification/Train/no tumor/N_397_SP_.jpg,3,3,0.046637,0.050794,0.039566,0.863002
+data/raw/classification/Train/no tumor/N_398_HF_.jpg,3,3,0.035116,0.044667,0.035077,0.885139
+data/raw/classification/Train/no tumor/N_398_VF_.jpg,3,3,0.040077,0.042965,0.036429,0.880529
+data/raw/classification/Train/no tumor/N_399_HF_.jpg,3,3,0.042631,0.043838,0.033169,0.880362
+data/raw/classification/Train/no tumor/N_39_VF_.jpg,3,0,0.913788,0.027073,0.025576,0.033563
+data/raw/classification/Train/no tumor/N_400_HF_.jpg,3,3,0.045182,0.053897,0.037786,0.863134
+data/raw/classification/Train/no tumor/N_400_RO_.jpg,3,3,0.036234,0.042151,0.038391,0.883223
+data/raw/classification/Train/no tumor/N_400_VF_.jpg,3,3,0.044335,0.051428,0.037451,0.866787
+data/raw/classification/Train/no tumor/N_401_HF_.jpg,3,3,0.037088,0.043847,0.035290,0.883775
+data/raw/classification/Train/no tumor/N_401_VF_.jpg,3,3,0.039730,0.045702,0.035802,0.878766
+data/raw/classification/Train/no tumor/N_402_HF_.jpg,3,3,0.039449,0.040878,0.030243,0.889430
+data/raw/classification/Train/no tumor/N_404.jpg,3,3,0.042632,0.048953,0.035384,0.873031
+data/raw/classification/Train/no tumor/N_404_BR_.jpg,3,3,0.043177,0.049441,0.035766,0.871616
+data/raw/classification/Train/no tumor/N_404_DA_.jpg,3,3,0.041370,0.047776,0.035977,0.874877
+data/raw/classification/Train/no tumor/N_404_HF_.jpg,3,3,0.041321,0.048262,0.034537,0.875880
+data/raw/classification/Train/no tumor/N_404_SP_.jpg,3,3,0.040295,0.042937,0.046697,0.870072
+data/raw/classification/Train/no tumor/N_405_HF_.jpg,3,3,0.032866,0.022092,0.039726,0.905316
+data/raw/classification/Train/no tumor/N_406_HF_.jpg,3,3,0.037023,0.041331,0.031152,0.890494
+data/raw/classification/Train/no tumor/N_406_VF_.jpg,3,3,0.034539,0.038476,0.032498,0.894487
+data/raw/classification/Train/no tumor/N_407_RO_.jpg,3,3,0.038180,0.028489,0.029851,0.903479
+data/raw/classification/Train/no tumor/N_408_SP_.jpg,3,3,0.050153,0.057154,0.042063,0.850630
+data/raw/classification/Train/no tumor/N_411_HF_.jpg,3,3,0.041223,0.041806,0.031066,0.885905
+data/raw/classification/Train/no tumor/N_411_RO_.jpg,3,3,0.045311,0.033416,0.037316,0.883957
+data/raw/classification/Train/no tumor/N_413_HF_.jpg,3,3,0.038064,0.042519,0.029879,0.889538
+data/raw/classification/Train/no tumor/N_415_VF_.jpg,3,3,0.041542,0.046289,0.032551,0.879618
+data/raw/classification/Train/no tumor/N_416_RO_.jpg,3,3,0.024359,0.029754,0.037981,0.907907
+data/raw/classification/Train/no tumor/N_419_RO_.jpg,3,3,0.075208,0.045884,0.089907,0.789002
+data/raw/classification/Train/no tumor/N_419_VF_.jpg,3,3,0.042710,0.035119,0.033612,0.888558
+data/raw/classification/Train/no tumor/N_41_RO_.jpg,3,3,0.036632,0.036895,0.034376,0.892097
+data/raw/classification/Train/no tumor/N_420_HF_.jpg,3,3,0.037370,0.040173,0.028820,0.893638
+data/raw/classification/Train/no tumor/N_421_HF_.jpg,3,3,0.040070,0.046101,0.033735,0.880095
+data/raw/classification/Train/no tumor/N_422_RO_.jpg,3,3,0.042410,0.036224,0.032540,0.888826
+data/raw/classification/Train/no tumor/N_422_VF_.jpg,3,3,0.028853,0.023891,0.021168,0.926088
+data/raw/classification/Train/no tumor/N_423.jpg,3,3,0.034183,0.040357,0.035805,0.889655
+data/raw/classification/Train/no tumor/N_423_BR_.jpg,3,3,0.033180,0.039739,0.036330,0.890750
+data/raw/classification/Train/no tumor/N_423_DA_.jpg,3,3,0.036040,0.041473,0.036798,0.885689
+data/raw/classification/Train/no tumor/N_423_SP_.jpg,3,3,0.035727,0.041402,0.040267,0.882605
+data/raw/classification/Train/no tumor/N_424_HF_.jpg,3,3,0.043483,0.047300,0.034321,0.874897
+data/raw/classification/Train/no tumor/N_426_VF_.jpg,3,0,0.913788,0.027073,0.025576,0.033563
+data/raw/classification/Train/no tumor/N_428_HF_.jpg,3,3,0.086013,0.103395,0.248570,0.562022
+data/raw/classification/Train/no tumor/N_428_RO_.jpg,3,1,0.069811,0.827591,0.059620,0.042979
+data/raw/classification/Train/no tumor/N_429_RO_.jpg,3,3,0.029855,0.037617,0.037113,0.895415
+data/raw/classification/Train/no tumor/N_429_VF_.jpg,3,3,0.036313,0.046071,0.038036,0.879580
+data/raw/classification/Train/no tumor/N_42_RO_.jpg,3,3,0.038180,0.028489,0.029851,0.903479
+data/raw/classification/Train/no tumor/N_430_RO_.jpg,3,1,0.120693,0.582080,0.072019,0.225209
+data/raw/classification/Train/no tumor/N_431_VF_.jpg,3,3,0.045770,0.049120,0.034575,0.870534
+data/raw/classification/Train/no tumor/N_432.jpg,3,3,0.035546,0.041799,0.036829,0.885826
+data/raw/classification/Train/no tumor/N_432_BR_.jpg,3,3,0.035351,0.041351,0.036614,0.886684
+data/raw/classification/Train/no tumor/N_432_DA_.jpg,3,3,0.033531,0.037993,0.032650,0.895826
+data/raw/classification/Train/no tumor/N_432_HF_.jpg,3,3,0.036957,0.042945,0.036233,0.883866
+data/raw/classification/Train/no tumor/N_432_RO_.jpg,3,3,0.024064,0.026114,0.030375,0.919447
+data/raw/classification/Train/no tumor/N_432_SP_.jpg,3,3,0.032432,0.035004,0.036178,0.896386
+data/raw/classification/Train/no tumor/N_435_RO_.jpg,3,3,0.032113,0.033446,0.034320,0.900121
+data/raw/classification/Train/no tumor/N_435_VF_.jpg,3,3,0.034320,0.033720,0.035160,0.896801
+data/raw/classification/Train/no tumor/N_438_RO_.jpg,3,3,0.032074,0.036609,0.034439,0.896878
+data/raw/classification/Train/no tumor/N_43_HF_.jpg,3,3,0.037370,0.040173,0.028820,0.893638
+data/raw/classification/Train/no tumor/N_45_VF_.jpg,3,3,0.045770,0.049120,0.034575,0.870534
+data/raw/classification/Train/no tumor/N_46_HF_.jpg,3,3,0.040070,0.046101,0.033735,0.880095
+data/raw/classification/Train/no tumor/N_49_HF_.jpg,3,3,0.043927,0.053328,0.037074,0.865671
+data/raw/classification/Train/no tumor/N_49_VF_.jpg,3,3,0.043223,0.051140,0.037252,0.868385
+data/raw/classification/Train/no tumor/N_4_VF_.jpg,3,3,0.022714,0.023241,0.024763,0.929282
+data/raw/classification/Train/no tumor/N_50_HF_.jpg,3,3,0.043483,0.047300,0.034321,0.874897
+data/raw/classification/Train/no tumor/N_56_VF_.jpg,3,3,0.034539,0.038476,0.032498,0.894487
+data/raw/classification/Train/no tumor/N_58_HF_.jpg,3,3,0.036133,0.041226,0.032594,0.890046
+data/raw/classification/Train/no tumor/no 95.jpg,3,3,0.045791,0.053264,0.033896,0.867049
+data/raw/classification/Train/no tumor/no 98.jpg,3,3,0.041311,0.043571,0.029011,0.886107
+data/raw/classification/Train/no tumor/No12.jpg,3,3,0.025872,0.031708,0.028127,0.914294
+data/raw/classification/Train/no tumor/No16.jpg,3,3,0.029419,0.033869,0.035841,0.900871
+data/raw/classification/Train/no tumor/Te-no_0086.jpg,3,3,0.034874,0.040661,0.035320,0.889146
+data/raw/classification/Train/no tumor/Te-no_0094.jpg,3,3,0.034683,0.040746,0.036038,0.888533
+data/raw/classification/Train/no tumor/Te-no_0118.jpg,3,3,0.041759,0.048633,0.035737,0.873870
+data/raw/classification/Train/no tumor/Te-no_0119.jpg,3,3,0.034494,0.039801,0.029131,0.896573
+data/raw/classification/Train/no tumor/Te-no_0153.jpg,3,3,0.038145,0.048550,0.034802,0.878504
+data/raw/classification/Train/no tumor/Te-no_0154.jpg,3,3,0.031983,0.038260,0.031954,0.897803
+data/raw/classification/Train/no tumor/Te-no_0156.jpg,3,3,0.034804,0.045825,0.033400,0.885970
+data/raw/classification/Train/no tumor/Te-no_0176.jpg,3,3,0.033283,0.041554,0.028921,0.896242
+data/raw/classification/Train/no tumor/Te-no_0182.jpg,3,3,0.038783,0.039956,0.033532,0.887729
+data/raw/classification/Train/no tumor/Te-no_0187.jpg,3,3,0.041622,0.052326,0.038110,0.867943
+data/raw/classification/Train/no tumor/Te-no_0193.jpg,3,3,0.033107,0.044224,0.034817,0.887852
+data/raw/classification/Train/no tumor/Te-no_0208.jpg,3,3,0.039844,0.046046,0.032776,0.881335
+data/raw/classification/Train/no tumor/Te-no_0210.jpg,3,3,0.036004,0.041562,0.031055,0.891380
+data/raw/classification/Train/no tumor/Te-no_0216.jpg,3,1,0.112875,0.576582,0.076312,0.234231
+data/raw/classification/Train/no tumor/Te-no_0229.jpg,3,3,0.043856,0.051943,0.038090,0.866111
+data/raw/classification/Train/no tumor/Te-no_0231.jpg,3,3,0.040640,0.047565,0.033920,0.877875
+data/raw/classification/Train/no tumor/Te-no_0243.jpg,3,3,0.037048,0.045174,0.031750,0.886028
+data/raw/classification/Train/no tumor/Te-no_0254.jpg,3,3,0.038712,0.043750,0.032030,0.885508
+data/raw/classification/Train/no tumor/Te-no_0266.jpg,3,3,0.042004,0.044459,0.035947,0.877590
+data/raw/classification/Train/no tumor/Te-no_0271.jpg,3,3,0.041598,0.048587,0.033886,0.875928
+data/raw/classification/Train/no tumor/Te-no_0286.jpg,3,3,0.032780,0.041169,0.029135,0.896916
+data/raw/classification/Train/no tumor/Te-no_0289.jpg,3,3,0.040504,0.050366,0.037033,0.872098
+data/raw/classification/Train/no tumor/Te-no_0305.jpg,3,3,0.040434,0.046560,0.032829,0.880177
+data/raw/classification/Train/no tumor/Te-no_0314.jpg,3,3,0.043878,0.048052,0.031946,0.876124
+data/raw/classification/Train/no tumor/Te-no_0315.jpg,3,3,0.041245,0.051799,0.038123,0.868833
+data/raw/classification/Train/no tumor/Te-no_0362.jpg,3,3,0.036001,0.045984,0.030366,0.887649
+data/raw/classification/Train/no tumor/Tr-no_0030.jpg,3,3,0.028822,0.035076,0.030891,0.905211
+data/raw/classification/Train/no tumor/Tr-no_0054.jpg,3,3,0.048370,0.059477,0.040755,0.851398
+data/raw/classification/Train/no tumor/Tr-no_0060.jpg,3,3,0.036463,0.035601,0.031305,0.896631
+data/raw/classification/Train/no tumor/Tr-no_0065.jpg,3,3,0.301352,0.071189,0.059473,0.567985
+data/raw/classification/Train/no tumor/Tr-no_0070.jpg,3,0,0.910734,0.024084,0.026309,0.038873
+data/raw/classification/Train/no tumor/Tr-no_0082.jpg,3,3,0.034850,0.028543,0.026877,0.909731
+data/raw/classification/Train/no tumor/Tr-no_0083.jpg,3,3,0.040375,0.044925,0.034139,0.880560
+data/raw/classification/Train/no tumor/Tr-no_0089.jpg,3,3,0.041529,0.050179,0.032911,0.875381
+data/raw/classification/Train/no tumor/Tr-no_0094.jpg,3,3,0.044904,0.049858,0.038015,0.867222
+data/raw/classification/Train/no tumor/Tr-no_0096.jpg,3,3,0.039560,0.046811,0.066011,0.847619
+data/raw/classification/Train/no tumor/Tr-no_0097.jpg,3,3,0.032935,0.028638,0.035651,0.902776
+data/raw/classification/Train/no tumor/Tr-no_0098.jpg,3,3,0.040577,0.038639,0.030903,0.889881
+data/raw/classification/Train/no tumor/Tr-no_0101.jpg,3,3,0.041879,0.048786,0.036303,0.873032
+data/raw/classification/Train/no tumor/Tr-no_0102.jpg,3,3,0.034295,0.042084,0.034734,0.888887
+data/raw/classification/Train/no tumor/Tr-no_0105.jpg,3,3,0.036435,0.037081,0.028118,0.898366
+data/raw/classification/Train/no tumor/Tr-no_0106.jpg,3,0,0.927858,0.023156,0.018718,0.030268
+data/raw/classification/Train/no tumor/Tr-no_0114.jpg,3,3,0.042128,0.043047,0.036043,0.878782
+data/raw/classification/Train/no tumor/Tr-no_0121.jpg,3,3,0.041978,0.042762,0.034382,0.880878
+data/raw/classification/Train/no tumor/Tr-no_0133.jpg,3,3,0.044475,0.041218,0.032725,0.881582
+data/raw/classification/Train/no tumor/Tr-no_0135.jpg,3,0,0.747106,0.059853,0.044484,0.148557
+data/raw/classification/Train/no tumor/Tr-no_0138.jpg,3,3,0.029215,0.033634,0.028357,0.908793
+data/raw/classification/Train/no tumor/Tr-no_0156.jpg,3,3,0.043396,0.053054,0.035395,0.868155
+data/raw/classification/Train/no tumor/Tr-no_0170.jpg,3,3,0.043670,0.052392,0.033488,0.870449
+data/raw/classification/Train/no tumor/Tr-no_0174.jpg,3,3,0.038672,0.036989,0.050210,0.874129
+data/raw/classification/Train/no tumor/Tr-no_0175.jpg,3,3,0.036120,0.040974,0.031027,0.891879
+data/raw/classification/Train/no tumor/Tr-no_0177.jpg,3,3,0.039143,0.041619,0.035069,0.884169
+data/raw/classification/Train/no tumor/Tr-no_0181.jpg,3,3,0.043855,0.045695,0.036815,0.873634
+data/raw/classification/Train/no tumor/Tr-no_0189.jpg,3,3,0.038672,0.036989,0.050210,0.874129
+data/raw/classification/Train/no tumor/Tr-no_0207.jpg,3,3,0.028525,0.036209,0.027720,0.907546
+data/raw/classification/Train/no tumor/Tr-no_0208.jpg,3,3,0.036180,0.041635,0.029240,0.892945
+data/raw/classification/Train/no tumor/Tr-no_0210.jpg,3,3,0.049963,0.043555,0.032557,0.873925
+data/raw/classification/Train/no tumor/Tr-no_0211.jpg,3,3,0.046531,0.052688,0.037347,0.863434
+data/raw/classification/Train/no tumor/Tr-no_0216.jpg,3,3,0.036241,0.043668,0.030567,0.889524
+data/raw/classification/Train/no tumor/Tr-no_0227.jpg,3,1,0.116035,0.560747,0.078201,0.245016
+data/raw/classification/Train/no tumor/Tr-no_0232.jpg,3,3,0.034084,0.036307,0.031382,0.898227
+data/raw/classification/Train/no tumor/Tr-no_0234.jpg,3,3,0.040375,0.050547,0.031953,0.877125
+data/raw/classification/Train/no tumor/Tr-no_0239.jpg,3,3,0.040375,0.050547,0.031953,0.877125
+data/raw/classification/Train/no tumor/Tr-no_0240.jpg,3,2,0.037422,0.041744,0.881588,0.039245
+data/raw/classification/Train/no tumor/Tr-no_0244.jpg,3,3,0.036509,0.043684,0.028509,0.891298
+data/raw/classification/Train/no tumor/Tr-no_0245.jpg,3,3,0.036114,0.044945,0.032208,0.886732
+data/raw/classification/Train/no tumor/Tr-no_0246.jpg,3,3,0.042831,0.051335,0.036962,0.868873
+data/raw/classification/Train/no tumor/Tr-no_0247.jpg,3,3,0.040110,0.048460,0.032542,0.878888
+data/raw/classification/Train/no tumor/Tr-no_0249.jpg,3,3,0.045460,0.057201,0.069044,0.828295
+data/raw/classification/Train/no tumor/Tr-no_0251.jpg,3,3,0.042910,0.048283,0.034821,0.873986
+data/raw/classification/Train/no tumor/Tr-no_0257.jpg,3,0,0.747106,0.059853,0.044484,0.148557
+data/raw/classification/Train/no tumor/Tr-no_0258.jpg,3,3,0.035564,0.042142,0.028212,0.894082
+data/raw/classification/Train/no tumor/Tr-no_0259.jpg,3,3,0.037546,0.042677,0.029288,0.890489
+data/raw/classification/Train/no tumor/Tr-no_0275.jpg,3,3,0.037420,0.045788,0.042374,0.874419
+data/raw/classification/Train/no tumor/Tr-no_0277.jpg,3,3,0.040612,0.043088,0.028628,0.887672
+data/raw/classification/Train/no tumor/Tr-no_0288.jpg,3,3,0.040967,0.045062,0.034209,0.879762
+data/raw/classification/Train/no tumor/Tr-no_0289.jpg,3,3,0.035800,0.043044,0.030638,0.890518
+data/raw/classification/Train/no tumor/Tr-no_0296.jpg,3,3,0.038041,0.042935,0.035297,0.883727
+data/raw/classification/Train/no tumor/Tr-no_0299.jpg,3,3,0.033471,0.037012,0.029019,0.900498
+data/raw/classification/Train/no tumor/Tr-no_0300.jpg,3,3,0.045780,0.053253,0.033876,0.867092
+data/raw/classification/Train/no tumor/Tr-no_0305.jpg,3,3,0.031891,0.041937,0.031432,0.894740
+data/raw/classification/Train/no tumor/Tr-no_0317.jpg,3,3,0.048565,0.047590,0.040986,0.862860
+data/raw/classification/Train/no tumor/Tr-no_0318.jpg,3,3,0.044068,0.046593,0.032461,0.876877
+data/raw/classification/Train/no tumor/Tr-no_0320.jpg,3,3,0.032251,0.034962,0.029408,0.903380
+data/raw/classification/Train/no tumor/Tr-no_0322.jpg,3,3,0.040224,0.042224,0.037762,0.879790
+data/raw/classification/Train/no tumor/Tr-no_0349.jpg,3,3,0.034874,0.040661,0.035320,0.889146
+data/raw/classification/Train/no tumor/Tr-no_0357.jpg,3,3,0.034683,0.040746,0.036038,0.888533
+data/raw/classification/Train/no tumor/Tr-no_0363.jpg,3,0,0.838326,0.040628,0.031514,0.089532
+data/raw/classification/Train/no tumor/Tr-no_0370.jpg,3,3,0.044475,0.041218,0.032725,0.881582
+data/raw/classification/Train/no tumor/Tr-no_0377.jpg,3,3,0.040083,0.043579,0.032166,0.884172
+data/raw/classification/Train/no tumor/Tr-no_0378.jpg,3,3,0.032319,0.034519,0.035613,0.897549
+data/raw/classification/Train/no tumor/Tr-no_0379.jpg,3,3,0.038776,0.036270,0.034893,0.890061
+data/raw/classification/Train/no tumor/Tr-no_0385.jpg,3,3,0.030445,0.031375,0.025078,0.913101
+data/raw/classification/Train/no tumor/Tr-no_0388.jpg,3,3,0.039602,0.033191,0.033846,0.893361
+data/raw/classification/Train/no tumor/Tr-no_0391.jpg,3,3,0.047997,0.044748,0.031114,0.876141
+data/raw/classification/Train/no tumor/Tr-no_0417.jpg,3,3,0.032880,0.042071,0.030638,0.894411
+data/raw/classification/Train/no tumor/Tr-no_0418.jpg,3,3,0.033421,0.044177,0.034830,0.887572
+data/raw/classification/Train/no tumor/Tr-no_0442.jpg,3,3,0.036832,0.047704,0.033775,0.881688
+data/raw/classification/Train/no tumor/Tr-no_0444.jpg,3,3,0.038419,0.045643,0.032008,0.883929
+data/raw/classification/Train/no tumor/Tr-no_0447.jpg,3,3,0.034368,0.045415,0.031573,0.888644
+data/raw/classification/Train/no tumor/Tr-no_0459.jpg,3,3,0.039572,0.044431,0.032693,0.883303
+data/raw/classification/Train/no tumor/Tr-no_0464.jpg,3,1,0.055786,0.768406,0.128923,0.046884
+data/raw/classification/Train/no tumor/Tr-no_0465.jpg,3,1,0.055846,0.818431,0.062550,0.063174
+data/raw/classification/Train/no tumor/Tr-no_0490.jpg,3,1,0.108825,0.594453,0.075275,0.221447
+data/raw/classification/Train/no tumor/Tr-no_0508.jpg,3,3,0.040782,0.049059,0.035037,0.875123
+data/raw/classification/Train/no tumor/Tr-no_0509.jpg,3,3,0.033473,0.040528,0.034112,0.891887
+data/raw/classification/Train/no tumor/Tr-no_0520.jpg,3,3,0.043794,0.047875,0.032142,0.876189
+data/raw/classification/Train/no tumor/Tr-no_0521.jpg,3,3,0.038915,0.048006,0.034467,0.878612
+data/raw/classification/Train/no tumor/Tr-no_0530.jpg,3,3,0.039546,0.049886,0.035303,0.875265
+data/raw/classification/Train/no tumor/Tr-no_0537.jpg,3,3,0.031834,0.038382,0.031457,0.898327
+data/raw/classification/Train/no tumor/Tr-no_0552.jpg,3,3,0.039685,0.051890,0.034294,0.874132
+data/raw/classification/Train/no tumor/Tr-no_0554.jpg,3,3,0.033331,0.038514,0.030461,0.897695
+data/raw/classification/Train/no tumor/Tr-no_0586.jpg,3,3,0.031653,0.039769,0.028464,0.900114
+data/raw/classification/Train/no tumor/Tr-no_0592.jpg,3,3,0.039066,0.049632,0.035056,0.876246
+data/raw/classification/Train/no tumor/Tr-no_0595.jpg,3,3,0.038589,0.039303,0.033854,0.888254
+data/raw/classification/Train/no tumor/Tr-no_0605.jpg,3,3,0.037833,0.048547,0.034738,0.878882
+data/raw/classification/Train/no tumor/Tr-no_0608.jpg,3,3,0.041953,0.044491,0.035785,0.877771
+data/raw/classification/Train/no tumor/Tr-no_0609.jpg,3,3,0.032582,0.039121,0.037283,0.891014
+data/raw/classification/Train/no tumor/Tr-no_0621.jpg,3,3,0.034646,0.032142,0.025864,0.907349
+data/raw/classification/Train/no tumor/Tr-no_0630.jpg,3,3,0.047427,0.055525,0.042916,0.854132
+data/raw/classification/Train/no tumor/Tr-no_0637.jpg,3,3,0.042627,0.048746,0.035628,0.872999
+data/raw/classification/Train/no tumor/Tr-no_0640.jpg,3,3,0.039640,0.050195,0.036265,0.873900
+data/raw/classification/Train/no tumor/Tr-no_0642.jpg,3,3,0.034376,0.040722,0.038373,0.886529
+data/raw/classification/Train/no tumor/Tr-no_0645.jpg,3,3,0.033384,0.040001,0.026328,0.900286
+data/raw/classification/Train/no tumor/Tr-no_0649.jpg,3,3,0.041385,0.054065,0.035615,0.868935
+data/raw/classification/Train/no tumor/Tr-no_0650.jpg,3,3,0.037039,0.040401,0.033099,0.889461
+data/raw/classification/Train/no tumor/Tr-no_0667.jpg,3,3,0.034162,0.045177,0.035095,0.885566
+data/raw/classification/Train/no tumor/Tr-no_0671.jpg,3,3,0.041386,0.044850,0.034108,0.879657
+data/raw/classification/Train/pituitary/1181.jpg,2,1,0.302397,0.526592,0.124342,0.046668
+data/raw/classification/Train/pituitary/1185.jpg,2,2,0.027211,0.033791,0.915080,0.023918
+data/raw/classification/Train/pituitary/1191.jpg,2,2,0.025322,0.029912,0.920664,0.024102
+data/raw/classification/Train/pituitary/1194.jpg,2,2,0.023185,0.028585,0.924250,0.023979
+data/raw/classification/Train/pituitary/1199.jpg,2,2,0.067038,0.067325,0.830535,0.035102
+data/raw/classification/Train/pituitary/p (485).jpg,2,2,0.021418,0.026090,0.933143,0.019349
+data/raw/classification/Train/pituitary/p (486).jpg,2,2,0.020994,0.025661,0.933072,0.020272
+data/raw/classification/Train/pituitary/p (499).jpg,2,2,0.021779,0.027929,0.926992,0.023299
+data/raw/classification/Train/pituitary/p (508).jpg,2,2,0.021245,0.024824,0.932284,0.021647
+data/raw/classification/Train/pituitary/p (511).jpg,2,2,0.021679,0.025092,0.928018,0.025212
+data/raw/classification/Train/pituitary/p (525).jpg,2,2,0.021108,0.025252,0.933465,0.020174
+data/raw/classification/Train/pituitary/P_706_VF_.jpg,2,2,0.021702,0.025389,0.931020,0.021889
+data/raw/classification/Train/pituitary/P_707.jpg,2,2,0.021382,0.028292,0.926988,0.023339
+data/raw/classification/Train/pituitary/P_707_BR_.jpg,2,2,0.021909,0.028111,0.926796,0.023184
+data/raw/classification/Train/pituitary/P_712_VF_.jpg,2,2,0.031543,0.035751,0.904436,0.028271
+data/raw/classification/Train/pituitary/P_713_VF_.jpg,2,2,0.028601,0.032132,0.911165,0.028102
+data/raw/classification/Train/pituitary/P_715_VF_.jpg,2,2,0.031075,0.033325,0.905270,0.030331
+data/raw/classification/Train/pituitary/P_716_VF_.jpg,2,2,0.026287,0.030227,0.920479,0.023008
+data/raw/classification/Train/pituitary/P_718_DA_.jpg,2,2,0.029100,0.031237,0.910915,0.028748
+data/raw/classification/Train/pituitary/P_71_HF_.jpg,2,2,0.023829,0.026367,0.928706,0.021098
+data/raw/classification/Train/pituitary/P_71_VF_.jpg,2,2,0.025778,0.028630,0.921346,0.024246
+data/raw/classification/Train/pituitary/P_727_DA_.jpg,2,2,0.036627,0.034898,0.899040,0.029435
+data/raw/classification/Train/pituitary/P_727_HF_.jpg,2,2,0.034762,0.033252,0.905415,0.026571
+data/raw/classification/Train/pituitary/P_727_VF_.jpg,2,2,0.027756,0.028886,0.922264,0.021095
+data/raw/classification/Train/pituitary/P_728_VF_.jpg,2,2,0.024013,0.026180,0.927034,0.022774
+data/raw/classification/Train/pituitary/P_730_RO_.jpg,2,2,0.030453,0.031058,0.914170,0.024320
+data/raw/classification/Train/pituitary/P_730_VF_.jpg,2,2,0.024818,0.027655,0.926126,0.021401
+data/raw/classification/Train/pituitary/P_731_RO_.jpg,2,2,0.040392,0.037555,0.900795,0.021258
+data/raw/classification/Train/pituitary/P_732_RO_.jpg,2,2,0.030925,0.032930,0.913462,0.022682
+data/raw/classification/Train/pituitary/P_732_VF_.jpg,2,1,0.051421,0.830789,0.050491,0.067299
+data/raw/classification/Train/pituitary/P_733_RO_.jpg,2,2,0.029829,0.029947,0.918276,0.021948
+data/raw/classification/Train/pituitary/P_733_VF_.jpg,2,1,0.067771,0.742706,0.106089,0.083435
+data/raw/classification/Train/pituitary/P_734_HF_.jpg,2,2,0.031245,0.032356,0.909779,0.026620
+data/raw/classification/Train/pituitary/P_734_RO_.jpg,2,2,0.038520,0.036878,0.898704,0.025899
+data/raw/classification/Train/pituitary/P_735_HF_.jpg,2,2,0.032304,0.033848,0.906593,0.027255
+data/raw/classification/Train/pituitary/P_735_RO_.jpg,2,2,0.034947,0.036530,0.902039,0.026485
+data/raw/classification/Train/pituitary/P_736_HF_.jpg,2,2,0.032535,0.034062,0.903559,0.029844
+data/raw/classification/Train/pituitary/P_736_RO_.jpg,2,2,0.033634,0.034998,0.902900,0.028469
+data/raw/classification/Train/pituitary/P_736_VF_.jpg,2,2,0.022387,0.025993,0.927400,0.024221
+data/raw/classification/Train/pituitary/P_737_HF_.jpg,2,2,0.030908,0.033375,0.909420,0.026296
+data/raw/classification/Train/pituitary/P_737_RO_.jpg,2,2,0.033516,0.035227,0.903746,0.027512
+data/raw/classification/Train/pituitary/P_739_RO_.jpg,2,2,0.025916,0.028583,0.919039,0.026462
+data/raw/classification/Train/pituitary/P_739_VF_.jpg,2,2,0.022619,0.018782,0.943880,0.014719
+data/raw/classification/Train/pituitary/P_740_VF_.jpg,2,2,0.021886,0.026352,0.928101,0.023661
+data/raw/classification/Train/pituitary/P_741_RO_.jpg,2,2,0.030468,0.031577,0.910333,0.027622
+data/raw/classification/Train/pituitary/P_741_VF_.jpg,2,2,0.024883,0.030519,0.918848,0.025750
+data/raw/classification/Train/pituitary/P_744_HF_.jpg,2,2,0.028834,0.031713,0.912471,0.026982
+data/raw/classification/Train/pituitary/P_748.jpg,2,2,0.030740,0.035376,0.904493,0.029391
+data/raw/classification/Train/pituitary/P_748_BR_.jpg,2,2,0.030357,0.034218,0.905681,0.029744
+data/raw/classification/Train/pituitary/P_748_DA_.jpg,2,2,0.035797,0.037359,0.895064,0.031780
+data/raw/classification/Train/pituitary/P_74_HF_.jpg,2,2,0.031906,0.032835,0.905733,0.029526
+data/raw/classification/Train/pituitary/P_764_RO_.jpg,2,2,0.036772,0.035278,0.898825,0.029125
+data/raw/classification/Train/pituitary/P_768_VF_.jpg,2,2,0.027450,0.033132,0.912699,0.026718
+data/raw/classification/Train/pituitary/P_76_HF_.jpg,2,2,0.023849,0.028646,0.926575,0.020931
+data/raw/classification/Train/pituitary/P_772_RO_.jpg,2,2,0.037590,0.036984,0.889868,0.035558
+data/raw/classification/Train/pituitary/P_775_RO_.jpg,2,2,0.031864,0.032437,0.906329,0.029370
+data/raw/classification/Train/pituitary/P_776_RO_.jpg,2,2,0.029605,0.031165,0.909856,0.029373
+data/raw/classification/Train/pituitary/P_778_RO_.jpg,2,2,0.031556,0.032444,0.904800,0.031199
+data/raw/classification/Train/pituitary/P_778_VF_.jpg,2,2,0.041784,0.040776,0.874941,0.042500
+data/raw/classification/Train/pituitary/P_779_DA_.jpg,2,2,0.034801,0.042285,0.893477,0.029437
+data/raw/classification/Train/pituitary/P_779_RO_.jpg,2,2,0.035156,0.035810,0.894183,0.034852
+data/raw/classification/Train/pituitary/P_779_VF_.jpg,2,2,0.044560,0.043591,0.867952,0.043898
+data/raw/classification/Train/pituitary/P_77_VF_.jpg,2,2,0.029349,0.033857,0.911034,0.025760
+data/raw/classification/Train/pituitary/P_785_HF_.jpg,2,2,0.020677,0.024585,0.930785,0.023953
+data/raw/classification/Train/pituitary/P_787_RO_.jpg,2,2,0.027087,0.029181,0.915624,0.028108
+data/raw/classification/Train/pituitary/P_788_RO_.jpg,2,2,0.025562,0.027844,0.918679,0.027915
+data/raw/classification/Train/pituitary/P_789_RO_.jpg,2,2,0.026473,0.029984,0.914998,0.028545
+data/raw/classification/Train/pituitary/P_789_VF_.jpg,2,2,0.106062,0.113573,0.715417,0.064948
+data/raw/classification/Train/pituitary/P_78_RO_.jpg,2,2,0.045981,0.038198,0.879919,0.035902
+data/raw/classification/Train/pituitary/P_78_VF_.jpg,2,2,0.062064,0.049415,0.845795,0.042727
+data/raw/classification/Train/pituitary/P_790_DA_.jpg,2,2,0.022059,0.027104,0.923731,0.027106
+data/raw/classification/Train/pituitary/P_790_VF_.jpg,2,2,0.023936,0.027882,0.922912,0.025270
+data/raw/classification/Train/pituitary/P_791_VF_.jpg,2,2,0.023704,0.028612,0.925639,0.022045
+data/raw/classification/Train/pituitary/P_795_HF_.jpg,2,2,0.114852,0.168990,0.657166,0.058992
+data/raw/classification/Train/pituitary/P_795_RO_.jpg,2,2,0.116738,0.114666,0.688659,0.079938
+data/raw/classification/Train/pituitary/P_796_HF_.jpg,2,0,0.886160,0.050505,0.032943,0.030392
+data/raw/classification/Train/pituitary/P_797_RO_.jpg,2,2,0.042883,0.041166,0.874839,0.041113
+data/raw/classification/Train/pituitary/P_799.jpg,2,2,0.027521,0.029802,0.917044,0.025634
+data/raw/classification/Train/pituitary/P_799_BR_.jpg,2,2,0.026174,0.028045,0.919314,0.026467
+data/raw/classification/Train/pituitary/P_799_DA_.jpg,2,2,0.033578,0.034453,0.886867,0.045102
+data/raw/classification/Train/pituitary/P_799_HF_.jpg,2,2,0.027322,0.030577,0.917365,0.024736
+data/raw/classification/Train/pituitary/P_799_SP_.jpg,2,2,0.023990,0.027359,0.924380,0.024271
+data/raw/classification/Train/pituitary/P_79_BR_.jpg,2,2,0.029433,0.033089,0.911408,0.026071
+data/raw/classification/Train/pituitary/P_79_HF_.jpg,2,2,0.040116,0.037767,0.892866,0.029250
+data/raw/classification/Train/pituitary/P_79_SP_.jpg,2,2,0.031489,0.038901,0.900142,0.029467
+data/raw/classification/Train/pituitary/P_800_RO_.jpg,2,2,0.037468,0.037308,0.886366,0.038858
+data/raw/classification/Train/pituitary/P_801_RO_.jpg,2,2,0.042450,0.036139,0.892198,0.029213
+data/raw/classification/Train/pituitary/P_802_RO_.jpg,2,2,0.044322,0.032496,0.893578,0.029604
+data/raw/classification/Train/pituitary/P_803_RO_.jpg,2,2,0.035150,0.038817,0.890693,0.035340
+data/raw/classification/Train/pituitary/P_808_VF_.jpg,2,2,0.031634,0.033733,0.906031,0.028603
+data/raw/classification/Train/pituitary/P_810.jpg,2,2,0.027672,0.032806,0.913903,0.025619
+data/raw/classification/Train/pituitary/P_810_BR_.jpg,2,2,0.026204,0.031540,0.916079,0.026176
+data/raw/classification/Train/pituitary/P_810_RO_.jpg,2,2,0.025649,0.031421,0.914910,0.028019
+data/raw/classification/Train/pituitary/P_810_SP_.jpg,2,2,0.026540,0.033671,0.913571,0.026218
+data/raw/classification/Train/pituitary/P_812.jpg,2,2,0.026579,0.033329,0.914834,0.025257
+data/raw/classification/Train/pituitary/P_812_BR_.jpg,2,2,0.026500,0.032886,0.913803,0.026810
+data/raw/classification/Train/pituitary/P_812_DA_.jpg,2,2,0.027282,0.033710,0.912719,0.026288
+data/raw/classification/Train/pituitary/P_812_SP_.jpg,2,2,0.026324,0.033287,0.916065,0.024324
+data/raw/classification/Train/pituitary/P_813_VF_.jpg,2,2,0.050175,0.038569,0.888609,0.022648
+data/raw/classification/Train/pituitary/P_814.jpg,2,2,0.044088,0.057364,0.647989,0.250558
+data/raw/classification/Train/pituitary/P_814_BR_.jpg,2,2,0.039054,0.044288,0.819930,0.096727
+data/raw/classification/Train/pituitary/P_814_RO_.jpg,2,2,0.063732,0.069999,0.472513,0.393756
+data/raw/classification/Train/pituitary/P_814_SP_.jpg,2,2,0.029430,0.036160,0.903051,0.031359
+data/raw/classification/Train/pituitary/P_815.jpg,2,2,0.027307,0.033471,0.914630,0.024592
+data/raw/classification/Train/pituitary/P_815_BR_.jpg,2,2,0.026689,0.032981,0.915359,0.024971
+data/raw/classification/Train/pituitary/P_815_DA_.jpg,2,2,0.027896,0.033714,0.914231,0.024160
+data/raw/classification/Train/pituitary/P_815_RO_.jpg,2,2,0.031735,0.035693,0.902840,0.029732
+data/raw/classification/Train/pituitary/P_815_SP_.jpg,2,2,0.026480,0.034624,0.916052,0.022845
+data/raw/classification/Train/pituitary/P_815_VF_.jpg,2,2,0.043886,0.035721,0.894940,0.025453
+data/raw/classification/Train/pituitary/P_818_RO_.jpg,2,2,0.079469,0.053529,0.760274,0.106728
+data/raw/classification/Train/pituitary/P_819_HF_.jpg,2,2,0.028016,0.033649,0.912062,0.026273
+data/raw/classification/Train/pituitary/P_820_RO_.jpg,2,2,0.026515,0.028292,0.919950,0.025243
+data/raw/classification/Train/pituitary/P_821.jpg,2,2,0.038653,0.041165,0.888123,0.032058
+data/raw/classification/Train/pituitary/P_821_BR_.jpg,2,2,0.036547,0.038861,0.894454,0.030137
+data/raw/classification/Train/pituitary/P_821_DA_.jpg,2,2,0.036433,0.040510,0.890846,0.032210
+data/raw/classification/Train/pituitary/P_821_SP_.jpg,2,2,0.051848,0.049879,0.862185,0.036087
+data/raw/classification/Train/pituitary/P_822_RO_.jpg,2,2,0.082760,0.061016,0.695597,0.160626
+data/raw/classification/Train/pituitary/P_823_SP_.jpg,2,2,0.035765,0.031399,0.904581,0.028255
+data/raw/classification/Train/pituitary/P_824_VF_.jpg,2,2,0.038240,0.044544,0.882818,0.034398
+data/raw/classification/Train/pituitary/P_825.jpg,2,1,0.090180,0.761455,0.063305,0.085059
+data/raw/classification/Train/pituitary/P_825_BR_.jpg,2,1,0.100717,0.729577,0.072263,0.097443
+data/raw/classification/Train/pituitary/P_825_DA_.jpg,2,1,0.110868,0.710456,0.078900,0.099776
+data/raw/classification/Train/pituitary/P_825_RO_.jpg,2,1,0.061717,0.829493,0.047623,0.061168
+data/raw/classification/Train/pituitary/P_825_SP_.jpg,2,1,0.092122,0.755848,0.061893,0.090137
+data/raw/classification/Train/pituitary/P_827.jpg,2,2,0.032524,0.039592,0.903778,0.024106
+data/raw/classification/Train/pituitary/P_827_BR_.jpg,2,2,0.033733,0.040579,0.900925,0.024764
+data/raw/classification/Train/pituitary/P_827_DA_.jpg,2,2,0.034689,0.039546,0.899140,0.026626
+data/raw/classification/Train/pituitary/P_827_RO_.jpg,2,1,0.082571,0.737605,0.131169,0.048655
+data/raw/classification/Train/pituitary/P_828_RO_.jpg,2,2,0.030831,0.032371,0.906985,0.029813
+data/raw/classification/Train/pituitary/P_829.jpg,2,1,0.072968,0.518317,0.376861,0.031854
+data/raw/classification/Train/pituitary/P_829_BR_.jpg,2,2,0.043227,0.044292,0.878091,0.034390
+data/raw/classification/Train/pituitary/P_829_DA_.jpg,2,1,0.067311,0.816691,0.055579,0.060420
+data/raw/classification/Train/pituitary/P_829_RO_.jpg,2,1,0.076219,0.775069,0.071619,0.077092
+data/raw/classification/Train/pituitary/P_829_SP_.jpg,2,2,0.040046,0.041492,0.888954,0.029508
+data/raw/classification/Train/pituitary/P_830.jpg,2,2,0.039442,0.028983,0.800599,0.130975
+data/raw/classification/Train/pituitary/P_830_BR_.jpg,2,2,0.041630,0.027871,0.787252,0.143248
+data/raw/classification/Train/pituitary/P_830_DA_.jpg,2,3,0.044457,0.027908,0.453756,0.473879
+data/raw/classification/Train/pituitary/P_830_SP_.jpg,2,2,0.030800,0.035430,0.900529,0.033241
+data/raw/classification/Train/pituitary/P_830_VF_.jpg,2,2,0.053582,0.034387,0.889824,0.022208
+data/raw/classification/Train/pituitary/P_832_DA_.jpg,2,2,0.034454,0.029766,0.907228,0.028551
+data/raw/classification/Train/pituitary/P_834_VF_.jpg,2,0,0.836733,0.102275,0.031917,0.029075
+data/raw/classification/Train/pituitary/P_836_RO_.jpg,2,1,0.046367,0.860636,0.041493,0.051503
+data/raw/classification/Train/pituitary/P_836_VF_.jpg,2,1,0.225783,0.625453,0.090742,0.058021
+data/raw/classification/Train/pituitary/P_838_VF_.jpg,2,2,0.038075,0.042262,0.891376,0.028287
+data/raw/classification/Train/pituitary/P_839_BR_.jpg,2,2,0.023846,0.028179,0.924381,0.023594
+data/raw/classification/Train/pituitary/P_839_DA_.jpg,2,2,0.022488,0.025815,0.926428,0.025269
+data/raw/classification/Train/pituitary/P_839_SP_.jpg,2,2,0.021548,0.027806,0.927576,0.023071
+data/raw/classification/Train/pituitary/P_839_VF_.jpg,2,2,0.029516,0.034953,0.906573,0.028957
+data/raw/classification/Train/pituitary/P_840_HF_.jpg,2,2,0.053994,0.066449,0.847710,0.031847
+data/raw/classification/Train/pituitary/P_840_RO_.jpg,2,1,0.059535,0.794180,0.113365,0.032920
+data/raw/classification/Train/pituitary/P_841_HF_.jpg,2,2,0.021417,0.026867,0.928406,0.023310
+data/raw/classification/Train/pituitary/P_842_RO_.jpg,2,2,0.046595,0.048470,0.874971,0.029964
+data/raw/classification/Train/pituitary/P_842_VF_.jpg,2,2,0.044188,0.045739,0.870247,0.039826
+data/raw/classification/Train/pituitary/P_843_VF_.jpg,2,2,0.074165,0.263586,0.604800,0.057449
+data/raw/classification/Train/pituitary/P_88_RO_.jpg,2,2,0.023174,0.027247,0.923508,0.026071
+data/raw/classification/Train/pituitary/Te-pi_0019.jpg,2,2,0.038107,0.036370,0.903755,0.021768
+data/raw/classification/Train/pituitary/Te-pi_0024.jpg,2,2,0.031935,0.029762,0.916801,0.021503
+data/raw/classification/Train/pituitary/Te-pi_0026.jpg,2,2,0.029971,0.033638,0.903333,0.033059
+data/raw/classification/Train/pituitary/Te-pi_0038.jpg,2,2,0.036284,0.033940,0.903925,0.025851
+data/raw/classification/Train/pituitary/Te-pi_0047.jpg,2,2,0.025466,0.028499,0.916826,0.029210
+data/raw/classification/Train/pituitary/Te-pi_0081.jpg,2,2,0.019814,0.025080,0.935818,0.019288
+data/raw/classification/Train/pituitary/Te-pi_0088.jpg,2,2,0.025366,0.028444,0.919800,0.026390
+data/raw/classification/Train/pituitary/Te-pi_0089.jpg,2,2,0.030563,0.037282,0.905506,0.026649
+data/raw/classification/Train/pituitary/Te-pi_0090.jpg,2,2,0.030486,0.036232,0.908595,0.024687
+data/raw/classification/Train/pituitary/Te-pi_0099.jpg,2,2,0.037074,0.038856,0.896980,0.027090
+data/raw/classification/Train/pituitary/Te-pi_0102.jpg,2,2,0.030160,0.036603,0.906721,0.026517
+data/raw/classification/Train/pituitary/Te-pi_0107.jpg,2,2,0.024904,0.027848,0.925556,0.021692
+data/raw/classification/Train/pituitary/Te-pi_0108.jpg,2,2,0.022227,0.028077,0.925811,0.023885
+data/raw/classification/Train/pituitary/Te-pi_0111.jpg,2,2,0.030242,0.036526,0.911526,0.021706
+data/raw/classification/Train/pituitary/Te-pi_0123.jpg,2,2,0.029463,0.031807,0.914367,0.024362
+data/raw/classification/Train/pituitary/Te-pi_0124.jpg,2,2,0.040077,0.043288,0.883135,0.033499
+data/raw/classification/Train/pituitary/Te-pi_0125.jpg,2,2,0.030221,0.032813,0.905362,0.031604
+data/raw/classification/Train/pituitary/Te-pi_0133.jpg,2,2,0.032178,0.034660,0.902557,0.030605
+data/raw/classification/Train/pituitary/Te-pi_0136.jpg,2,2,0.028157,0.031860,0.915045,0.024939
+data/raw/classification/Train/pituitary/Te-pi_0142.jpg,2,2,0.027403,0.030838,0.918520,0.023238
+data/raw/classification/Train/pituitary/Te-pi_0149.jpg,2,2,0.030009,0.034148,0.907602,0.028240
+data/raw/classification/Train/pituitary/Te-pi_0196.jpg,2,2,0.025613,0.026522,0.926617,0.021248
+data/raw/classification/Train/pituitary/Te-pi_0200.jpg,2,2,0.020177,0.026012,0.930990,0.022821
+data/raw/classification/Train/pituitary/Te-pi_0207.jpg,2,2,0.022347,0.026040,0.928607,0.023006
+data/raw/classification/Train/pituitary/Tr-pi_0110.jpg,2,2,0.027729,0.033889,0.891425,0.046957
+data/raw/classification/Train/pituitary/Tr-pi_0128.jpg,2,2,0.029503,0.030289,0.914876,0.025332
+data/raw/classification/Train/pituitary/Tr-pi_0139.jpg,2,2,0.031085,0.035740,0.901794,0.031381
+data/raw/classification/Train/pituitary/Tr-pi_0157.jpg,2,2,0.020678,0.024937,0.869264,0.085121
+data/raw/classification/Train/pituitary/Tr-pi_0172.jpg,2,2,0.026123,0.032623,0.915659,0.025596
+data/raw/classification/Train/pituitary/Tr-pi_0188.jpg,2,2,0.025140,0.029796,0.920977,0.024087
+data/raw/classification/Train/pituitary/Tr-pi_0197.jpg,2,2,0.024093,0.034864,0.914157,0.026887
+data/raw/classification/Train/pituitary/Tr-pi_0199.jpg,2,2,0.025256,0.032524,0.914022,0.028198
+data/raw/classification/Train/pituitary/Tr-pi_0204.jpg,2,2,0.026518,0.030104,0.918981,0.024397
+data/raw/classification/Train/pituitary/Tr-pi_0206.jpg,2,2,0.024943,0.030740,0.918187,0.026130
+data/raw/classification/Train/pituitary/Tr-pi_0215.jpg,2,2,0.024892,0.030788,0.917380,0.026940
+data/raw/classification/Train/pituitary/Tr-pi_0225.jpg,2,2,0.025225,0.030779,0.919229,0.024767
+data/raw/classification/Train/pituitary/Tr-pi_0226.jpg,2,2,0.025776,0.031231,0.916905,0.026087
+data/raw/classification/Train/pituitary/Tr-pi_0227.jpg,2,2,0.025776,0.031231,0.916905,0.026087
+data/raw/classification/Train/pituitary/Tr-pi_0231.jpg,2,2,0.024245,0.029557,0.921168,0.025030
+data/raw/classification/Train/pituitary/Tr-pi_0232.jpg,2,2,0.022065,0.027805,0.925530,0.024600
+data/raw/classification/Train/pituitary/Tr-pi_0238.jpg,2,2,0.024391,0.028650,0.924793,0.022167
+data/raw/classification/Train/pituitary/Tr-pi_0240.jpg,2,2,0.024488,0.029311,0.922550,0.023651
+data/raw/classification/Train/pituitary/Tr-pi_0241.jpg,2,2,0.027196,0.031356,0.917290,0.024157
+data/raw/classification/Train/pituitary/Tr-pi_0242.jpg,2,2,0.025709,0.030022,0.921225,0.023043
+data/raw/classification/Train/pituitary/Tr-pi_0243.jpg,2,2,0.025424,0.031267,0.918054,0.025255
+data/raw/classification/Train/pituitary/Tr-pi_0244.jpg,2,2,0.024392,0.029694,0.920938,0.024976
+data/raw/classification/Train/pituitary/Tr-pi_0246.jpg,2,2,0.023541,0.029438,0.922208,0.024813
+data/raw/classification/Train/pituitary/Tr-pi_0249.jpg,2,2,0.022990,0.028484,0.921814,0.026712
+data/raw/classification/Train/pituitary/Tr-pi_0250.jpg,2,2,0.021458,0.026268,0.914312,0.037963
+data/raw/classification/Train/pituitary/Tr-pi_0251.jpg,2,2,0.020252,0.028614,0.869157,0.081977
+data/raw/classification/Train/pituitary/Tr-pi_0261.jpg,2,2,0.023987,0.027840,0.929653,0.018520
+data/raw/classification/Train/pituitary/Tr-pi_0264.jpg,2,2,0.026431,0.027409,0.925331,0.020829
+data/raw/classification/Train/pituitary/Tr-pi_0268.jpg,2,2,0.026030,0.028395,0.925140,0.020435
+data/raw/classification/Train/pituitary/Tr-pi_0269.jpg,2,2,0.032846,0.034238,0.910573,0.022344
+data/raw/classification/Train/pituitary/Tr-pi_0270.jpg,2,2,0.032393,0.032968,0.913324,0.021315
+data/raw/classification/Train/pituitary/Tr-pi_0271.jpg,2,2,0.029506,0.031362,0.915531,0.023601
+data/raw/classification/Train/pituitary/Tr-pi_0273.jpg,2,2,0.037260,0.037629,0.902094,0.023017
+data/raw/classification/Train/pituitary/Tr-pi_0274.jpg,2,2,0.022040,0.024652,0.930312,0.022997
+data/raw/classification/Train/pituitary/Tr-pi_0290.jpg,2,2,0.024001,0.029357,0.920097,0.026546
+data/raw/classification/Train/pituitary/Tr-pi_0291.jpg,2,2,0.024907,0.028557,0.924431,0.022105
+data/raw/classification/Train/pituitary/Tr-pi_0292.jpg,2,2,0.023904,0.029026,0.923059,0.024011
+data/raw/classification/Train/pituitary/Tr-pi_0293.jpg,2,2,0.023809,0.027566,0.923790,0.024834
+data/raw/classification/Train/pituitary/Tr-pi_0332.jpg,2,2,0.024356,0.028193,0.922072,0.025379
+data/raw/classification/Train/pituitary/Tr-pi_0340.jpg,2,2,0.028429,0.034521,0.911655,0.025396
+data/raw/classification/Train/pituitary/Tr-pi_0341.jpg,2,2,0.033170,0.039757,0.896911,0.030162
+data/raw/classification/Train/pituitary/Tr-pi_0342.jpg,2,2,0.025369,0.031141,0.918130,0.025360
+data/raw/classification/Train/pituitary/Tr-pi_0343.jpg,2,2,0.025369,0.031141,0.918130,0.025360
+data/raw/classification/Train/pituitary/Tr-pi_0351.jpg,2,2,0.023813,0.030488,0.922884,0.022815
+data/raw/classification/Train/pituitary/Tr-pi_0352.jpg,2,2,0.026598,0.032934,0.913646,0.026822
+data/raw/classification/Train/pituitary/Tr-pi_0354.jpg,2,2,0.029007,0.033351,0.912235,0.025407
+data/raw/classification/Train/pituitary/Tr-pi_0380.jpg,2,2,0.029591,0.033084,0.912770,0.024555
+data/raw/classification/Train/pituitary/Tr-pi_0381.jpg,2,2,0.028937,0.033079,0.914390,0.023594
+data/raw/classification/Train/pituitary/Tr-pi_0382.jpg,2,2,0.027911,0.033571,0.914423,0.024095
+data/raw/classification/Train/pituitary/Tr-pi_0383.jpg,2,2,0.020748,0.026914,0.928735,0.023602
+data/raw/classification/Train/pituitary/Tr-pi_0384.jpg,2,2,0.023068,0.028505,0.924545,0.023882
+data/raw/classification/Train/pituitary/Tr-pi_0385.jpg,2,2,0.021646,0.028131,0.926276,0.023948
+data/raw/classification/Train/pituitary/Tr-pi_0386.jpg,2,2,0.023016,0.028633,0.923724,0.024628
+data/raw/classification/Train/pituitary/Tr-pi_0389.jpg,2,2,0.020226,0.025871,0.934040,0.019863
+data/raw/classification/Train/pituitary/Tr-pi_0394.jpg,2,2,0.026314,0.032326,0.909060,0.032301
+data/raw/classification/Train/pituitary/Tr-pi_0395.jpg,2,2,0.024538,0.029305,0.913917,0.032240
+data/raw/classification/Train/pituitary/Tr-pi_0403.jpg,2,2,0.079817,0.080966,0.785319,0.053898
+data/raw/classification/Train/pituitary/Tr-pi_0409.jpg,2,2,0.024752,0.031449,0.918624,0.025176
+data/raw/classification/Train/pituitary/Tr-pi_0428.jpg,2,2,0.021418,0.026090,0.933143,0.019349
+data/raw/classification/Train/pituitary/Tr-pi_0429.jpg,2,2,0.020994,0.025661,0.933072,0.020272
+data/raw/classification/Train/pituitary/Tr-pi_0430.jpg,2,2,0.021897,0.026781,0.929734,0.021589
+data/raw/classification/Train/pituitary/Tr-pi_0443.jpg,2,2,0.021779,0.027929,0.926992,0.023299
+data/raw/classification/Train/pituitary/Tr-pi_0446.jpg,2,2,0.021679,0.027035,0.928439,0.022847
+data/raw/classification/Train/pituitary/Tr-pi_0454.jpg,2,2,0.021245,0.024824,0.932284,0.021647
+data/raw/classification/Train/pituitary/Tr-pi_0458.jpg,2,2,0.021679,0.025092,0.928018,0.025212
+data/raw/classification/Train/pituitary/Tr-pi_0473.jpg,2,2,0.021108,0.025252,0.933465,0.020174
+data/raw/classification/Train/pituitary/Tr-pi_0522.jpg,2,2,0.032595,0.036474,0.901873,0.029058
+data/raw/classification/Train/pituitary/Tr-pi_0532.jpg,2,2,0.027415,0.031117,0.910145,0.031323
+data/raw/classification/Train/pituitary/Tr-pi_0533.jpg,2,2,0.027925,0.033875,0.904787,0.033413
+data/raw/classification/Train/pituitary/Tr-pi_0534.jpg,2,2,0.030613,0.032047,0.905607,0.031733
+data/raw/classification/Train/pituitary/Tr-pi_0536.jpg,2,2,0.027158,0.029661,0.921089,0.022092
+data/raw/classification/Train/pituitary/Tr-pi_0546.jpg,2,2,0.022168,0.025640,0.929065,0.023127
+data/raw/classification/Train/pituitary/Tr-pi_0554.jpg,2,2,0.021761,0.025911,0.930548,0.021779
+data/raw/classification/Train/pituitary/Tr-pi_0563.jpg,2,2,0.025770,0.029720,0.925206,0.019304
+data/raw/classification/Train/pituitary/Tr-pi_0571.jpg,2,2,0.026221,0.029455,0.924803,0.019521
+data/raw/classification/Train/pituitary/Tr-pi_0580.jpg,2,2,0.027083,0.030408,0.922523,0.019986
+data/raw/classification/Train/pituitary/Tr-pi_0588.jpg,2,2,0.022483,0.026971,0.930268,0.020277
+data/raw/classification/Train/pituitary/Tr-pi_0589.jpg,2,2,0.033798,0.036925,0.901893,0.027383
+data/raw/classification/Train/pituitary/Tr-pi_0592.jpg,2,2,0.034870,0.034689,0.907257,0.023183
+data/raw/classification/Train/pituitary/Tr-pi_0601.jpg,2,2,0.027910,0.031103,0.909814,0.031172
+data/raw/classification/Train/pituitary/Tr-pi_0612.jpg,2,2,0.035450,0.036811,0.900627,0.027112
+data/raw/classification/Train/pituitary/Tr-pi_0614.jpg,2,2,0.032324,0.033453,0.911782,0.022440
+data/raw/classification/Train/pituitary/Tr-pi_0623.jpg,2,2,0.036074,0.035084,0.900362,0.028480
+data/raw/classification/Train/pituitary/Tr-pi_0632.jpg,2,2,0.026208,0.029527,0.919130,0.025135
+data/raw/classification/Train/pituitary/Tr-pi_0643.jpg,2,2,0.033090,0.032123,0.908582,0.026205
+data/raw/classification/Train/pituitary/Tr-pi_0651.jpg,2,2,0.045114,0.034985,0.888751,0.031150
+data/raw/classification/Train/pituitary/Tr-pi_0661.jpg,2,2,0.061982,0.050686,0.855795,0.031537
+data/raw/classification/Train/pituitary/Tr-pi_0666.jpg,2,2,0.036394,0.040305,0.894480,0.028820
+data/raw/classification/Train/pituitary/Tr-pi_0696.jpg,2,2,0.036978,0.040335,0.892254,0.030433
+data/raw/classification/Train/pituitary/Tr-pi_0725.jpg,2,2,0.030740,0.035376,0.904493,0.029391
+data/raw/classification/Train/pituitary/Tr-pi_0800.jpg,2,2,0.019432,0.023689,0.934975,0.021904
+data/raw/classification/Train/pituitary/Tr-pi_0801.jpg,2,2,0.019212,0.023970,0.938782,0.018036
+data/raw/classification/Train/pituitary/Tr-pi_0803.jpg,2,2,0.021127,0.026305,0.932021,0.020548
+data/raw/classification/Train/pituitary/Tr-pi_0952.jpg,2,2,0.031681,0.038961,0.899400,0.029959
+data/raw/classification/Train/pituitary/Tr-pi_0957.jpg,2,2,0.040532,0.038069,0.885697,0.035702
+data/raw/classification/Train/pituitary/Tr-pi_0958.jpg,2,2,0.040490,0.036023,0.896316,0.027172
+data/raw/classification/Train/pituitary/Tr-pi_0996.jpg,2,2,0.042506,0.045118,0.882140,0.030237
+data/raw/classification/Train/pituitary/Tr-pi_1003.jpg,2,2,0.036623,0.039656,0.895650,0.028071
+data/raw/classification/Train/pituitary/Tr-pi_1039.jpg,2,2,0.032136,0.032691,0.908992,0.026181
+data/raw/classification/Train/pituitary/Tr-pi_1052.jpg,2,2,0.032146,0.035214,0.897906,0.034734
+data/raw/classification/Train/pituitary/Tr-pi_1104.jpg,2,2,0.034817,0.033095,0.907463,0.024625
+data/raw/classification/Train/pituitary/Tr-pi_1114.jpg,2,2,0.035323,0.034012,0.912149,0.018517
+data/raw/classification/Train/pituitary/Tr-pi_1123.jpg,2,2,0.022745,0.027259,0.927569,0.022427
+data/raw/classification/Train/pituitary/Tr-pi_1125.jpg,2,2,0.039109,0.036853,0.894265,0.029772
+data/raw/classification/Train/pituitary/Tr-pi_1126.jpg,2,2,0.031638,0.032220,0.909521,0.026622
+data/raw/classification/Train/pituitary/Tr-pi_1130.jpg,2,2,0.025467,0.029176,0.923653,0.021705
+data/raw/classification/Train/pituitary/Tr-pi_1140.jpg,2,2,0.022549,0.024093,0.932036,0.021322
+data/raw/classification/Train/pituitary/Tr-pi_1164.jpg,2,2,0.022133,0.026939,0.928818,0.022110
+data/raw/classification/Train/pituitary/Tr-pi_1174.jpg,2,2,0.033144,0.037397,0.906351,0.023107
+data/raw/classification/Train/pituitary/Tr-pi_1198.jpg,2,2,0.029296,0.031599,0.914266,0.024838
+data/raw/classification/Train/pituitary/Tr-pi_1209.jpg,2,2,0.022993,0.026280,0.923213,0.027514
+data/raw/classification/Train/pituitary/Tr-pi_1217.jpg,2,2,0.024597,0.029328,0.919869,0.026207
+data/raw/classification/Train/pituitary/Tr-pi_1223.jpg,2,2,0.023448,0.027439,0.923421,0.025692
+data/raw/classification/Train/pituitary/Tr-pi_1260.jpg,2,2,0.024630,0.029616,0.919807,0.025947
+data/raw/classification/Train/pituitary/Tr-pi_1267.jpg,2,2,0.025725,0.029965,0.924741,0.019570
+data/raw/classification/Train/pituitary/Tr-pi_1268.jpg,2,2,0.026341,0.029352,0.923778,0.020529
+data/raw/classification/Train/pituitary/Tr-pi_1270.jpg,2,2,0.028615,0.030005,0.918233,0.023147
+data/raw/classification/Train/pituitary/Tr-pi_1272.jpg,2,2,0.026373,0.030342,0.924601,0.018684
+data/raw/classification/Train/pituitary/Tr-pi_1292.jpg,2,2,0.035008,0.039428,0.901236,0.024328
+data/raw/classification/Train/pituitary/Tr-pi_1293.jpg,2,2,0.047796,0.053124,0.870591,0.028489
+data/raw/classification/Train/pituitary/Tr-pi_1305.jpg,2,2,0.027373,0.040421,0.903895,0.028310
+data/raw/classification/Train/pituitary/Tr-pi_1311.jpg,2,2,0.026245,0.032563,0.912655,0.028537
+data/raw/classification/Train/pituitary/Tr-pi_1324.jpg,2,2,0.025046,0.031591,0.916778,0.026585
+data/raw/classification/Train/pituitary/Tr-pi_1333.jpg,2,2,0.019860,0.023486,0.932837,0.023817
+data/raw/classification/Train/pituitary/Tr-pi_1334.jpg,2,2,0.027895,0.035086,0.910412,0.026607
+data/raw/classification/Train/pituitary/Tr-pi_1337.jpg,2,2,0.028674,0.032046,0.916854,0.022425
+data/raw/classification/Train/pituitary/Tr-pi_1338.jpg,2,2,0.032300,0.036021,0.907768,0.023911
+data/raw/classification/Train/pituitary/Tr-pi_1339.jpg,2,2,0.031783,0.034283,0.912378,0.021557
+data/raw/classification/Train/pituitary/Tr-pi_1342.jpg,2,2,0.029834,0.036263,0.909227,0.024675
+data/raw/classification/Train/pituitary/Tr-pi_1343.jpg,2,2,0.025556,0.032872,0.918884,0.022688
+data/raw/classification/Train/pituitary/Tr-pi_1344.jpg,2,2,0.026175,0.031323,0.917529,0.024974
+data/raw/classification/Train/pituitary/Tr-pi_1345.jpg,2,2,0.025489,0.031053,0.918218,0.025239
+data/raw/classification/Train/pituitary/Tr-pi_1346.jpg,2,2,0.027531,0.035101,0.910657,0.026710
+data/raw/classification/Train/pituitary/Tr-pi_1349.jpg,2,2,0.024284,0.030657,0.917167,0.027891
+data/raw/classification/Train/pituitary/Tr-pi_1350.jpg,2,2,0.023884,0.029420,0.921460,0.025236
+data/raw/classification/Train/pituitary/Tr-pi_1355.jpg,2,2,0.041961,0.044257,0.886502,0.027280
+data/raw/classification/Train/pituitary/Tr-pi_1357.jpg,2,2,0.030785,0.036387,0.905196,0.027632
+data/raw/classification/Train/pituitary/Tr-pi_1358.jpg,2,2,0.061034,0.065095,0.838491,0.035379
+data/raw/classification/Train/pituitary/Tr-pi_1359.jpg,2,2,0.040219,0.045543,0.884835,0.029403
+data/raw/classification/Train/pituitary/Tr-pi_1406.jpg,2,2,0.032190,0.036713,0.896285,0.034813
+data/raw/classification/Train/pituitary/Tr-pi_1452.jpg,2,2,0.022887,0.027596,0.924742,0.024774
+data/raw/classification/Test/glioma/1090.jpg,0,0,0.912617,0.032491,0.025406,0.029486
+data/raw/classification/Test/glioma/1113.jpg,0,0,0.921671,0.026596,0.023625,0.028108
+data/raw/classification/Test/glioma/1114.jpg,0,0,0.896301,0.036371,0.032498,0.034830
+data/raw/classification/Test/glioma/1116.jpg,0,0,0.937156,0.020428,0.017425,0.024991
+data/raw/classification/Test/glioma/1131.jpg,0,0,0.914265,0.031718,0.024179,0.029837
+data/raw/classification/Test/glioma/1134.jpg,0,0,0.909644,0.033619,0.024039,0.032698
+data/raw/classification/Test/glioma/1136.jpg,0,0,0.921749,0.026773,0.022513,0.028965
+data/raw/classification/Test/glioma/1137.jpg,0,0,0.940872,0.018190,0.017172,0.023766
+data/raw/classification/Test/glioma/1139.jpg,0,0,0.902323,0.034383,0.031125,0.032169
+data/raw/classification/Test/glioma/1150.jpg,0,0,0.911249,0.031818,0.025449,0.031484
+data/raw/classification/Test/glioma/1160.jpg,0,0,0.938644,0.020382,0.015772,0.025201
+data/raw/classification/Test/glioma/1165.jpg,0,0,0.903063,0.034613,0.029234,0.033090
+data/raw/classification/Test/glioma/1176.jpg,0,0,0.918493,0.035526,0.019570,0.026411
+data/raw/classification/Test/glioma/1179.jpg,0,0,0.935800,0.021280,0.016457,0.026464
+data/raw/classification/Test/glioma/1181.jpg,0,0,0.920034,0.028619,0.022805,0.028542
+data/raw/classification/Test/glioma/1184.jpg,0,0,0.922566,0.036818,0.018161,0.022456
+data/raw/classification/Test/glioma/1187.jpg,0,0,0.927610,0.023863,0.021159,0.027367
+data/raw/classification/Test/glioma/1194.jpg,0,0,0.932348,0.020438,0.016337,0.030877
+data/raw/classification/Test/glioma/1199.jpg,0,0,0.922298,0.024847,0.022382,0.030473
+data/raw/classification/Test/glioma/1200.jpg,0,0,0.922763,0.028393,0.020886,0.027958
+data/raw/classification/Test/glioma/1209.jpg,0,0,0.922488,0.026974,0.022176,0.028362
+data/raw/classification/Test/glioma/1211.jpg,0,0,0.907836,0.033889,0.024885,0.033391
+data/raw/classification/Test/glioma/1215.jpg,0,0,0.935669,0.020731,0.018095,0.025505
+data/raw/classification/Test/glioma/1223.jpg,0,0,0.902723,0.034471,0.027109,0.035697
+data/raw/classification/Test/glioma/1252.jpg,0,0,0.931718,0.025560,0.018819,0.023903
+data/raw/classification/Test/glioma/1261.jpg,0,0,0.914209,0.031209,0.022080,0.032502
+data/raw/classification/Test/glioma/1265.jpg,0,0,0.907495,0.026907,0.027913,0.037685
+data/raw/classification/Test/glioma/1269.jpg,0,0,0.921837,0.028751,0.021801,0.027610
+data/raw/classification/Test/glioma/1274.jpg,0,0,0.913266,0.031780,0.022034,0.032920
+data/raw/classification/Test/glioma/1275.jpg,0,0,0.944232,0.017347,0.014632,0.023789
+data/raw/classification/Test/glioma/1285.jpg,0,0,0.905975,0.034427,0.027809,0.031790
+data/raw/classification/Test/glioma/1293.jpg,0,0,0.924931,0.025690,0.021706,0.027673
+data/raw/classification/Test/glioma/1302.jpg,0,0,0.933036,0.020119,0.018898,0.027946
+data/raw/classification/Test/glioma/1305.jpg,0,0,0.914596,0.030906,0.021406,0.033092
+data/raw/classification/Test/glioma/1308.jpg,0,0,0.919262,0.030290,0.020215,0.030233
+data/raw/classification/Test/glioma/1310.jpg,0,0,0.902746,0.035660,0.027803,0.033791
+data/raw/classification/Test/glioma/1324.jpg,0,0,0.932351,0.023811,0.019152,0.024687
+data/raw/classification/Test/glioma/1364.jpg,0,0,0.931000,0.022543,0.018041,0.028417
+data/raw/classification/Test/glioma/1372.jpg,0,0,0.919661,0.030241,0.021602,0.028497
+data/raw/classification/Test/glioma/1376.jpg,0,0,0.915677,0.032776,0.021399,0.030147
+data/raw/classification/Test/glioma/1381.jpg,0,0,0.936653,0.019176,0.016598,0.027573
+data/raw/classification/Test/glioma/1383.jpg,0,0,0.939991,0.021611,0.016441,0.021957
+data/raw/classification/Test/glioma/1388.jpg,0,0,0.932306,0.026346,0.016540,0.024808
+data/raw/classification/Test/glioma/1399.jpg,0,0,0.938815,0.021070,0.018328,0.021786
+data/raw/classification/Test/glioma/1401.jpg,0,0,0.909638,0.033200,0.024745,0.032417
+data/raw/classification/Test/glioma/1402.jpg,0,0,0.907662,0.032422,0.027097,0.032819
+data/raw/classification/Test/glioma/1412.jpg,0,0,0.920450,0.030248,0.022681,0.026621
+data/raw/classification/Test/glioma/1413.jpg,0,0,0.926617,0.023686,0.021788,0.027910
+data/raw/classification/Test/glioma/1425.jpg,0,0,0.937951,0.022062,0.017802,0.022184
+data/raw/classification/Test/glioma/1433.jpg,0,0,0.914808,0.030562,0.024538,0.030092
+data/raw/classification/Test/glioma/1435.jpg,0,0,0.925150,0.026135,0.022086,0.026630
+data/raw/classification/Test/glioma/1445.jpg,0,0,0.933069,0.024398,0.020012,0.022521
+data/raw/classification/Test/glioma/1447.jpg,0,0,0.921121,0.025898,0.021931,0.031049
+data/raw/classification/Test/glioma/1457.jpg,0,0,0.901363,0.047326,0.022555,0.028756
+data/raw/classification/Test/glioma/1500.jpg,0,0,0.940286,0.022936,0.017493,0.019285
+data/raw/classification/Test/glioma/G_675_DA_.jpg,0,0,0.922972,0.025371,0.024229,0.027427
+data/raw/classification/Test/glioma/G_675_SP_.jpg,0,0,0.918714,0.027672,0.025949,0.027665
+data/raw/classification/Test/glioma/G_67_RO_.jpg,0,0,0.936086,0.021450,0.017848,0.024616
+data/raw/classification/Test/glioma/G_683.jpg,0,0,0.933324,0.022588,0.018624,0.025463
+data/raw/classification/Test/glioma/G_683_BR_.jpg,0,0,0.935386,0.022102,0.017774,0.024738
+data/raw/classification/Test/glioma/G_683_SP_.jpg,0,0,0.925663,0.026324,0.021022,0.026991
+data/raw/classification/Test/glioma/G_684_RO_.jpg,0,0,0.911971,0.029389,0.025915,0.032726
+data/raw/classification/Test/glioma/G_687.jpg,0,0,0.941034,0.022182,0.017272,0.019512
+data/raw/classification/Test/glioma/G_687_BR_.jpg,0,0,0.942023,0.020871,0.017146,0.019960
+data/raw/classification/Test/glioma/G_687_DA_.jpg,0,0,0.927887,0.024552,0.021206,0.026355
+data/raw/classification/Test/glioma/G_687_HF_.jpg,0,0,0.936776,0.023699,0.018267,0.021258
+data/raw/classification/Test/glioma/G_687_SP_.jpg,0,0,0.885290,0.044520,0.031844,0.038346
+data/raw/classification/Test/glioma/G_688_HF_.jpg,0,0,0.922692,0.026797,0.022260,0.028251
+data/raw/classification/Test/glioma/G_688_RO_.jpg,0,0,0.926861,0.026807,0.020371,0.025961
+data/raw/classification/Test/glioma/G_688_VF_.jpg,0,0,0.932905,0.021587,0.019650,0.025859
+data/raw/classification/Test/glioma/G_689_RO_.jpg,0,0,0.931277,0.023518,0.019931,0.025275
+data/raw/classification/Test/glioma/G_68_BR_.jpg,0,0,0.928489,0.024166,0.020485,0.026860
+data/raw/classification/Test/glioma/G_68_DA_.jpg,0,0,0.930493,0.023435,0.019758,0.026314
+data/raw/classification/Test/glioma/G_68_SP_.jpg,0,0,0.926941,0.025191,0.022031,0.025837
+data/raw/classification/Test/glioma/G_69.jpg,0,0,0.946703,0.018345,0.014105,0.020846
+data/raw/classification/Test/glioma/G_690_RO_.jpg,0,3,0.037293,0.038303,0.028815,0.895590
+data/raw/classification/Test/glioma/G_696_DA_.jpg,0,0,0.930142,0.023433,0.019914,0.026512
+data/raw/classification/Test/glioma/G_69_BR_.jpg,0,0,0.945884,0.018479,0.014548,0.021089
+data/raw/classification/Test/glioma/G_69_DA_.jpg,0,0,0.934627,0.020872,0.018077,0.026425
+data/raw/classification/Test/glioma/G_69_HF_.jpg,0,0,0.934956,0.023117,0.018215,0.023712
+data/raw/classification/Test/glioma/G_69_SP_.jpg,0,0,0.933879,0.021993,0.018324,0.025803
+data/raw/classification/Test/glioma/G_6_RO_.jpg,0,0,0.922213,0.025942,0.022850,0.028995
+data/raw/classification/Test/glioma/G_701_HF_.jpg,0,0,0.898829,0.034409,0.029050,0.037712
+data/raw/classification/Test/glioma/G_701_VF_.jpg,0,1,0.128117,0.601997,0.108485,0.161401
+data/raw/classification/Test/glioma/G_70_BR_.jpg,0,0,0.946669,0.018270,0.015074,0.019987
+data/raw/classification/Test/glioma/G_70_DA_.jpg,0,0,0.935358,0.021632,0.018139,0.024872
+data/raw/classification/Test/glioma/G_70_HF_.jpg,0,0,0.934581,0.023367,0.018238,0.023814
+data/raw/classification/Test/glioma/G_70_SP_.jpg,0,0,0.934936,0.022510,0.019099,0.023455
+data/raw/classification/Test/glioma/G_72_DA_.jpg,0,0,0.928420,0.022900,0.021485,0.027194
+data/raw/classification/Test/glioma/G_73_VF_.jpg,0,1,0.048908,0.869096,0.041751,0.040245
+data/raw/classification/Test/glioma/G_74.jpg,0,1,0.030540,0.909503,0.030208,0.029750
+data/raw/classification/Test/glioma/G_74_BR_.jpg,0,1,0.032247,0.905529,0.031160,0.031063
+data/raw/classification/Test/glioma/G_74_DA_.jpg,0,1,0.044362,0.877926,0.038148,0.039564
+data/raw/classification/Test/glioma/G_74_HF_.jpg,0,1,0.059797,0.840498,0.051314,0.048391
+data/raw/classification/Test/glioma/G_74_SP_.jpg,0,1,0.037497,0.891748,0.033684,0.037072
+data/raw/classification/Test/glioma/G_74_VF_.jpg,0,1,0.261262,0.605236,0.067119,0.066383
+data/raw/classification/Test/glioma/G_75.jpg,0,0,0.940510,0.019535,0.016850,0.023106
+data/raw/classification/Test/glioma/G_75_BR_.jpg,0,0,0.939141,0.020124,0.017380,0.023354
+data/raw/classification/Test/glioma/G_75_DA_.jpg,0,0,0.936650,0.020174,0.017703,0.025473
+data/raw/classification/Test/glioma/G_75_SP_.jpg,0,0,0.930101,0.023470,0.020163,0.026266
+data/raw/classification/Test/glioma/G_78_HF_.jpg,0,0,0.934033,0.023128,0.018902,0.023937
+data/raw/classification/Test/glioma/G_7_RO_.jpg,0,0,0.933032,0.023658,0.017982,0.025328
+data/raw/classification/Test/glioma/G_7_VF_.jpg,0,0,0.930892,0.024311,0.019388,0.025410
+data/raw/classification/Test/glioma/G_80_DA_.jpg,0,0,0.938177,0.019351,0.017483,0.024989
+data/raw/classification/Test/glioma/G_81_VF_.jpg,0,0,0.931836,0.022321,0.020860,0.024983
+data/raw/classification/Test/glioma/G_83.jpg,0,0,0.910444,0.032057,0.028024,0.029475
+data/raw/classification/Test/glioma/G_83_BR_.jpg,0,0,0.917961,0.028786,0.024584,0.028669
+data/raw/classification/Test/glioma/G_83_DA_.jpg,0,0,0.910146,0.032184,0.026882,0.030789
+data/raw/classification/Test/glioma/G_83_SP_.jpg,0,1,0.052293,0.860193,0.043353,0.044161
+data/raw/classification/Test/glioma/G_83_VF_.jpg,0,0,0.923367,0.026731,0.022765,0.027137
+data/raw/classification/Test/meningioma/1298.jpg,1,1,0.039746,0.877374,0.036628,0.046252
+data/raw/classification/Test/meningioma/1456.jpg,1,1,0.038686,0.872019,0.037480,0.051814
+data/raw/classification/Test/meningioma/1458.jpg,1,3,0.032678,0.038995,0.028125,0.900201
+data/raw/classification/Test/meningioma/1465.jpg,1,2,0.103073,0.230299,0.570684,0.095944
+data/raw/classification/Test/meningioma/1466.jpg,1,1,0.034130,0.883583,0.036014,0.046273
+data/raw/classification/Test/meningioma/1476.jpg,1,1,0.043999,0.868736,0.038360,0.048906
+data/raw/classification/Test/meningioma/1485.jpg,1,1,0.043675,0.869684,0.038169,0.048472
+data/raw/classification/Test/meningioma/1487.jpg,1,1,0.062944,0.821774,0.047486,0.067796
+data/raw/classification/Test/meningioma/1492.jpg,1,1,0.032770,0.896796,0.031844,0.038590
+data/raw/classification/Test/meningioma/1499.jpg,1,1,0.073413,0.821398,0.053664,0.051525
+data/raw/classification/Test/meningioma/1505.jpg,1,0,0.927786,0.023631,0.019908,0.028675
+data/raw/classification/Test/meningioma/1508.jpg,1,1,0.040892,0.871824,0.037210,0.050074
+data/raw/classification/Test/meningioma/1512.jpg,1,1,0.057402,0.804881,0.055447,0.082271
+data/raw/classification/Test/meningioma/1520.jpg,1,1,0.065670,0.814276,0.058282,0.061772
+data/raw/classification/Test/meningioma/1544.jpg,1,1,0.046299,0.854271,0.041693,0.057737
+data/raw/classification/Test/meningioma/1545.jpg,1,1,0.064054,0.817276,0.044111,0.074559
+data/raw/classification/Test/meningioma/image(51).jpg,1,1,0.036447,0.892767,0.033378,0.037407
+data/raw/classification/Test/meningioma/M_776_HF_.jpg,1,1,0.043359,0.865568,0.037025,0.054048
+data/raw/classification/Test/meningioma/M_776_VF_.jpg,1,1,0.050269,0.860609,0.038766,0.050356
+data/raw/classification/Test/meningioma/M_778_HF_.jpg,1,1,0.046248,0.849869,0.041406,0.062477
+data/raw/classification/Test/meningioma/M_778_RO_.jpg,1,1,0.048971,0.849592,0.042447,0.058990
+data/raw/classification/Test/meningioma/M_779_HF_.jpg,1,1,0.045463,0.863320,0.042094,0.049123
+data/raw/classification/Test/meningioma/M_780_HF_.jpg,1,1,0.036368,0.891632,0.033553,0.038446
+data/raw/classification/Test/meningioma/M_780_RO_.jpg,1,1,0.034425,0.902368,0.030847,0.032360
+data/raw/classification/Test/meningioma/M_780_VF_.jpg,1,1,0.040529,0.887952,0.033693,0.037825
+data/raw/classification/Test/meningioma/M_781_HF_.jpg,1,1,0.036594,0.887944,0.035043,0.040419
+data/raw/classification/Test/meningioma/M_781_RO_.jpg,1,1,0.041347,0.884987,0.035648,0.038018
+data/raw/classification/Test/meningioma/M_782_RO_.jpg,1,1,0.039477,0.882347,0.033921,0.044255
+data/raw/classification/Test/meningioma/M_782_VF_.jpg,1,1,0.040829,0.872566,0.037710,0.048895
+data/raw/classification/Test/meningioma/M_783_RO_.jpg,1,0,0.892581,0.068274,0.020845,0.018300
+data/raw/classification/Test/meningioma/M_783_VF_.jpg,1,1,0.052352,0.851963,0.049134,0.046551
+data/raw/classification/Test/meningioma/M_784.jpg,1,1,0.038086,0.881099,0.047770,0.033046
+data/raw/classification/Test/meningioma/M_784_BR_.jpg,1,1,0.040220,0.869936,0.053209,0.036635
+data/raw/classification/Test/meningioma/M_784_DA_.jpg,1,1,0.039633,0.880967,0.051168,0.028231
+data/raw/classification/Test/meningioma/M_784_SP_.jpg,1,2,0.067509,0.304157,0.585703,0.042631
+data/raw/classification/Test/meningioma/M_784_VF_.jpg,1,2,0.176841,0.370080,0.376191,0.076888
+data/raw/classification/Test/meningioma/M_786_HF_.jpg,1,1,0.041675,0.877624,0.038309,0.042392
+data/raw/classification/Test/meningioma/M_787_VF_.jpg,1,1,0.039998,0.886772,0.032758,0.040472
+data/raw/classification/Test/meningioma/M_788.jpg,1,1,0.035726,0.887798,0.033461,0.043014
+data/raw/classification/Test/meningioma/M_788_BR_.jpg,1,1,0.036295,0.885026,0.034355,0.044324
+data/raw/classification/Test/meningioma/M_788_RO_.jpg,1,1,0.039387,0.882001,0.034673,0.043939
+data/raw/classification/Test/meningioma/M_788_SP_.jpg,1,1,0.036941,0.885985,0.034069,0.043005
+data/raw/classification/Test/meningioma/M_788_VF_.jpg,1,1,0.037136,0.892842,0.032042,0.037980
+data/raw/classification/Test/meningioma/M_78_VF_.jpg,1,0,0.780736,0.078679,0.063202,0.077382
+data/raw/classification/Test/meningioma/M_790_RO_.jpg,1,1,0.042139,0.873812,0.037463,0.046586
+data/raw/classification/Test/meningioma/M_790_VF_.jpg,1,1,0.055099,0.843065,0.039785,0.062051
+data/raw/classification/Test/meningioma/M_792_HF_.jpg,1,1,0.039500,0.876712,0.038721,0.045068
+data/raw/classification/Test/meningioma/M_793_DA_.jpg,1,1,0.043172,0.865582,0.037216,0.054030
+data/raw/classification/Test/meningioma/M_793_VF_.jpg,1,1,0.050931,0.840501,0.042774,0.065795
+data/raw/classification/Test/meningioma/M_795_VF_.jpg,1,1,0.047806,0.844566,0.047441,0.060188
+data/raw/classification/Test/meningioma/M_796_VF_.jpg,1,1,0.048472,0.843952,0.044137,0.063440
+data/raw/classification/Test/meningioma/M_79_RO_.jpg,1,1,0.051350,0.849306,0.042133,0.057211
+data/raw/classification/Test/meningioma/M_7_HF_.jpg,1,1,0.046489,0.877275,0.048482,0.027754
+data/raw/classification/Test/meningioma/M_7_RO_.jpg,1,1,0.116141,0.792156,0.067950,0.023753
+data/raw/classification/Test/meningioma/M_7_VF_.jpg,1,2,0.053418,0.036472,0.860496,0.049614
+data/raw/classification/Test/meningioma/M_800_VF_.jpg,1,1,0.044428,0.880350,0.035205,0.040017
+data/raw/classification/Test/meningioma/M_801_HF_.jpg,1,1,0.046184,0.853607,0.039088,0.061120
+data/raw/classification/Test/meningioma/M_807_RO_.jpg,1,1,0.052741,0.840161,0.049408,0.057691
+data/raw/classification/Test/meningioma/M_808_HF_.jpg,1,1,0.043510,0.858386,0.045803,0.052300
+data/raw/classification/Test/meningioma/M_80_VF_.jpg,1,1,0.098735,0.781281,0.076957,0.043027
+data/raw/classification/Test/meningioma/M_810.jpg,1,1,0.039875,0.872209,0.038466,0.049450
+data/raw/classification/Test/meningioma/M_810_BR_.jpg,1,1,0.041087,0.867220,0.039884,0.051809
+data/raw/classification/Test/meningioma/M_810_SP_.jpg,1,1,0.047167,0.848745,0.044107,0.059981
+data/raw/classification/Test/meningioma/M_811_VF_.jpg,1,1,0.035469,0.892834,0.058731,0.012966
+data/raw/classification/Test/meningioma/M_812_VF_.jpg,1,1,0.051290,0.840748,0.046017,0.061945
+data/raw/classification/Test/meningioma/M_813_HF_.jpg,1,1,0.111765,0.782345,0.055729,0.050160
+data/raw/classification/Test/meningioma/M_813_VF_.jpg,1,1,0.061100,0.861945,0.054787,0.022169
+data/raw/classification/Test/meningioma/M_818_VF_.jpg,1,1,0.039557,0.880116,0.035413,0.044914
+data/raw/classification/Test/meningioma/M_82_VF_.jpg,1,1,0.063423,0.839090,0.062704,0.034783
+data/raw/classification/Test/meningioma/M_83_VF_.jpg,1,0,0.895891,0.035260,0.031028,0.037822
+data/raw/classification/Test/meningioma/M_84_VF_.jpg,1,1,0.062564,0.839783,0.076449,0.021203
+data/raw/classification/Test/meningioma/M_85_VF_.jpg,1,0,0.863905,0.089277,0.022989,0.023830
+data/raw/classification/Test/meningioma/M_86_VF_.jpg,1,0,0.934456,0.021038,0.019111,0.025394
+data/raw/classification/Test/no tumor/1107.jpg,3,3,0.045734,0.053214,0.033914,0.867137
+data/raw/classification/Test/no tumor/1111.jpg,3,3,0.036327,0.041215,0.031161,0.891297
+data/raw/classification/Test/no tumor/1117.jpg,3,3,0.034144,0.033973,0.028684,0.903199
+data/raw/classification/Test/no tumor/1120.jpg,3,3,0.037261,0.045594,0.042395,0.874749
+data/raw/classification/Test/no tumor/1122.jpg,3,3,0.043406,0.053054,0.035406,0.868134
+data/raw/classification/Test/no tumor/1141.jpg,3,3,0.037148,0.041676,0.035351,0.885824
+data/raw/classification/Test/no tumor/1153.jpg,3,1,0.056066,0.818332,0.062535,0.063067
+data/raw/classification/Test/no tumor/1156.jpg,3,3,0.041428,0.051965,0.038070,0.868537
+data/raw/classification/Test/no tumor/1157.jpg,3,3,0.044068,0.046574,0.032432,0.876926
+data/raw/classification/Test/no tumor/1165.jpg,3,1,0.111018,0.580430,0.076174,0.232378
+data/raw/classification/Test/no tumor/1173.jpg,3,3,0.040351,0.050563,0.031952,0.877135
+data/raw/classification/Test/no tumor/1180.jpg,3,3,0.036197,0.043606,0.030527,0.889670
+data/raw/classification/Test/no tumor/1212.jpg,3,3,0.040377,0.052352,0.034342,0.872930
+data/raw/classification/Test/no tumor/1217.jpg,3,3,0.039255,0.041024,0.030166,0.889554
+data/raw/classification/Test/no tumor/1232.jpg,3,3,0.036363,0.035424,0.031319,0.896894
+data/raw/classification/Test/no tumor/1243.jpg,3,3,0.034420,0.044123,0.034753,0.886705
+data/raw/classification/Test/no tumor/1245.jpg,3,3,0.032936,0.028995,0.035243,0.902826
+data/raw/classification/Test/no tumor/1250.jpg,3,0,0.851949,0.039074,0.032222,0.076756
+data/raw/classification/Test/no tumor/1252.jpg,3,3,0.038775,0.049453,0.035621,0.876150
+data/raw/classification/Test/no tumor/1255.jpg,3,3,0.038068,0.043034,0.035313,0.883585
+data/raw/classification/Test/no tumor/1263.jpg,3,3,0.032360,0.034676,0.035339,0.897625
+data/raw/classification/Test/no tumor/1274.jpg,3,3,0.039279,0.041744,0.035503,0.883474
+data/raw/classification/Test/no tumor/1277.jpg,3,1,0.108367,0.598986,0.075205,0.217441
+data/raw/classification/Test/no tumor/1283.jpg,3,3,0.025850,0.031762,0.028139,0.914249
+data/raw/classification/Test/no tumor/1284.jpg,3,3,0.039701,0.044548,0.032769,0.882982
+data/raw/classification/Test/no tumor/1291.jpg,3,3,0.037283,0.045184,0.032537,0.884996
+data/raw/classification/Test/no tumor/1293.jpg,3,1,0.114727,0.565523,0.077274,0.242476
+data/raw/classification/Test/no tumor/1305.jpg,3,3,0.039936,0.051732,0.034262,0.874070
+data/raw/classification/Test/no tumor/1341.jpg,3,3,0.036713,0.041115,0.034025,0.888146
+data/raw/classification/Test/no tumor/1361.jpg,3,3,0.040941,0.053862,0.035131,0.870065
+data/raw/classification/Test/no tumor/1376.jpg,3,3,0.040657,0.043098,0.028607,0.887638
+data/raw/classification/Test/no tumor/1387.jpg,3,0,0.927704,0.023193,0.018751,0.030352
+data/raw/classification/Test/no tumor/1397.jpg,3,3,0.036604,0.042049,0.031933,0.889414
+data/raw/classification/Test/no tumor/1400.jpg,3,3,0.034686,0.044011,0.031870,0.889433
+data/raw/classification/Test/no tumor/1402.jpg,3,3,0.035543,0.042837,0.030599,0.891020
+data/raw/classification/Test/no tumor/1403.jpg,3,3,0.039134,0.044662,0.032301,0.883903
+data/raw/classification/Test/no tumor/1404.jpg,3,3,0.038487,0.048187,0.038631,0.874694
+data/raw/classification/Test/no tumor/1406.jpg,3,3,0.042895,0.048300,0.034932,0.873872
+data/raw/classification/Test/no tumor/1408.jpg,3,3,0.039862,0.050011,0.035129,0.874998
+data/raw/classification/Test/no tumor/1412.jpg,3,3,0.029177,0.033524,0.028324,0.908976
+data/raw/classification/Test/no tumor/1418.jpg,3,3,0.047218,0.051077,0.037269,0.864436
+data/raw/classification/Test/no tumor/1419.jpg,3,3,0.039716,0.051907,0.034341,0.874035
+data/raw/classification/Test/no tumor/1428.jpg,3,3,0.042159,0.043132,0.036022,0.878688
+data/raw/classification/Test/no tumor/1449.jpg,3,3,0.042060,0.044657,0.035629,0.877654
+data/raw/classification/Test/no tumor/1468.jpg,3,3,0.042784,0.053660,0.041213,0.862343
+data/raw/classification/Test/no tumor/1478.jpg,3,3,0.044235,0.041058,0.032618,0.882089
+data/raw/classification/Test/no tumor/1494.jpg,3,3,0.043783,0.047887,0.032129,0.876201
+data/raw/classification/Test/no tumor/1506.jpg,3,3,0.048607,0.047552,0.041026,0.862814
+data/raw/classification/Test/no tumor/1523.jpg,3,3,0.040475,0.047345,0.033489,0.878690
+data/raw/classification/Test/no tumor/1524.jpg,3,1,0.054214,0.782795,0.116250,0.046742
+data/raw/classification/Test/no tumor/1530.jpg,3,3,0.042409,0.046957,0.037473,0.873161
+data/raw/classification/Test/no tumor/1537.jpg,3,3,0.045828,0.053279,0.033957,0.866935
+data/raw/classification/Test/no tumor/1544.jpg,3,3,0.044068,0.046574,0.032432,0.876926
+data/raw/classification/Test/no tumor/1546.jpg,3,3,0.033288,0.039777,0.026204,0.900730
+data/raw/classification/Test/no tumor/1547.jpg,3,3,0.046194,0.057354,0.043193,0.853259
+data/raw/classification/Test/no tumor/1556.jpg,3,3,0.030500,0.036084,0.028047,0.905370
+data/raw/classification/Test/pituitary/1202.jpg,2,2,0.024901,0.031622,0.918266,0.025211
+data/raw/classification/Test/pituitary/1206.jpg,2,2,0.032105,0.036628,0.896542,0.034726
+data/raw/classification/Test/pituitary/1220.jpg,2,2,0.030757,0.035376,0.904469,0.029397
+data/raw/classification/Test/pituitary/1230.jpg,2,2,0.028790,0.036516,0.910370,0.024323
+data/raw/classification/Test/pituitary/1236.jpg,2,2,0.022828,0.027336,0.927433,0.022402
+data/raw/classification/Test/pituitary/1240.jpg,2,2,0.027872,0.032259,0.910992,0.028877
+data/raw/classification/Test/pituitary/1264.jpg,2,2,0.024376,0.029254,0.922740,0.023630
+data/raw/classification/Test/pituitary/1277.jpg,2,2,0.025469,0.031032,0.918241,0.025258
+data/raw/classification/Test/pituitary/1279.jpg,2,2,0.029605,0.030357,0.914694,0.025344
+data/raw/classification/Test/pituitary/1281.jpg,2,2,0.026318,0.027370,0.925494,0.020817
+data/raw/classification/Test/pituitary/1288.jpg,2,2,0.025636,0.029982,0.924811,0.019570
+data/raw/classification/Test/pituitary/1290.jpg,2,2,0.028803,0.030248,0.920692,0.020258
+data/raw/classification/Test/pituitary/1298.jpg,2,2,0.025842,0.031799,0.915874,0.026485
+data/raw/classification/Test/pituitary/1301.jpg,2,2,0.031823,0.034319,0.912336,0.021522
+data/raw/classification/Test/pituitary/1302.jpg,2,2,0.026275,0.029327,0.923856,0.020542
+data/raw/classification/Test/pituitary/1313.jpg,2,2,0.020275,0.025348,0.930751,0.023625
+data/raw/classification/Test/pituitary/1323.jpg,2,2,0.026106,0.029373,0.924997,0.019524
+data/raw/classification/Test/pituitary/1327.jpg,2,2,0.027935,0.030460,0.915494,0.026111
+data/raw/classification/Test/pituitary/1330.jpg,2,2,0.030123,0.037315,0.909348,0.023213
+data/raw/classification/Test/pituitary/1333.jpg,2,2,0.026472,0.032114,0.919127,0.022287
+data/raw/classification/Test/pituitary/1355.jpg,2,2,0.023735,0.030386,0.923106,0.022772
+data/raw/classification/Test/pituitary/1360.jpg,2,2,0.022296,0.027110,0.928483,0.022112
+data/raw/classification/Test/pituitary/1361.jpg,2,2,0.025637,0.032986,0.918677,0.022700
+data/raw/classification/Test/pituitary/1363.jpg,2,2,0.026187,0.029531,0.919119,0.025163
+data/raw/classification/Test/pituitary/1377.jpg,2,2,0.040627,0.052838,0.858783,0.047752
+data/raw/classification/Test/pituitary/1384.jpg,2,2,0.034990,0.039372,0.901399,0.024239
+data/raw/classification/Test/pituitary/1388.jpg,2,2,0.027109,0.029640,0.921221,0.022031
+data/raw/classification/Test/pituitary/1390.jpg,2,2,0.019924,0.023552,0.932630,0.023894
+data/raw/classification/Test/pituitary/1396.jpg,2,2,0.030624,0.032046,0.905649,0.031682
+data/raw/classification/Test/pituitary/1399.jpg,2,2,0.024261,0.029591,0.921069,0.025079
+data/raw/classification/Test/pituitary/1408.jpg,2,2,0.021004,0.027175,0.928671,0.023150
+data/raw/classification/Test/pituitary/1428.jpg,2,2,0.026577,0.030218,0.920425,0.022780
+data/raw/classification/Test/pituitary/1442.jpg,2,2,0.024763,0.030937,0.917104,0.027196
+data/raw/classification/Test/pituitary/1452.jpg,2,2,0.021435,0.026074,0.933164,0.019327
+data/raw/classification/Test/pituitary/1458.jpg,2,2,0.031965,0.029815,0.916652,0.021569
+data/raw/classification/Test/pituitary/1462.jpg,2,2,0.029367,0.031708,0.914631,0.024295
+data/raw/classification/Test/pituitary/1469.jpg,2,2,0.025439,0.028513,0.916879,0.029170
+data/raw/classification/Test/pituitary/1480.jpg,2,2,0.030539,0.036276,0.908509,0.024675
+data/raw/classification/Test/pituitary/1483.jpg,2,2,0.027257,0.030685,0.918865,0.023193
+data/raw/classification/Test/pituitary/1484.jpg,2,2,0.025421,0.028420,0.925304,0.020856
+data/raw/classification/Test/pituitary/1485.jpg,2,2,0.025729,0.027638,0.926054,0.020580
+data/raw/classification/Test/pituitary/1486.jpg,2,2,0.019822,0.024865,0.932112,0.023201
+data/raw/classification/Test/pituitary/1495.jpg,2,2,0.030175,0.032707,0.905696,0.031422
+data/raw/classification/Test/pituitary/1496.jpg,2,2,0.018611,0.022780,0.934749,0.023860
+data/raw/classification/Test/pituitary/1499.jpg,2,2,0.029972,0.033638,0.903350,0.033040
+data/raw/classification/Test/pituitary/1510.jpg,2,2,0.036264,0.033951,0.903914,0.025871
+data/raw/classification/Test/pituitary/1512.jpg,2,2,0.022372,0.027761,0.925440,0.024427
+data/raw/classification/Test/pituitary/1520.jpg,2,2,0.030793,0.036508,0.904177,0.028522
+data/raw/classification/Test/pituitary/1536.jpg,2,2,0.023756,0.028216,0.926541,0.021487
+data/raw/classification/Test/pituitary/1537.jpg,2,2,0.034817,0.036737,0.902993,0.025452
+data/raw/classification/Test/pituitary/1541.jpg,2,2,0.026100,0.030279,0.918431,0.025191
+data/raw/classification/Test/pituitary/1558.jpg,2,2,0.029928,0.034074,0.907858,0.028140
+data/raw/classification/Test/pituitary/1561.jpg,2,2,0.024948,0.027880,0.925473,0.021700
+data/raw/classification/Test/pituitary/1562.jpg,2,2,0.032725,0.033123,0.906390,0.027762
+data/raw/classification/Test/pituitary/1564.jpg,2,2,0.032267,0.034760,0.902301,0.030672
+data/raw/classification/Test/pituitary/1568.jpg,2,2,0.025230,0.033412,0.910919,0.030439
+data/raw/classification/Test/pituitary/1571.jpg,2,2,0.020177,0.025969,0.931077,0.022777
+data/raw/classification/Test/pituitary/1574.jpg,2,2,0.021017,0.025640,0.933215,0.020129
+data/raw/classification/Test/pituitary/1576.jpg,2,2,0.022372,0.026084,0.928649,0.022895
+data/raw/classification/Test/pituitary/1588.jpg,2,2,0.023904,0.027268,0.923292,0.025537
+data/raw/classification/Test/pituitary/1594.jpg,2,2,0.044947,0.045619,0.880118,0.029316
+data/raw/classification/Test/pituitary/1599.jpg,2,2,0.038010,0.036388,0.903898,0.021705
+data/raw/classification/Test/pituitary/1601.jpg,2,2,0.024035,0.030535,0.922806,0.022623
+data/raw/classification/Test/pituitary/1617.jpg,2,2,0.031463,0.033778,0.907895,0.026865
+data/raw/classification/Test/pituitary/1655.jpg,2,2,0.053785,0.066154,0.843989,0.036073
+data/raw/classification/Test/pituitary/1658.jpg,2,2,0.026144,0.030971,0.910485,0.032400
