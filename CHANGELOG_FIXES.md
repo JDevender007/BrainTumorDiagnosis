@@ -312,40 +312,52 @@ from the body text.
 
 ---
 
-## Item G retrain - PROVISIONAL (2 of 5 seeds, 2026-11-29)
+## Item G retrain - DONE, NEGATIVE (5 of 5 seeds, 2026-11-29)
 
 New training experiment (not a re-measurement): intensity augmentation +
 per-image normalization, protocol `clean`, 30 epochs, batch 8, seeds 42-46,
 run names `tamnet_clean_s<seed>+iaug+pnorm`. Pipeline commits `37e0baa`,
-`a6fe198`, `63b8527`, `ce19ade`, `1a9f917`. TEST is evaluated once per final
+`a6fe198`, `63b8527`, `ce19ade`, `1a9f917`. TEST evaluated once per final
 config; `results/phase3/bootstrap_ci.json` (published global) was backed up
 and restored byte-identically (sha256 `2B6C2DA5...`) after generating per-run
-CIs, so no published artifact was altered.
+CIs, so no published artifact was altered. `robustness.json` (published) was
+read but never written; the new arm went to `robustness_iaug.json`.
 
-| Run | Epochs | Best val F1 | TEST acc | TEST macro-F1 | 95% CI (acc) |
-|---|---|---|---|---|---|
-| s42 | 30/30 | 0.9528 @ 27 | 0.9324 | 0.9324 | 0.9204 - 0.9438 |
-| s43 | 30/30 | 0.9438 @ 28 | 0.9432 | 0.9435 | 0.9324 - 0.9539 |
-| s44 | 17/30 (checkpointed) | - | - | - | - |
-| s45 | 1/30 (checkpointed) | - | - | - | - |
-| s46 | not started | - | - | - | - |
+| Run | Epochs | Best val F1 | TEST acc | TEST macro-F1 | 95% CI (acc) | MRRS |
+|---|---|---|---|---|---|---|
+| s42 | 30/30 | 0.9528 @ 27 | 0.9324 | 0.9324 | 0.9204 - 0.9438 | 0.8727 |
+| s43 | 30/30 | 0.9438 @ 28 | 0.9432 | 0.9435 | 0.9324 - 0.9539 | 0.8380 |
+| s44 | 30/30 | 0.9483 @ 17 | 0.9252 | 0.9256 | 0.9127 - 0.9372 | 0.8898 |
+| s45 | 30/30 | 0.9540 @ 27 | 0.9486 | 0.9486 | 0.9378 - 0.9587 | 0.8717 |
+| s46 | 30/30 | 0.9540 @ 26 | 0.9426 | 0.9416 | 0.9318 - 0.9533 | 0.8597 |
+| **mean** | | | **0.9384 ± 0.0094** | **0.9384 ± 0.0092** | | **0.8664 ± 0.0192** |
 
-Matched-seed comparison against the clean runs (same seed, same test set,
-only preprocessing differs):
+### Paired result (`scripts/item_g_compare.py`)
 
-| Seed | clean acc | iaug+pnorm acc | delta |
-|---|---|---|---|
-| 42 | 0.9270 | 0.9324 | +0.0054 |
-| 43 | 0.9300 | 0.9432 | +0.0132 |
+Same seeds, same TEST split, same 27x3 corruption protocol, so the comparison
+is per-seed paired deltas (augmented minus clean), not a difference of pooled
+means.
 
-Mean delta **+0.0093**. Both deltas are positive, but this is **not a result**:
-n = 2, and s42/s43 are the two weakest clean seeds (0.9270 and 0.9300 against
-the 0.9360 five-seed mean), so regression to the mean explains part of the
-gain. No claim is made and no paper text changed - the paper makes no
-augmentation claim, so item G cannot contradict it either way.
+| Metric | clean | augmented | mean delta | 95% CI | t | p | seeds up |
+|---|---|---|---|---|---|---|---|
+| TEST accuracy | 0.9360 ± 0.0110 | 0.9384 ± 0.0094 | **+0.0024** | [−0.0169, +0.0216] | 0.35 | 0.747 | 4/5 |
+| MRRS | 0.8508 ± 0.0035 | 0.8664 ± 0.0192 | **+0.0156** | [−0.0118, +0.0429] | 1.58 | 0.190 | 4/5 |
 
-Not written yet, by design: `results/phase3/intensity_aug_retrain_summary.json`
-and `results/phase3/robustness_iaug.json`. Both must be produced from all five
-seeds; a two-seed file would look final and would not be. Remaining work is
-72 epochs, roughly 4 h at the measured 2-wide rate (~200 s/epoch aggregate),
-and every stage resumes from `checkpoint_last.pt`.
+**Neither interval excludes 0.** Intensity augmentation + per-image
+normalization does not measurably change this model's clean accuracy or its
+corruption robustness.
+
+Two things worth recording:
+
+1. **The two-seed hint was noise.** At n = 2 the accuracy delta was +0.0093 and
+   looked like a win; at n = 5 it is +0.0024 with a CI straddling zero, and the
+   mechanism is visible - s44, a strong clean seed (0.9486), got worse
+   (−0.0234). That is why `intensity_aug_retrain_summary.json` and
+   `robustness_iaug.json` were deliberately not written from partial seeds.
+2. **Seed variance in robustness grows 5.5x** (MRRS sd 0.0035 -> 0.0192). The
+   recipe does not stabilise the model either; if anything it makes robustness
+   less predictable across seeds.
+
+No paper text changed: the paper makes no augmentation claim, so this cannot
+contradict it. Item G is closed as a negative result, which is the outcome the
+audit's rules require - the claim follows the number, never the reverse.

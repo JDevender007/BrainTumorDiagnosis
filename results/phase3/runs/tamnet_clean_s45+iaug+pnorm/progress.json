@@ -1,0 +1,14 @@
+{
+  "status": "completed",
+  "epoch": 30,
+  "epochs_total": 30,
+  "epoch_time_s": 777.6,
+  "elapsed_s": 16937.6,
+  "eta_s": 0.0,
+  "train_loss": 0.4025884689915864,
+  "val_f1": 0.9496821877478984,
+  "val_accuracy": 0.9497607655502392,
+  "best_val_f1": 0.9539883047278878,
+  "best_epoch": 27,
+  "updated_at": "2026-11-29T13:51:50+00:00"
+}

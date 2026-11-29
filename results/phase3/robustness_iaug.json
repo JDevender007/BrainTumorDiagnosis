@@ -1,0 +1,1538 @@
+{
+  "kind": "phase3_robustness",
+  "created_at": "2026-11-29T15:43:50+00:00",
+  "dataset": "internal TEST split (n=1672), clean protocol",
+  "mrrs_definition": "MRRS = mean over the 27 corruptions of acc(corruption)/acc(clean); reported as mean over seeds, never the best seed",
+  "corruption_set": [
+    {
+      "corruption": "gaussian_noise",
+      "severity": 1,
+      "level": 0.05
+    },
+    {
+      "corruption": "gaussian_noise",
+      "severity": 2,
+      "level": 0.1
+    },
+    {
+      "corruption": "gaussian_noise",
+      "severity": 3,
+      "level": 0.2
+    },
+    {
+      "corruption": "shot_noise",
+      "severity": 1,
+      "level": 200.0
+    },
+    {
+      "corruption": "shot_noise",
+      "severity": 2,
+      "level": 100.0
+    },
+    {
+      "corruption": "shot_noise",
+      "severity": 3,
+      "level": 50.0
+    },
+    {
+      "corruption": "impulse_noise",
+      "severity": 1,
+      "level": 0.03
+    },
+    {
+      "corruption": "impulse_noise",
+      "severity": 2,
+      "level": 0.07
+    },
+    {
+      "corruption": "impulse_noise",
+      "severity": 3,
+      "level": 0.14
+    },
+    {
+      "corruption": "defocus_blur",
+      "severity": 1,
+      "level": 1.0
+    },
+    {
+      "corruption": "defocus_blur",
+      "severity": 2,
+      "level": 2.0
+    },
+    {
+      "corruption": "defocus_blur",
+      "severity": 3,
+      "level": 3.0
+    },
+    {
+      "corruption": "motion_blur",
+      "severity": 1,
+      "level": 3.0
+    },
+    {
+      "corruption": "motion_blur",
+      "severity": 2,
+      "level": 5.0
+    },
+    {
+      "corruption": "motion_blur",
+      "severity": 3,
+      "level": 9.0
+    },
+    {
+      "corruption": "brightness",
+      "severity": 1,
+      "level": 0.7
+    },
+    {
+      "corruption": "brightness",
+      "severity": 2,
+      "level": 0.5
+    },
+    {
+      "corruption": "brightness",
+      "severity": 3,
+      "level": 0.3
+    },
+    {
+      "corruption": "contrast",
+      "severity": 1,
+      "level": 0.6
+    },
+    {
+      "corruption": "contrast",
+      "severity": 2,
+      "level": 0.4
+    },
+    {
+      "corruption": "contrast",
+      "severity": 3,
+      "level": 0.2
+    },
+    {
+      "corruption": "pixelate",
+      "severity": 1,
+      "level": 112.0
+    },
+    {
+      "corruption": "pixelate",
+      "severity": 2,
+      "level": 56.0
+    },
+    {
+      "corruption": "pixelate",
+      "severity": 3,
+      "level": 28.0
+    },
+    {
+      "corruption": "jpeg_compression",
+      "severity": 1,
+      "level": 50.0
+    },
+    {
+      "corruption": "jpeg_compression",
+      "severity": 2,
+      "level": 25.0
+    },
+    {
+      "corruption": "jpeg_compression",
+      "severity": 3,
+      "level": 10.0
+    }
+  ],
+  "corruption_contract": {
+    "pixel_space": "[0,1] after uint8->float; clipped before normalisation",
+    "normalisation": "identical ImageNet statistics as training (build_classification_transform)",
+    "clean_path_bit_identical": true,
+    "smoke_test": {
+      "gaussian_noise_s1": {
+        "shape": [
+          8,
+          3,
+          224,
+          224
+        ],
+        "pixel_min": -0.23399187624454498,
+        "pixel_max": 1.1550017595291138,
+        "mean_abs_delta": 0.039896074682474136
+      },
+      "gaussian_noise_s2": {
+        "shape": [
+          8,
+          3,
+          224,
+          224
+        ],
+        "pixel_min": -0.46798375248908997,
+        "pixel_max": 1.310003399848938,
+        "mean_abs_delta": 0.07979214936494827
+      },
+      "gaussian_noise_s3": {
+        "shape": [
+          8,
+          3,
+          224,
+          224
+        ],
+        "pixel_min": -0.9359675049781799,
+        "pixel_max": 1.620006799697876,
+        "mean_abs_delta": 0.15958429872989655
+      },
+      "shot_noise_s1": {
+        "shape": [
+          8,
+          3,
+          224,
+          224
+        ],
+        "pixel_min": 0.0,
+        "pixel_max": 1.2100000381469727,
+        "mean_abs_delta": 0.019917063415050507
+      },
+      "shot_noise_s2": {
+        "shape": [
+          8,
+          3,
+          224,
+          224
+        ],
+        "pixel_min": 0.0,
+        "pixel_max": 1.3899999856948853,
+        "mean_abs_delta": 0.028164805844426155
+      },
+      "shot_noise_s3": {
+        "shape": [
+          8,
+          3,
+          224,
+          224
+        ],
+        "pixel_min": 0.0,
+        "pixel_max": 1.4600000381469727,
+        "mean_abs_delta": 0.0398324616253376
+      },
+      "impulse_noise_s1": {
+        "shape": [
+          8,
+          3,
+          224,
+          224
+        ],
+        "pixel_min": 0.0,
+        "pixel_max": 1.0,
+        "mean_abs_delta": 0.014970939606428146
+      },
+      "impulse_noise_s2": {
+        "shape": [
+          8,
+          3,
+          224,
+          224
+        ],
+        "pixel_min": 0.0,
+        "pixel_max": 1.0,
+        "mean_abs_delta": 0.03499498963356018
+      },
+      "impulse_noise_s3": {
+        "shape": [
+          8,
+          3,
+          224,
+          224
+        ],
+        "pixel_min": 0.0,
+        "pixel_max": 1.0,
+        "mean_abs_delta": 0.0699366107583046
+      },
+      "defocus_blur_s1": {
+        "shape": [
+          8,
+          3,
+          224,
+          224
+        ],
+        "pixel_min": 0.0,
+        "pixel_max": 0.9843137264251709,
+        "mean_abs_delta": 0.013391797430813313
+      },
+      "defocus_blur_s2": {
+        "shape": [
+          8,
+          3,
+          224,
+          224
+        ],
+        "pixel_min": 0.0,
+        "pixel_max": 0.9232941269874573,
+        "mean_abs_delta": 0.02140040695667267
+      },
+      "defocus_blur_s3": {
+        "shape": [
+          8,
+          3,
+          224,
+          224
+        ],
+        "pixel_min": 0.0,
+        "pixel_max": 0.8484993577003479,
+        "mean_abs_delta": 0.027625884860754013
+      },
+      "motion_blur_s1": {
+        "shape": [
+          8,
+          3,
+          224,
+          224
+        ],
+        "pixel_min": 0.0,
+        "pixel_max": 1.0,
+        "mean_abs_delta": 0.008822139352560043
+      },
+      "motion_blur_s2": {
+        "shape": [
+          8,
+          3,
+          224,
+          224
+        ],
+        "pixel_min": 0.0,
+        "pixel_max": 1.0,
+        "mean_abs_delta": 0.014996548183262348
+      },
+      "motion_blur_s3": {
+        "shape": [
+          8,
+          3,
+          224,
+          224
+        ],
+        "pixel_min": 0.0,
+        "pixel_max": 0.9995642900466919,
+        "mean_abs_delta": 0.024257615208625793
+      },
+      "brightness_s1": {
+        "shape": [
+          8,
+          3,
+          224,
+          224
+        ],
+        "pixel_min": 0.0,
+        "pixel_max": 0.699999988079071,
+        "mean_abs_delta": 0.05525878816843033
+      },
+      "brightness_s2": {
+        "shape": [
+          8,
+          3,
+          224,
+          224
+        ],
+        "pixel_min": 0.0,
+        "pixel_max": 0.5,
+        "mean_abs_delta": 0.09209799021482468
+      },
+      "brightness_s3": {
+        "shape": [
+          8,
+          3,
+          224,
+          224
+        ],
+        "pixel_min": 0.0,
+        "pixel_max": 0.30000001192092896,
+        "mean_abs_delta": 0.12893716990947723
+      },
+      "contrast_s1": {
+        "shape": [
+          8,
+          3,
+          224,
+          224
+        ],
+        "pixel_min": 0.019118865951895714,
+        "pixel_max": 0.7327062487602234,
+        "mean_abs_delta": 0.05315440148115158
+      },
+      "contrast_s2": {
+        "shape": [
+          8,
+          3,
+          224,
+          224
+        ],
+        "pixel_min": 0.028678299859166145,
+        "pixel_max": 0.5990593433380127,
+        "mean_abs_delta": 0.07973160594701767
+      },
+      "contrast_s3": {
+        "shape": [
+          8,
+          3,
+          224,
+          224
+        ],
+        "pixel_min": 0.03823773190379143,
+        "pixel_max": 0.4654124975204468,
+        "mean_abs_delta": 0.10630881041288376
+      },
+      "pixelate_s1": {
+        "shape": [
+          8,
+          3,
+          224,
+          224
+        ],
+        "pixel_min": 0.0,
+        "pixel_max": 0.9990196228027344,
+        "mean_abs_delta": 0.016159847378730774
+      },
+      "pixelate_s2": {
+        "shape": [
+          8,
+          3,
+          224,
+          224
+        ],
+        "pixel_min": 0.0,
+        "pixel_max": 0.9960784316062927,
+        "mean_abs_delta": 0.02788335084915161
+      },
+      "pixelate_s3": {
+        "shape": [
+          8,
+          3,
+          224,
+          224
+        ],
+        "pixel_min": 0.0,
+        "pixel_max": 0.9754902124404907,
+        "mean_abs_delta": 0.043742213398218155
+      },
+      "jpeg_compression_s1": {
+        "shape": [
+          8,
+          3,
+          224,
+          224
+        ],
+        "pixel_min": 0.0,
+        "pixel_max": 1.0,
+        "mean_abs_delta": 0.01092394907027483
+      },
+      "jpeg_compression_s2": {
+        "shape": [
+          8,
+          3,
+          224,
+          224
+        ],
+        "pixel_min": 0.0,
+        "pixel_max": 1.0,
+        "mean_abs_delta": 0.0140600074082613
+      },
+      "jpeg_compression_s3": {
+        "shape": [
+          8,
+          3,
+          224,
+          224
+        ],
+        "pixel_min": 0.0,
+        "pixel_max": 1.0,
+        "mean_abs_delta": 0.022593127563595772
+      }
+    },
+    "deterministic": "seeded numpy Generator per corruption"
+  },
+  "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "runs": {
+    "tamnet_clean_s42+iaug+pnorm": {
+      "run": "tamnet_clean_s42+iaug+pnorm",
+      "normalize_mode": "per_image",
+      "clean_accuracy": 0.9324162679425837,
+      "mrrs": 0.8726629130734326,
+      "n_corruptions": 27,
+      "corruptions": [
+        {
+          "corruption": "gaussian_noise",
+          "severity": 1,
+          "level": 0.05,
+          "accuracy": 0.8941387559808612,
+          "retention": 0.9589480436177037
+        },
+        {
+          "corruption": "gaussian_noise",
+          "severity": 2,
+          "level": 0.1,
+          "accuracy": 0.7733253588516746,
+          "retention": 0.8293778062860808
+        },
+        {
+          "corruption": "gaussian_noise",
+          "severity": 3,
+          "level": 0.2,
+          "accuracy": 0.5334928229665071,
+          "retention": 0.5721616420782553
+        },
+        {
+          "corruption": "shot_noise",
+          "severity": 1,
+          "level": 200.0,
+          "accuracy": 0.9156698564593302,
+          "retention": 0.9820397690827455
+        },
+        {
+          "corruption": "shot_noise",
+          "severity": 2,
+          "level": 100.0,
+          "accuracy": 0.9007177033492823,
+          "retention": 0.9660038486209108
+        },
+        {
+          "corruption": "shot_noise",
+          "severity": 3,
+          "level": 50.0,
+          "accuracy": 0.8462918660287081,
+          "retention": 0.9076330981398332
+        },
+        {
+          "corruption": "impulse_noise",
+          "severity": 1,
+          "level": 0.03,
+          "accuracy": 0.6261961722488039,
+          "retention": 0.6715843489416293
+        },
+        {
+          "corruption": "impulse_noise",
+          "severity": 2,
+          "level": 0.07,
+          "accuracy": 0.5873205741626795,
+          "retention": 0.6298909557408596
+        },
+        {
+          "corruption": "impulse_noise",
+          "severity": 3,
+          "level": 0.14,
+          "accuracy": 0.45454545454545453,
+          "retention": 0.48749198203976907
+        },
+        {
+          "corruption": "defocus_blur",
+          "severity": 1,
+          "level": 1.0,
+          "accuracy": 0.9084928229665071,
+          "retention": 0.9743425272610647
+        },
+        {
+          "corruption": "defocus_blur",
+          "severity": 2,
+          "level": 2.0,
+          "accuracy": 0.8241626794258373,
+          "retention": 0.8838999358563182
+        },
+        {
+          "corruption": "defocus_blur",
+          "severity": 3,
+          "level": 3.0,
+          "accuracy": 0.7452153110047847,
+          "retention": 0.7992302758178319
+        },
+        {
+          "corruption": "motion_blur",
+          "severity": 1,
+          "level": 3.0,
+          "accuracy": 0.9264354066985646,
+          "retention": 0.9935856318152663
+        },
+        {
+          "corruption": "motion_blur",
+          "severity": 2,
+          "level": 5.0,
+          "accuracy": 0.9084928229665071,
+          "retention": 0.9743425272610647
+        },
+        {
+          "corruption": "motion_blur",
+          "severity": 3,
+          "level": 9.0,
+          "accuracy": 0.8534688995215312,
+          "retention": 0.9153303399615139
+        },
+        {
+          "corruption": "brightness",
+          "severity": 1,
+          "level": 0.7,
+          "accuracy": 0.9324162679425837,
+          "retention": 1.0
+        },
+        {
+          "corruption": "brightness",
+          "severity": 2,
+          "level": 0.5,
+          "accuracy": 0.9324162679425837,
+          "retention": 1.0
+        },
+        {
+          "corruption": "brightness",
+          "severity": 3,
+          "level": 0.3,
+          "accuracy": 0.9324162679425837,
+          "retention": 1.0
+        },
+        {
+          "corruption": "contrast",
+          "severity": 1,
+          "level": 0.6,
+          "accuracy": 0.9324162679425837,
+          "retention": 1.0
+        },
+        {
+          "corruption": "contrast",
+          "severity": 2,
+          "level": 0.4,
+          "accuracy": 0.9324162679425837,
+          "retention": 1.0
+        },
+        {
+          "corruption": "contrast",
+          "severity": 3,
+          "level": 0.2,
+          "accuracy": 0.9324162679425837,
+          "retention": 1.0
+        },
+        {
+          "corruption": "pixelate",
+          "severity": 1,
+          "level": 112.0,
+          "accuracy": 0.9007177033492823,
+          "retention": 0.9660038486209108
+        },
+        {
+          "corruption": "pixelate",
+          "severity": 2,
+          "level": 56.0,
+          "accuracy": 0.8462918660287081,
+          "retention": 0.9076330981398332
+        },
+        {
+          "corruption": "pixelate",
+          "severity": 3,
+          "level": 28.0,
+          "accuracy": 0.21411483253588517,
+          "retention": 0.2296343810134702
+        },
+        {
+          "corruption": "jpeg_compression",
+          "severity": 1,
+          "level": 50.0,
+          "accuracy": 0.9336124401913876,
+          "retention": 1.0012828736369468
+        },
+        {
+          "corruption": "jpeg_compression",
+          "severity": 2,
+          "level": 25.0,
+          "accuracy": 0.9270334928229665,
+          "retention": 0.9942270686337397
+        },
+        {
+          "corruption": "jpeg_compression",
+          "severity": 3,
+          "level": 10.0,
+          "accuracy": 0.8552631578947368,
+          "retention": 0.917254650416934
+        }
+      ],
+      "by_type": {
+        "gaussian_noise": 0.733652312599681,
+        "shot_noise": 0.8875598086124402,
+        "impulse_noise": 0.5560207336523126,
+        "defocus_blur": 0.825956937799043,
+        "motion_blur": 0.8961323763955343,
+        "brightness": 0.9324162679425837,
+        "contrast": 0.9324162679425837,
+        "pixelate": 0.6537081339712919,
+        "jpeg_compression": 0.9053030303030303
+      },
+      "checkpoint_sha256": "2af20280b41753c0d38cfb150851310f7d23f613d0afcd2727215dba5bc44bff",
+      "seed": 42,
+      "seconds": 548.0
+    },
+    "tamnet_clean_s43+iaug+pnorm": {
+      "run": "tamnet_clean_s43+iaug+pnorm",
+      "normalize_mode": "per_image",
+      "clean_accuracy": 0.9431818181818182,
+      "mrrs": 0.8379952558773104,
+      "n_corruptions": 27,
+      "corruptions": [
+        {
+          "corruption": "gaussian_noise",
+          "severity": 1,
+          "level": 0.05,
+          "accuracy": 0.9078947368421053,
+          "retention": 0.9625871908687381
+        },
+        {
+          "corruption": "gaussian_noise",
+          "severity": 2,
+          "level": 0.1,
+          "accuracy": 0.7488038277511961,
+          "retention": 0.7939124920735573
+        },
+        {
+          "corruption": "gaussian_noise",
+          "severity": 3,
+          "level": 0.2,
+          "accuracy": 0.2876794258373206,
+          "retention": 0.30500951173113505
+        },
+        {
+          "corruption": "shot_noise",
+          "severity": 1,
+          "level": 200.0,
+          "accuracy": 0.9126794258373205,
+          "retention": 0.9676601141407736
+        },
+        {
+          "corruption": "shot_noise",
+          "severity": 2,
+          "level": 100.0,
+          "accuracy": 0.8935406698564593,
+          "retention": 0.9473684210526315
+        },
+        {
+          "corruption": "shot_noise",
+          "severity": 3,
+          "level": 50.0,
+          "accuracy": 0.854066985645933,
+          "retention": 0.9055168040583386
+        },
+        {
+          "corruption": "impulse_noise",
+          "severity": 1,
+          "level": 0.03,
+          "accuracy": 0.5669856459330144,
+          "retention": 0.6011414077362079
+        },
+        {
+          "corruption": "impulse_noise",
+          "severity": 2,
+          "level": 0.07,
+          "accuracy": 0.444377990430622,
+          "retention": 0.471147748890298
+        },
+        {
+          "corruption": "impulse_noise",
+          "severity": 3,
+          "level": 0.14,
+          "accuracy": 0.25239234449760767,
+          "retention": 0.26759670259987317
+        },
+        {
+          "corruption": "defocus_blur",
+          "severity": 1,
+          "level": 1.0,
+          "accuracy": 0.9049043062200957,
+          "retention": 0.9594166138237158
+        },
+        {
+          "corruption": "defocus_blur",
+          "severity": 2,
+          "level": 2.0,
+          "accuracy": 0.8133971291866029,
+          "retention": 0.8623969562460367
+        },
+        {
+          "corruption": "defocus_blur",
+          "severity": 3,
+          "level": 3.0,
+          "accuracy": 0.6925837320574163,
+          "retention": 0.7343056436271401
+        },
+        {
+          "corruption": "motion_blur",
+          "severity": 1,
+          "level": 3.0,
+          "accuracy": 0.937200956937799,
+          "retention": 0.9936588459099556
+        },
+        {
+          "corruption": "motion_blur",
+          "severity": 2,
+          "level": 5.0,
+          "accuracy": 0.9174641148325359,
+          "retention": 0.972733037412809
+        },
+        {
+          "corruption": "motion_blur",
+          "severity": 3,
+          "level": 9.0,
+          "accuracy": 0.8690191387559809,
+          "retention": 0.9213696892834496
+        },
+        {
+          "corruption": "brightness",
+          "severity": 1,
+          "level": 0.7,
+          "accuracy": 0.9431818181818182,
+          "retention": 1.0
+        },
+        {
+          "corruption": "brightness",
+          "severity": 2,
+          "level": 0.5,
+          "accuracy": 0.9431818181818182,
+          "retention": 1.0
+        },
+        {
+          "corruption": "brightness",
+          "severity": 3,
+          "level": 0.3,
+          "accuracy": 0.9431818181818182,
+          "retention": 1.0
+        },
+        {
+          "corruption": "contrast",
+          "severity": 1,
+          "level": 0.6,
+          "accuracy": 0.9431818181818182,
+          "retention": 1.0
+        },
+        {
+          "corruption": "contrast",
+          "severity": 2,
+          "level": 0.4,
+          "accuracy": 0.9431818181818182,
+          "retention": 1.0
+        },
+        {
+          "corruption": "contrast",
+          "severity": 3,
+          "level": 0.2,
+          "accuracy": 0.9431818181818182,
+          "retention": 1.0
+        },
+        {
+          "corruption": "pixelate",
+          "severity": 1,
+          "level": 112.0,
+          "accuracy": 0.9090909090909091,
+          "retention": 0.9638554216867469
+        },
+        {
+          "corruption": "pixelate",
+          "severity": 2,
+          "level": 56.0,
+          "accuracy": 0.7739234449760766,
+          "retention": 0.8205453392517438
+        },
+        {
+          "corruption": "pixelate",
+          "severity": 3,
+          "level": 28.0,
+          "accuracy": 0.21889952153110048,
+          "retention": 0.23208623969562459
+        },
+        {
+          "corruption": "jpeg_compression",
+          "severity": 1,
+          "level": 50.0,
+          "accuracy": 0.9383971291866029,
+          "retention": 0.9949270767279644
+        },
+        {
+          "corruption": "jpeg_compression",
+          "severity": 2,
+          "level": 25.0,
+          "accuracy": 0.9342105263157895,
+          "retention": 0.9904882688649334
+        },
+        {
+          "corruption": "jpeg_compression",
+          "severity": 3,
+          "level": 10.0,
+          "accuracy": 0.9037081339712919,
+          "retention": 0.958148383005707
+        }
+      ],
+      "by_type": {
+        "gaussian_noise": 0.6481259968102073,
+        "shot_noise": 0.8867623604465709,
+        "impulse_noise": 0.42125199362041466,
+        "defocus_blur": 0.803628389154705,
+        "motion_blur": 0.9078947368421053,
+        "brightness": 0.9431818181818182,
+        "contrast": 0.9431818181818182,
+        "pixelate": 0.6339712918660286,
+        "jpeg_compression": 0.9254385964912281
+      },
+      "checkpoint_sha256": "6a87a70c35b3ecac93e0a61f868fb398e78c1b2fc90eb80aec316c7f7d80f023",
+      "seed": 43,
+      "seconds": 555.8
+    },
+    "tamnet_clean_s44+iaug+pnorm": {
+      "run": "tamnet_clean_s44+iaug+pnorm",
+      "normalize_mode": "per_image",
+      "clean_accuracy": 0.9252392344497608,
+      "mrrs": 0.8898465369053605,
+      "n_corruptions": 27,
+      "corruptions": [
+        {
+          "corruption": "gaussian_noise",
+          "severity": 1,
+          "level": 0.05,
+          "accuracy": 0.9090909090909091,
+          "retention": 0.982546864899806
+        },
+        {
+          "corruption": "gaussian_noise",
+          "severity": 2,
+          "level": 0.1,
+          "accuracy": 0.847488038277512,
+          "retention": 0.9159663865546218
+        },
+        {
+          "corruption": "gaussian_noise",
+          "severity": 3,
+          "level": 0.2,
+          "accuracy": 0.6961722488038278,
+          "retention": 0.7524240465416936
+        },
+        {
+          "corruption": "shot_noise",
+          "severity": 1,
+          "level": 200.0,
+          "accuracy": 0.916267942583732,
+          "retention": 0.9903038138332255
+        },
+        {
+          "corruption": "shot_noise",
+          "severity": 2,
+          "level": 100.0,
+          "accuracy": 0.9007177033492823,
+          "retention": 0.97349709114415
+        },
+        {
+          "corruption": "shot_noise",
+          "severity": 3,
+          "level": 50.0,
+          "accuracy": 0.8660287081339713,
+          "retention": 0.936005171299289
+        },
+        {
+          "corruption": "impulse_noise",
+          "severity": 1,
+          "level": 0.03,
+          "accuracy": 0.68122009569378,
+          "retention": 0.7362637362637363
+        },
+        {
+          "corruption": "impulse_noise",
+          "severity": 2,
+          "level": 0.07,
+          "accuracy": 0.6441387559808612,
+          "retention": 0.696186166774402
+        },
+        {
+          "corruption": "impulse_noise",
+          "severity": 3,
+          "level": 0.14,
+          "accuracy": 0.37739234449760767,
+          "retention": 0.4078862314156432
+        },
+        {
+          "corruption": "defocus_blur",
+          "severity": 1,
+          "level": 1.0,
+          "accuracy": 0.8941387559808612,
+          "retention": 0.9663865546218487
+        },
+        {
+          "corruption": "defocus_blur",
+          "severity": 2,
+          "level": 2.0,
+          "accuracy": 0.8379186602870813,
+          "retention": 0.9056237879767292
+        },
+        {
+          "corruption": "defocus_blur",
+          "severity": 3,
+          "level": 3.0,
+          "accuracy": 0.7230861244019139,
+          "retention": 0.7815126050420168
+        },
+        {
+          "corruption": "motion_blur",
+          "severity": 1,
+          "level": 3.0,
+          "accuracy": 0.9192583732057417,
+          "retention": 0.9935358758888171
+        },
+        {
+          "corruption": "motion_blur",
+          "severity": 2,
+          "level": 5.0,
+          "accuracy": 0.9102870813397129,
+          "retention": 0.9838396897220427
+        },
+        {
+          "corruption": "motion_blur",
+          "severity": 3,
+          "level": 9.0,
+          "accuracy": 0.8576555023923444,
+          "retention": 0.9269553975436328
+        },
+        {
+          "corruption": "brightness",
+          "severity": 1,
+          "level": 0.7,
+          "accuracy": 0.9252392344497608,
+          "retention": 1.0
+        },
+        {
+          "corruption": "brightness",
+          "severity": 2,
+          "level": 0.5,
+          "accuracy": 0.9252392344497608,
+          "retention": 1.0
+        },
+        {
+          "corruption": "brightness",
+          "severity": 3,
+          "level": 0.3,
+          "accuracy": 0.9252392344497608,
+          "retention": 1.0
+        },
+        {
+          "corruption": "contrast",
+          "severity": 1,
+          "level": 0.6,
+          "accuracy": 0.9252392344497608,
+          "retention": 1.0
+        },
+        {
+          "corruption": "contrast",
+          "severity": 2,
+          "level": 0.4,
+          "accuracy": 0.9252392344497608,
+          "retention": 1.0
+        },
+        {
+          "corruption": "contrast",
+          "severity": 3,
+          "level": 0.2,
+          "accuracy": 0.9252392344497608,
+          "retention": 1.0
+        },
+        {
+          "corruption": "pixelate",
+          "severity": 1,
+          "level": 112.0,
+          "accuracy": 0.90311004784689,
+          "retention": 0.9760827407886232
+        },
+        {
+          "corruption": "pixelate",
+          "severity": 2,
+          "level": 56.0,
+          "accuracy": 0.7930622009569378,
+          "retention": 0.8571428571428572
+        },
+        {
+          "corruption": "pixelate",
+          "severity": 3,
+          "level": 28.0,
+          "accuracy": 0.2595693779904306,
+          "retention": 0.28054298642533937
+        },
+        {
+          "corruption": "jpeg_compression",
+          "severity": 1,
+          "level": 50.0,
+          "accuracy": 0.9222488038277512,
+          "retention": 0.9967679379444085
+        },
+        {
+          "corruption": "jpeg_compression",
+          "severity": 2,
+          "level": 25.0,
+          "accuracy": 0.9210526315789473,
+          "retention": 0.995475113122172
+        },
+        {
+          "corruption": "jpeg_compression",
+          "severity": 3,
+          "level": 10.0,
+          "accuracy": 0.8983253588516746,
+          "retention": 0.9709114414996768
+        }
+      ],
+      "by_type": {
+        "gaussian_noise": 0.8175837320574163,
+        "shot_noise": 0.8943381180223285,
+        "impulse_noise": 0.5675837320574163,
+        "defocus_blur": 0.8183811802232855,
+        "motion_blur": 0.8957336523125997,
+        "brightness": 0.9252392344497608,
+        "contrast": 0.9252392344497608,
+        "pixelate": 0.6519138755980861,
+        "jpeg_compression": 0.9138755980861243
+      },
+      "checkpoint_sha256": "d263ac4837e65957b71ea3b052d94611a1da0eca9d2a071ebd466662cd5422d3",
+      "seed": 44,
+      "seconds": 566.1
+    },
+    "tamnet_clean_s45+iaug+pnorm": {
+      "run": "tamnet_clean_s45+iaug+pnorm",
+      "normalize_mode": "per_image",
+      "clean_accuracy": 0.9485645933014354,
+      "mrrs": 0.8716547569006586,
+      "n_corruptions": 27,
+      "corruptions": [
+        {
+          "corruption": "gaussian_noise",
+          "severity": 1,
+          "level": 0.05,
+          "accuracy": 0.8929425837320574,
+          "retention": 0.9413619167717528
+        },
+        {
+          "corruption": "gaussian_noise",
+          "severity": 2,
+          "level": 0.1,
+          "accuracy": 0.7553827751196173,
+          "retention": 0.7963430012610341
+        },
+        {
+          "corruption": "gaussian_noise",
+          "severity": 3,
+          "level": 0.2,
+          "accuracy": 0.5598086124401914,
+          "retention": 0.5901639344262296
+        },
+        {
+          "corruption": "shot_noise",
+          "severity": 1,
+          "level": 200.0,
+          "accuracy": 0.9144736842105263,
+          "retention": 0.9640605296343001
+        },
+        {
+          "corruption": "shot_noise",
+          "severity": 2,
+          "level": 100.0,
+          "accuracy": 0.8696172248803827,
+          "retention": 0.9167717528373266
+        },
+        {
+          "corruption": "shot_noise",
+          "severity": 3,
+          "level": 50.0,
+          "accuracy": 0.7996411483253588,
+          "retention": 0.8430012610340479
+        },
+        {
+          "corruption": "impulse_noise",
+          "severity": 1,
+          "level": 0.03,
+          "accuracy": 0.6997607655502392,
+          "retention": 0.7377049180327869
+        },
+        {
+          "corruption": "impulse_noise",
+          "severity": 2,
+          "level": 0.07,
+          "accuracy": 0.6471291866028708,
+          "retention": 0.6822194199243379
+        },
+        {
+          "corruption": "impulse_noise",
+          "severity": 3,
+          "level": 0.14,
+          "accuracy": 0.5442583732057417,
+          "retention": 0.5737704918032788
+        },
+        {
+          "corruption": "defocus_blur",
+          "severity": 1,
+          "level": 1.0,
+          "accuracy": 0.9114832535885168,
+          "retention": 0.9609079445145019
+        },
+        {
+          "corruption": "defocus_blur",
+          "severity": 2,
+          "level": 2.0,
+          "accuracy": 0.8409090909090909,
+          "retention": 0.8865069356872636
+        },
+        {
+          "corruption": "defocus_blur",
+          "severity": 3,
+          "level": 3.0,
+          "accuracy": 0.7607655502392344,
+          "retention": 0.8020176544766708
+        },
+        {
+          "corruption": "motion_blur",
+          "severity": 1,
+          "level": 3.0,
+          "accuracy": 0.9431818181818182,
+          "retention": 0.9943253467843632
+        },
+        {
+          "corruption": "motion_blur",
+          "severity": 2,
+          "level": 5.0,
+          "accuracy": 0.9210526315789473,
+          "retention": 0.9709962168978562
+        },
+        {
+          "corruption": "motion_blur",
+          "severity": 3,
+          "level": 9.0,
+          "accuracy": 0.8732057416267942,
+          "retention": 0.9205548549810845
+        },
+        {
+          "corruption": "brightness",
+          "severity": 1,
+          "level": 0.7,
+          "accuracy": 0.9485645933014354,
+          "retention": 1.0
+        },
+        {
+          "corruption": "brightness",
+          "severity": 2,
+          "level": 0.5,
+          "accuracy": 0.9485645933014354,
+          "retention": 1.0
+        },
+        {
+          "corruption": "brightness",
+          "severity": 3,
+          "level": 0.3,
+          "accuracy": 0.9485645933014354,
+          "retention": 1.0
+        },
+        {
+          "corruption": "contrast",
+          "severity": 1,
+          "level": 0.6,
+          "accuracy": 0.9485645933014354,
+          "retention": 1.0
+        },
+        {
+          "corruption": "contrast",
+          "severity": 2,
+          "level": 0.4,
+          "accuracy": 0.9485645933014354,
+          "retention": 1.0
+        },
+        {
+          "corruption": "contrast",
+          "severity": 3,
+          "level": 0.2,
+          "accuracy": 0.9485645933014354,
+          "retention": 1.0
+        },
+        {
+          "corruption": "pixelate",
+          "severity": 1,
+          "level": 112.0,
+          "accuracy": 0.9222488038277512,
+          "retention": 0.9722572509457755
+        },
+        {
+          "corruption": "pixelate",
+          "severity": 2,
+          "level": 56.0,
+          "accuracy": 0.7535885167464115,
+          "retention": 0.7944514501891551
+        },
+        {
+          "corruption": "pixelate",
+          "severity": 3,
+          "level": 28.0,
+          "accuracy": 0.22727272727272727,
+          "retention": 0.2395964691046658
+        },
+        {
+          "corruption": "jpeg_compression",
+          "severity": 1,
+          "level": 50.0,
+          "accuracy": 0.94377990430622,
+          "retention": 0.9949558638083228
+        },
+        {
+          "corruption": "jpeg_compression",
+          "severity": 2,
+          "level": 25.0,
+          "accuracy": 0.9383971291866029,
+          "retention": 0.989281210592686
+        },
+        {
+          "corruption": "jpeg_compression",
+          "severity": 3,
+          "level": 10.0,
+          "accuracy": 0.9138755980861244,
+          "retention": 0.9634300126103404
+        }
+      ],
+      "by_type": {
+        "gaussian_noise": 0.7360446570972887,
+        "shot_noise": 0.861244019138756,
+        "impulse_noise": 0.6303827751196173,
+        "defocus_blur": 0.837719298245614,
+        "motion_blur": 0.9124800637958533,
+        "brightness": 0.9485645933014354,
+        "contrast": 0.9485645933014354,
+        "pixelate": 0.6343700159489634,
+        "jpeg_compression": 0.9320175438596491
+      },
+      "checkpoint_sha256": "0abc039d3121729f31adf3fdde6fe160f7db43d6ff10432ecb04c26e09713089",
+      "seed": 45,
+      "seconds": 570.5
+    },
+    "tamnet_clean_s46+iaug+pnorm": {
+      "run": "tamnet_clean_s46+iaug+pnorm",
+      "normalize_mode": "per_image",
+      "clean_accuracy": 0.9425837320574163,
+      "mrrs": 0.8597480729460424,
+      "n_corruptions": 27,
+      "corruptions": [
+        {
+          "corruption": "gaussian_noise",
+          "severity": 1,
+          "level": 0.05,
+          "accuracy": 0.8845693779904307,
+          "retention": 0.9384517766497462
+        },
+        {
+          "corruption": "gaussian_noise",
+          "severity": 2,
+          "level": 0.1,
+          "accuracy": 0.7380382775119617,
+          "retention": 0.782994923857868
+        },
+        {
+          "corruption": "gaussian_noise",
+          "severity": 3,
+          "level": 0.2,
+          "accuracy": 0.583732057416268,
+          "retention": 0.6192893401015229
+        },
+        {
+          "corruption": "shot_noise",
+          "severity": 1,
+          "level": 200.0,
+          "accuracy": 0.9138755980861244,
+          "retention": 0.9695431472081217
+        },
+        {
+          "corruption": "shot_noise",
+          "severity": 2,
+          "level": 100.0,
+          "accuracy": 0.8744019138755981,
+          "retention": 0.9276649746192893
+        },
+        {
+          "corruption": "shot_noise",
+          "severity": 3,
+          "level": 50.0,
+          "accuracy": 0.8086124401913876,
+          "retention": 0.8578680203045685
+        },
+        {
+          "corruption": "impulse_noise",
+          "severity": 1,
+          "level": 0.03,
+          "accuracy": 0.6118421052631579,
+          "retention": 0.6491116751269035
+        },
+        {
+          "corruption": "impulse_noise",
+          "severity": 2,
+          "level": 0.07,
+          "accuracy": 0.611244019138756,
+          "retention": 0.6484771573604061
+        },
+        {
+          "corruption": "impulse_noise",
+          "severity": 3,
+          "level": 0.14,
+          "accuracy": 0.5155502392344498,
+          "retention": 0.5469543147208121
+        },
+        {
+          "corruption": "defocus_blur",
+          "severity": 1,
+          "level": 1.0,
+          "accuracy": 0.8941387559808612,
+          "retention": 0.9486040609137055
+        },
+        {
+          "corruption": "defocus_blur",
+          "severity": 2,
+          "level": 2.0,
+          "accuracy": 0.742822966507177,
+          "retention": 0.7880710659898477
+        },
+        {
+          "corruption": "defocus_blur",
+          "severity": 3,
+          "level": 3.0,
+          "accuracy": 0.6106459330143541,
+          "retention": 0.6478426395939086
+        },
+        {
+          "corruption": "motion_blur",
+          "severity": 1,
+          "level": 3.0,
+          "accuracy": 0.9407894736842105,
+          "retention": 0.9980964467005076
+        },
+        {
+          "corruption": "motion_blur",
+          "severity": 2,
+          "level": 5.0,
+          "accuracy": 0.930622009569378,
+          "retention": 0.9873096446700508
+        },
+        {
+          "corruption": "motion_blur",
+          "severity": 3,
+          "level": 9.0,
+          "accuracy": 0.8899521531100478,
+          "retention": 0.9441624365482233
+        },
+        {
+          "corruption": "brightness",
+          "severity": 1,
+          "level": 0.7,
+          "accuracy": 0.9425837320574163,
+          "retention": 1.0
+        },
+        {
+          "corruption": "brightness",
+          "severity": 2,
+          "level": 0.5,
+          "accuracy": 0.9425837320574163,
+          "retention": 1.0
+        },
+        {
+          "corruption": "brightness",
+          "severity": 3,
+          "level": 0.3,
+          "accuracy": 0.9425837320574163,
+          "retention": 1.0
+        },
+        {
+          "corruption": "contrast",
+          "severity": 1,
+          "level": 0.6,
+          "accuracy": 0.9425837320574163,
+          "retention": 1.0
+        },
+        {
+          "corruption": "contrast",
+          "severity": 2,
+          "level": 0.4,
+          "accuracy": 0.9425837320574163,
+          "retention": 1.0
+        },
+        {
+          "corruption": "contrast",
+          "severity": 3,
+          "level": 0.2,
+          "accuracy": 0.9425837320574163,
+          "retention": 1.0
+        },
+        {
+          "corruption": "pixelate",
+          "severity": 1,
+          "level": 112.0,
+          "accuracy": 0.9246411483253588,
+          "retention": 0.9809644670050761
+        },
+        {
+          "corruption": "pixelate",
+          "severity": 2,
+          "level": 56.0,
+          "accuracy": 0.7368421052631579,
+          "retention": 0.781725888324873
+        },
+        {
+          "corruption": "pixelate",
+          "severity": 3,
+          "level": 28.0,
+          "accuracy": 0.24700956937799043,
+          "retention": 0.26205583756345174
+        },
+        {
+          "corruption": "jpeg_compression",
+          "severity": 1,
+          "level": 50.0,
+          "accuracy": 0.9383971291866029,
+          "retention": 0.9955583756345178
+        },
+        {
+          "corruption": "jpeg_compression",
+          "severity": 2,
+          "level": 25.0,
+          "accuracy": 0.9270334928229665,
+          "retention": 0.983502538071066
+        },
+        {
+          "corruption": "jpeg_compression",
+          "severity": 3,
+          "level": 10.0,
+          "accuracy": 0.9001196172248804,
+          "retention": 0.9549492385786802
+        }
+      ],
+      "by_type": {
+        "gaussian_noise": 0.7354465709728868,
+        "shot_noise": 0.8656299840510367,
+        "impulse_noise": 0.5795454545454546,
+        "defocus_blur": 0.7492025518341308,
+        "motion_blur": 0.9204545454545454,
+        "brightness": 0.9425837320574163,
+        "contrast": 0.9425837320574163,
+        "pixelate": 0.636164274322169,
+        "jpeg_compression": 0.9218500797448167
+      },
+      "checkpoint_sha256": "1387e158502b461ce5393802ff5f7a99e96de2f60aa55ddaf2182cced24f8218",
+      "seed": 46,
+      "seconds": 562.5
+    }
+  },
+  "groups": {
+    "tamnet_clean+iaugpn": {
+      "n_seeds": 5,
+      "mrrs_mean": 0.8663815071405608,
+      "mrrs_std_sample_ddof1": 0.01915497686883371,
+      "mrrs_best_seed": 0.8898465369053605,
+      "per_seed": {
+        "tamnet_clean_s42+iaug+pnorm": 0.8726629130734326,
+        "tamnet_clean_s43+iaug+pnorm": 0.8379952558773104,
+        "tamnet_clean_s44+iaug+pnorm": 0.8898465369053605,
+        "tamnet_clean_s45+iaug+pnorm": 0.8716547569006586,
+        "tamnet_clean_s46+iaug+pnorm": 0.8597480729460424
+      }
+    },
+    "densenet121_clean": {
+      "n_seeds": 0,
+      "mrrs_mean": null,
+      "mrrs_std_sample_ddof1": null,
+      "mrrs_best_seed": null,
+      "per_seed": {}
+    }
+  },
+  "intensity_curves": {},
+  "headers": {
+    "n": 1672,
+    "image_size": 224
+  }
+}

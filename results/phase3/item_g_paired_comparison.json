@@ -1,0 +1,109 @@
+{
+  "kind": "phase3_item_g_paired_comparison",
+  "created_at": "2026-11-29T15:46:01+00:00",
+  "question": "does intensity augmentation + per-image normalization change clean accuracy or corruption robustness?",
+  "design": "same seeds, same internal TEST split, same 27x3 corruption protocol; paired per-seed deltas (augmented - clean)",
+  "rule": "headline = mean over seeds, std = sample ddof=1; a change is reported as real only if the paired 95% CI excludes 0",
+  "accuracy": {
+    "metric": "internal TEST accuracy",
+    "n_pairs": 5,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "clean_per_seed": {
+      "42": 0.9270334928229665,
+      "43": 0.9300239234449761,
+      "44": 0.9485645933014354,
+      "45": 0.9473684210526315,
+      "46": 0.9270334928229665
+    },
+    "aug_per_seed": {
+      "42": 0.9324162679425837,
+      "43": 0.9431818181818182,
+      "44": 0.9252392344497608,
+      "45": 0.9485645933014354,
+      "46": 0.9425837320574163
+    },
+    "delta_per_seed": {
+      "42": 0.005382775119617156,
+      "43": 0.013157894736842146,
+      "44": -0.023325358851674638,
+      "45": 0.0011961722488038617,
+      "46": 0.015550239234449759
+    },
+    "clean_mean": 0.9360047846889952,
+    "clean_sd_ddof1": 0.010995679611752499,
+    "aug_mean": 0.9383971291866029,
+    "aug_sd_ddof1": 0.009390142624466273,
+    "mean_delta": 0.0023923444976076567,
+    "sd_delta_ddof1": 0.015498395358672177,
+    "se_delta": 0.006931093112831644,
+    "ci95_mean_delta": [
+      -0.016851455049183898,
+      0.021636144044399213
+    ],
+    "t_stat": 0.3451612117544159,
+    "p_two_sided": 0.7473595587997042,
+    "df": 4,
+    "n_seeds_delta_positive": 4,
+    "significant_at_0.05": false
+  },
+  "mrrs": {
+    "metric": "MRRS over 27 corruptions",
+    "n_pairs": 5,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "clean_per_seed": {
+      "42": 0.853405017921147,
+      "43": 0.8540907466952482,
+      "44": 0.8458269114006819,
+      "45": 0.8485783763561543,
+      "46": 0.8522341696535244
+    },
+    "aug_per_seed": {
+      "42": 0.8726629130734326,
+      "43": 0.8379952558773104,
+      "44": 0.8898465369053605,
+      "45": 0.8716547569006586,
+      "46": 0.8597480729460424
+    },
+    "delta_per_seed": {
+      "42": 0.019257895152285598,
+      "43": -0.01609549081793782,
+      "44": 0.04401962550467864,
+      "45": 0.023076380544504338,
+      "46": 0.007513903292517998
+    },
+    "clean_mean": 0.8508270444053512,
+    "clean_sd_ddof1": 0.003511963112318102,
+    "aug_mean": 0.8663815071405608,
+    "aug_sd_ddof1": 0.01915497686883371,
+    "mean_delta": 0.01555446273520975,
+    "sd_delta_ddof1": 0.022062016605230397,
+    "se_delta": 0.009866433770004861,
+    "ci95_mean_delta": [
+      -0.011839149011278456,
+      0.042948074481697955
+    ],
+    "t_stat": 1.5765030301523109,
+    "p_two_sided": 0.19003946149879739,
+    "df": 4,
+    "n_seeds_delta_positive": 4,
+    "significant_at_0.05": false
+  },
+  "sources": {
+    "clean_mrrs": "results/phase3/robustness.json",
+    "aug_mrrs": "results/phase3/robustness_iaug.json",
+    "clean_acc": "results/phase3/runs/tamnet_clean_s<seed>/eval_internal_test/metrics.json",
+    "aug_acc": "results/phase3/runs/tamnet_clean_s<seed>+iaug+pnorm/eval_internal_test/metrics.json"
+  }
+}

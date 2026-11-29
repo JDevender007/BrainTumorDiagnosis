@@ -115,21 +115,23 @@ activity, ETA).
       **Not run** (declared in Limitations): temperature scaling and the
       5-model deep ensemble — additional training/inference outside the audit
       scope. Miscalibration direction re-stated from the measured ECE.
-- [ ] G. Robustness — **PARTIAL**: corruption pipeline unit-tested, all
+- [x] G. Robustness — **DONE**: corruption pipeline unit-tested, all
       27 corruptions × 3 severities run (`results/phase3/robustness.json`),
       MRRS defined formally, headline 0.7512 replaced by
       **0.8508 ± 0.0035** (n = 5 seeds) and contrast-0.5 collapse re-measured.
-      **Retrain IN PROGRESS (2 of 5 seeds)**: intensity augmentation +
-      per-image normalization, protocol `clean`, 30 epochs, seeds 42-46.
-      Done: s42 TEST 0.9324 / macro-F1 0.9324; s43 TEST 0.9432 / 0.9435
-      (bootstrap CIs 0.9204-0.9438 and 0.9324-0.9539). Matched-seed deltas
-      vs the clean runs: s42 +0.0054, s43 +0.0132 (mean +0.0093) -- but
-      s42/s43 are the two weakest clean seeds (0.9270, 0.9300 vs the
-      0.9360 mean), so regression to the mean is a live confound and n = 2.
-      **PROVISIONAL, not a result.** Remaining: s44 (17/30 checkpointed),
-      s45 (1/30), s46 (not started) = 72 epochs, ~4 h at 2-wide.
-      No summary/robustness file written yet: `intensity_aug_retrain_summary.json`
-      and `robustness_iaug.json` must come from all 5 seeds.
+      **Retrain DONE (5 of 5 seeds)**: intensity augmentation + per-image
+      normalization, protocol `clean`, 30 epochs, seeds 42-46. TEST
+      **0.9384 ± 0.0094** accuracy / 0.9384 ± 0.0092 macro-F1
+      (`results/phase3/intensity_aug_retrain_summary.json`); MRRS
+      **0.8664 ± 0.0192** (`results/phase3/robustness_iaug.json`).
+      **Result: NEGATIVE.** Paired per-seed deltas vs the clean arm
+      (`results/phase3/item_g_paired_comparison.json`): accuracy
+      **+0.0024 [−0.0169, +0.0216]**, p = 0.747; MRRS
+      **+0.0156 [−0.0118, +0.0429]**, p = 0.190 — 4/5 seeds up in both,
+      but neither 95% CI excludes 0. Secondary observation: MRRS seed
+      variance grows from 0.0035 to 0.0192 (5.5x) under augmentation, so the
+      recipe does not stabilise robustness either. No paper text changed —
+      the paper makes no augmentation claim.
 - [x] H. Interpretability — **measurement DONE**: mass-in-mask, lift and
       pointing-game on 860 BRISC tumour slices vs uniform **and** vs
       DenseNet-121 Grad-CAM (`results/phase3/attention_alignment.json`,
