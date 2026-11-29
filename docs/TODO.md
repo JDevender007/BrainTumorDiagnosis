@@ -31,10 +31,14 @@ per final config; ask before >2 GPU-hours or new downloads; mark unverifiable re
       94.7 % inside internal train; internal test 74.3 % near-dup of train;
       metrics before/after de-duplication = `TODO-RERUN` (Phase 3).
 - [x] `results/dataset_table.csv` (7 rows, `[VERIFY]`/`[CITATION NEEDED]` marked).
-- [-] Shared per-image normalization: **partially** — `datasets/normalization.py`
-      now single-sources the (identical-everywhere) ImageNet stats + provides
-      1–99 percentile z-score; switching training to it invalidates all numbers,
-      so it is wired in only with the Phase 3 re-run.
+- [x] Shared per-image normalization: **DONE** — `datasets/normalization.py`
+      single-sources the (identical-everywhere) ImageNet stats + provides the
+      1–99 percentile z-score. The "invalidates all numbers, needs a full
+      re-run" caveat was resolved by item G: five seeds retrained with
+      per-image normalization (+ intensity augmentation) and TESTed against
+      the clean arm. Result: no measurable change (accuracy +0.0024,
+      CI [−0.0169, +0.0216]; MRRS +0.0156, CI [−0.0118, +0.0429]), so the
+      published numbers stand and the default stays on the historical stats.
 
 ## Phase 2 — Code vs. paper consistency (DONE 2026-11-16 → `docs/ARCHITECTURE.md`)
 - [x] Expose/document M_s and M_c (kernels, pooling, MLP ratio, sigmoid); note
