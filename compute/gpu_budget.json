@@ -1,0 +1,30 @@
+{
+  "provider": "AMD Developer Cloud (devcloud.amd.com)",
+  "droplet": {
+    "name": "brain-tumor-research",
+    "id": "628527192",
+    "region": "ATL1",
+    "plan": "gpu-mi300x1-192gb-devcloud (1x MI300X 192GB VRAM, 20 vCPU, 240GB RAM, 720GB boot NVMe)",
+    "image": "PyTorch 2.15.0 (ROCm 10.2) on Ubuntu 24.04, Docker container 'rocm'",
+    "public_ipv4": "134.199.194.49",
+    "hourly_price_usd": 1.99,
+    "ssh_key_name": "braintumor-devcloud-2026",
+    "ssh_key_fingerprint_sha256": "uJXEeH2MWJdWeIfSGXDWBvSYoDzzMMTPopfr+a3PCU4"
+  },
+  "credit": {
+    "verified_available_usd": 100.0,
+    "verified_on": "2026-12-10 via devcloud.amd.com/account/billing (Available Credits: $100.00, AMD Developer Cloud, Dec 2026)",
+    "expiry": "approx. 2026-12-28 (18 days from 2026-12-10, per create-flow banner)",
+    "covers": "GPU access only; other services billed to payment method (none on file — droplet is destroyed after credit exhaustion per provider notice)",
+    "cap_usd": 100
+  },
+  "spent_estimate_usd": {"as_of": "2026-12-10T17:20Z", "droplet_hours": 0.35, "estimated_cost_usd": 0.7},
+  "alerts_usd": [25, 50, 75, 90],
+  "reserve_usd": 10,
+  "rules": [
+    "Single MI300X droplet only",
+    "Shut down droplet when queue is finished or idle >15 min",
+    "Pull checkpoints/results to local disk before shutdown",
+    "Never exceed $100 credit"
+  ]
+}
