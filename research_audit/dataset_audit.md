@@ -29,6 +29,14 @@
   checks only, clearly labelled.
 - Kaggle Training copy is incomplete (no pituitary folder).
 
+## Train↔official-test overlap (measured 2026-12-10)
+pHash(≤6) near-duplicate check of official test (1,000) against cluster-train
+(3,499): **402/1,000 test images (40.2%) have a near-duplicate in train**
+(61 exact pHash matches). The official split therefore carries inherent
+leakage inflation. Reporting rule: headline = full official test AND
+de-duplicated subset (598 images). Example (reliability seed42, preliminary):
+full acc 0.989 vs de-duplicated 0.985 vs overlap-only 0.995.
+
 ## Leakage controls in this project
 1. Cluster-grouped split (no near-dup spans train/val).
 2. Official BRISC test evaluated once per final config; selection on val only.
