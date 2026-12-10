@@ -92,6 +92,8 @@ def main() -> int:
     cls_only = bool(args.classification_only or mdl.get("classification_only", False))
 
     name = args.out_name or run_name(cfg, args)
+    if args.smoke:
+        name = name + "_smoke"  # never let a smoke run's checkpoint be resumed by a real run
     out_dir = Path(cfg.get("output_dir", "outputs/runs")) / name
     out_dir.mkdir(parents=True, exist_ok=True)
     device = resolve_device(args.device)
