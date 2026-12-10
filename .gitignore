@@ -1,0 +1,27 @@
+# datasets (restricted / large — never commit)
+data/raw/
+data/external/
+data/processed/
+*.nii
+*.nii.gz
+# checkpoints & outputs
+*.pt
+*.pth
+*.ckpt
+outputs/
+checkpoints/
+# python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+# os / ide
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# secrets
+*.pem
+id_ed25519*
+.env

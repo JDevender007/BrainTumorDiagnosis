@@ -1,0 +1,11 @@
+# Conda convenience env (non-PyTorch deps). Install PyTorch separately per
+# hardware (see requirements.txt header / reproducibility/).
+name: braintumor-reliability
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - -r requirements.txt
