@@ -24,6 +24,7 @@ def main() -> int:
     ap.add_argument("--seed", type=int, default=None)
     ap.add_argument("--epochs", type=int, default=None)
     ap.add_argument("--modality-dropout-p", type=float, default=None)
+    ap.add_argument("--patch-size", type=int, default=None)
     ap.add_argument("--smoke", action="store_true")
     ap.add_argument("--device", default="auto")
     args = ap.parse_args()
@@ -42,7 +43,7 @@ def main() -> int:
     val_cases = cases_from_manifest(manifest, "validation")
     if args.smoke:
         train_cases, val_cases = train_cases[:4], val_cases[:2]
-    patch = tuple(data_cfg.get("patch_size", [96, 96, 96]))
+    patch = (args.patch_size,) * 3 if args.patch_size else tuple(data_cfg.get("patch_size", [96, 96, 96]))
     train_ds = BraTSPatchDataset(train_cases, patch_size=patch, samples_per_case=int(data_cfg.get("samples_per_case", 6)),
                                  foreground_ratio=float(data_cfg.get("foreground_ratio", 0.7)),
                                  modality_dropout_p=mdp, seed=seed)

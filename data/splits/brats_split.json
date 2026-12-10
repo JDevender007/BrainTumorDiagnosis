@@ -1,0 +1,1029 @@
+{
+ "schema_version": 1,
+ "dataset": "BraTS2024",
+ "split_level": "patient",
+ "seed": 42,
+ "created_at": "2026-12-10T17:19:06+00:00",
+ "statistics": {
+  "total_cases": 200,
+  "total_patients": 39,
+  "cases_per_split": {
+   "train": 136,
+   "validation": 32,
+   "test": 32
+  },
+  "patients_per_split": {
+   "train": 27,
+   "validation": 6,
+   "test": 6
+  }
+ },
+ "splits": {
+  "train": [
+   {
+    "case_id": "BraTS-GLI-02062-100",
+    "patient_id": "BraTS-GLI-02062",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02062-100"
+   },
+   {
+    "case_id": "BraTS-GLI-02062-101",
+    "patient_id": "BraTS-GLI-02062",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02062-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02062-102",
+    "patient_id": "BraTS-GLI-02062",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02062-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02062-103",
+    "patient_id": "BraTS-GLI-02062",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02062-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02062-104",
+    "patient_id": "BraTS-GLI-02062",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02062-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02062-105",
+    "patient_id": "BraTS-GLI-02062",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02062-105"
+   },
+   {
+    "case_id": "BraTS-GLI-02072-101",
+    "patient_id": "BraTS-GLI-02072",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02072-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02072-102",
+    "patient_id": "BraTS-GLI-02072",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02072-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02072-103",
+    "patient_id": "BraTS-GLI-02072",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02072-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02072-104",
+    "patient_id": "BraTS-GLI-02072",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02072-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02072-105",
+    "patient_id": "BraTS-GLI-02072",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02072-105"
+   },
+   {
+    "case_id": "BraTS-GLI-02082-100",
+    "patient_id": "BraTS-GLI-02082",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02082-100"
+   },
+   {
+    "case_id": "BraTS-GLI-02082-101",
+    "patient_id": "BraTS-GLI-02082",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02082-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02082-102",
+    "patient_id": "BraTS-GLI-02082",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02082-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02082-103",
+    "patient_id": "BraTS-GLI-02082",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02082-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02082-104",
+    "patient_id": "BraTS-GLI-02082",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02082-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02082-105",
+    "patient_id": "BraTS-GLI-02082",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02082-105"
+   },
+   {
+    "case_id": "BraTS-GLI-02082-106",
+    "patient_id": "BraTS-GLI-02082",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02082-106"
+   },
+   {
+    "case_id": "BraTS-GLI-02085-101",
+    "patient_id": "BraTS-GLI-02085",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02085-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02085-102",
+    "patient_id": "BraTS-GLI-02085",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02085-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02085-103",
+    "patient_id": "BraTS-GLI-02085",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02085-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02085-104",
+    "patient_id": "BraTS-GLI-02085",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02085-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02085-105",
+    "patient_id": "BraTS-GLI-02085",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02085-105"
+   },
+   {
+    "case_id": "BraTS-GLI-02092-101",
+    "patient_id": "BraTS-GLI-02092",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02092-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02092-102",
+    "patient_id": "BraTS-GLI-02092",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02092-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02092-103",
+    "patient_id": "BraTS-GLI-02092",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02092-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02092-104",
+    "patient_id": "BraTS-GLI-02092",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02092-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02092-105",
+    "patient_id": "BraTS-GLI-02092",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02092-105"
+   },
+   {
+    "case_id": "BraTS-GLI-02093-100",
+    "patient_id": "BraTS-GLI-02093",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02093-100"
+   },
+   {
+    "case_id": "BraTS-GLI-02093-101",
+    "patient_id": "BraTS-GLI-02093",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02093-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02093-102",
+    "patient_id": "BraTS-GLI-02093",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02093-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02093-103",
+    "patient_id": "BraTS-GLI-02093",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02093-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02093-104",
+    "patient_id": "BraTS-GLI-02093",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02093-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02093-105",
+    "patient_id": "BraTS-GLI-02093",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02093-105"
+   },
+   {
+    "case_id": "BraTS-GLI-02093-106",
+    "patient_id": "BraTS-GLI-02093",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02093-106"
+   },
+   {
+    "case_id": "BraTS-GLI-02093-107",
+    "patient_id": "BraTS-GLI-02093",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02093-107"
+   },
+   {
+    "case_id": "BraTS-GLI-02093-108",
+    "patient_id": "BraTS-GLI-02093",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02093-108"
+   },
+   {
+    "case_id": "BraTS-GLI-02093-109",
+    "patient_id": "BraTS-GLI-02093",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02093-109"
+   },
+   {
+    "case_id": "BraTS-GLI-02105-100",
+    "patient_id": "BraTS-GLI-02105",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02105-100"
+   },
+   {
+    "case_id": "BraTS-GLI-02105-101",
+    "patient_id": "BraTS-GLI-02105",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02105-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02105-102",
+    "patient_id": "BraTS-GLI-02105",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02105-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02105-103",
+    "patient_id": "BraTS-GLI-02105",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02105-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02105-104",
+    "patient_id": "BraTS-GLI-02105",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02105-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02105-105",
+    "patient_id": "BraTS-GLI-02105",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02105-105"
+   },
+   {
+    "case_id": "BraTS-GLI-02105-106",
+    "patient_id": "BraTS-GLI-02105",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02105-106"
+   },
+   {
+    "case_id": "BraTS-GLI-02105-107",
+    "patient_id": "BraTS-GLI-02105",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02105-107"
+   },
+   {
+    "case_id": "BraTS-GLI-02111-100",
+    "patient_id": "BraTS-GLI-02111",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02111-100"
+   },
+   {
+    "case_id": "BraTS-GLI-02111-101",
+    "patient_id": "BraTS-GLI-02111",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02111-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02111-102",
+    "patient_id": "BraTS-GLI-02111",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02111-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02111-103",
+    "patient_id": "BraTS-GLI-02111",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02111-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02111-104",
+    "patient_id": "BraTS-GLI-02111",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02111-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02111-105",
+    "patient_id": "BraTS-GLI-02111",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02111-105"
+   },
+   {
+    "case_id": "BraTS-GLI-02111-106",
+    "patient_id": "BraTS-GLI-02111",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02111-106"
+   },
+   {
+    "case_id": "BraTS-GLI-02111-107",
+    "patient_id": "BraTS-GLI-02111",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02111-107"
+   },
+   {
+    "case_id": "BraTS-GLI-02164-101",
+    "patient_id": "BraTS-GLI-02164",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02164-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02164-102",
+    "patient_id": "BraTS-GLI-02164",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02164-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02164-103",
+    "patient_id": "BraTS-GLI-02164",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02164-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02164-104",
+    "patient_id": "BraTS-GLI-02164",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02164-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02193-101",
+    "patient_id": "BraTS-GLI-02193",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02193-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02193-102",
+    "patient_id": "BraTS-GLI-02193",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02193-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02193-103",
+    "patient_id": "BraTS-GLI-02193",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02193-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02193-104",
+    "patient_id": "BraTS-GLI-02193",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02193-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02193-105",
+    "patient_id": "BraTS-GLI-02193",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02193-105"
+   },
+   {
+    "case_id": "BraTS-GLI-02196-100",
+    "patient_id": "BraTS-GLI-02196",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02196-100"
+   },
+   {
+    "case_id": "BraTS-GLI-02196-101",
+    "patient_id": "BraTS-GLI-02196",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02196-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02196-102",
+    "patient_id": "BraTS-GLI-02196",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02196-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02196-103",
+    "patient_id": "BraTS-GLI-02196",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02196-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02196-104",
+    "patient_id": "BraTS-GLI-02196",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02196-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02196-105",
+    "patient_id": "BraTS-GLI-02196",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02196-105"
+   },
+   {
+    "case_id": "BraTS-GLI-02196-106",
+    "patient_id": "BraTS-GLI-02196",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02196-106"
+   },
+   {
+    "case_id": "BraTS-GLI-02198-101",
+    "patient_id": "BraTS-GLI-02198",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02198-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02198-102",
+    "patient_id": "BraTS-GLI-02198",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02198-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02198-103",
+    "patient_id": "BraTS-GLI-02198",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02198-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02198-104",
+    "patient_id": "BraTS-GLI-02198",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02198-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02199-101",
+    "patient_id": "BraTS-GLI-02199",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02199-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02199-102",
+    "patient_id": "BraTS-GLI-02199",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02199-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02199-103",
+    "patient_id": "BraTS-GLI-02199",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02199-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02199-104",
+    "patient_id": "BraTS-GLI-02199",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02199-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02205-101",
+    "patient_id": "BraTS-GLI-02205",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02205-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02205-102",
+    "patient_id": "BraTS-GLI-02205",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02205-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02205-103",
+    "patient_id": "BraTS-GLI-02205",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02205-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02205-104",
+    "patient_id": "BraTS-GLI-02205",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02205-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02205-105",
+    "patient_id": "BraTS-GLI-02205",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02205-105"
+   },
+   {
+    "case_id": "BraTS-GLI-02206-101",
+    "patient_id": "BraTS-GLI-02206",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02206-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02206-102",
+    "patient_id": "BraTS-GLI-02206",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02206-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02206-103",
+    "patient_id": "BraTS-GLI-02206",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02206-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02206-104",
+    "patient_id": "BraTS-GLI-02206",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02206-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02209-101",
+    "patient_id": "BraTS-GLI-02209",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02209-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02209-102",
+    "patient_id": "BraTS-GLI-02209",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02209-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02209-103",
+    "patient_id": "BraTS-GLI-02209",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02209-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02209-104",
+    "patient_id": "BraTS-GLI-02209",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02209-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02216-101",
+    "patient_id": "BraTS-GLI-02216",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02216-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02216-102",
+    "patient_id": "BraTS-GLI-02216",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02216-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02216-103",
+    "patient_id": "BraTS-GLI-02216",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02216-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02216-104",
+    "patient_id": "BraTS-GLI-02216",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02216-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02217-101",
+    "patient_id": "BraTS-GLI-02217",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02217-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02217-102",
+    "patient_id": "BraTS-GLI-02217",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02217-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02217-103",
+    "patient_id": "BraTS-GLI-02217",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02217-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02217-104",
+    "patient_id": "BraTS-GLI-02217",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02217-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02218-101",
+    "patient_id": "BraTS-GLI-02218",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02218-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02218-102",
+    "patient_id": "BraTS-GLI-02218",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02218-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02218-103",
+    "patient_id": "BraTS-GLI-02218",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02218-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02218-104",
+    "patient_id": "BraTS-GLI-02218",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02218-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02242-101",
+    "patient_id": "BraTS-GLI-02242",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02242-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02242-102",
+    "patient_id": "BraTS-GLI-02242",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02242-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02242-103",
+    "patient_id": "BraTS-GLI-02242",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02242-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02242-104",
+    "patient_id": "BraTS-GLI-02242",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02242-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02244-101",
+    "patient_id": "BraTS-GLI-02244",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02244-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02244-102",
+    "patient_id": "BraTS-GLI-02244",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02244-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02244-103",
+    "patient_id": "BraTS-GLI-02244",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02244-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02244-104",
+    "patient_id": "BraTS-GLI-02244",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02244-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02245-101",
+    "patient_id": "BraTS-GLI-02245",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02245-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02245-102",
+    "patient_id": "BraTS-GLI-02245",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02245-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02245-103",
+    "patient_id": "BraTS-GLI-02245",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02245-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02245-104",
+    "patient_id": "BraTS-GLI-02245",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02245-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02247-101",
+    "patient_id": "BraTS-GLI-02247",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02247-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02247-102",
+    "patient_id": "BraTS-GLI-02247",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02247-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02247-103",
+    "patient_id": "BraTS-GLI-02247",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02247-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02247-104",
+    "patient_id": "BraTS-GLI-02247",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02247-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02248-101",
+    "patient_id": "BraTS-GLI-02248",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02248-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02248-102",
+    "patient_id": "BraTS-GLI-02248",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02248-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02248-103",
+    "patient_id": "BraTS-GLI-02248",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02248-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02248-104",
+    "patient_id": "BraTS-GLI-02248",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02248-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02520-101",
+    "patient_id": "BraTS-GLI-02520",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02520-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02520-102",
+    "patient_id": "BraTS-GLI-02520",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02520-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02520-103",
+    "patient_id": "BraTS-GLI-02520",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02520-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02520-104",
+    "patient_id": "BraTS-GLI-02520",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02520-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02608-101",
+    "patient_id": "BraTS-GLI-02608",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02608-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02608-102",
+    "patient_id": "BraTS-GLI-02608",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02608-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02608-103",
+    "patient_id": "BraTS-GLI-02608",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02608-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02608-104",
+    "patient_id": "BraTS-GLI-02608",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02608-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02608-105",
+    "patient_id": "BraTS-GLI-02608",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02608-105"
+   },
+   {
+    "case_id": "BraTS-GLI-02632-101",
+    "patient_id": "BraTS-GLI-02632",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02632-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02632-102",
+    "patient_id": "BraTS-GLI-02632",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02632-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02632-103",
+    "patient_id": "BraTS-GLI-02632",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02632-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02632-104",
+    "patient_id": "BraTS-GLI-02632",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02632-104"
+   }
+  ],
+  "validation": [
+   {
+    "case_id": "BraTS-GLI-02129-100",
+    "patient_id": "BraTS-GLI-02129",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02129-100"
+   },
+   {
+    "case_id": "BraTS-GLI-02129-101",
+    "patient_id": "BraTS-GLI-02129",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02129-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02129-102",
+    "patient_id": "BraTS-GLI-02129",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02129-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02129-103",
+    "patient_id": "BraTS-GLI-02129",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02129-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02129-104",
+    "patient_id": "BraTS-GLI-02129",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02129-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02129-105",
+    "patient_id": "BraTS-GLI-02129",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02129-105"
+   },
+   {
+    "case_id": "BraTS-GLI-02129-106",
+    "patient_id": "BraTS-GLI-02129",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02129-106"
+   },
+   {
+    "case_id": "BraTS-GLI-02132-101",
+    "patient_id": "BraTS-GLI-02132",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02132-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02132-102",
+    "patient_id": "BraTS-GLI-02132",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02132-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02132-103",
+    "patient_id": "BraTS-GLI-02132",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02132-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02132-104",
+    "patient_id": "BraTS-GLI-02132",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02132-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02152-101",
+    "patient_id": "BraTS-GLI-02152",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02152-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02152-102",
+    "patient_id": "BraTS-GLI-02152",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02152-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02152-103",
+    "patient_id": "BraTS-GLI-02152",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02152-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02152-104",
+    "patient_id": "BraTS-GLI-02152",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02152-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02194-100",
+    "patient_id": "BraTS-GLI-02194",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02194-100"
+   },
+   {
+    "case_id": "BraTS-GLI-02194-101",
+    "patient_id": "BraTS-GLI-02194",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02194-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02194-102",
+    "patient_id": "BraTS-GLI-02194",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02194-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02194-103",
+    "patient_id": "BraTS-GLI-02194",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02194-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02194-104",
+    "patient_id": "BraTS-GLI-02194",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02194-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02194-105",
+    "patient_id": "BraTS-GLI-02194",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02194-105"
+   },
+   {
+    "case_id": "BraTS-GLI-02194-106",
+    "patient_id": "BraTS-GLI-02194",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02194-106"
+   },
+   {
+    "case_id": "BraTS-GLI-02194-107",
+    "patient_id": "BraTS-GLI-02194",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02194-107"
+   },
+   {
+    "case_id": "BraTS-GLI-02204-101",
+    "patient_id": "BraTS-GLI-02204",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02204-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02204-102",
+    "patient_id": "BraTS-GLI-02204",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02204-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02204-103",
+    "patient_id": "BraTS-GLI-02204",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02204-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02204-104",
+    "patient_id": "BraTS-GLI-02204",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02204-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02524-101",
+    "patient_id": "BraTS-GLI-02524",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02524-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02524-102",
+    "patient_id": "BraTS-GLI-02524",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02524-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02524-103",
+    "patient_id": "BraTS-GLI-02524",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02524-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02524-104",
+    "patient_id": "BraTS-GLI-02524",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02524-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02524-105",
+    "patient_id": "BraTS-GLI-02524",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02524-105"
+   }
+  ],
+  "test": [
+   {
+    "case_id": "BraTS-GLI-02063-100",
+    "patient_id": "BraTS-GLI-02063",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02063-100"
+   },
+   {
+    "case_id": "BraTS-GLI-02063-101",
+    "patient_id": "BraTS-GLI-02063",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02063-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02063-102",
+    "patient_id": "BraTS-GLI-02063",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02063-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02063-103",
+    "patient_id": "BraTS-GLI-02063",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02063-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02063-104",
+    "patient_id": "BraTS-GLI-02063",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02063-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02063-105",
+    "patient_id": "BraTS-GLI-02063",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02063-105"
+   },
+   {
+    "case_id": "BraTS-GLI-02063-106",
+    "patient_id": "BraTS-GLI-02063",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02063-106"
+   },
+   {
+    "case_id": "BraTS-GLI-02066-101",
+    "patient_id": "BraTS-GLI-02066",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02066-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02066-102",
+    "patient_id": "BraTS-GLI-02066",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02066-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02066-103",
+    "patient_id": "BraTS-GLI-02066",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02066-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02066-104",
+    "patient_id": "BraTS-GLI-02066",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02066-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02066-105",
+    "patient_id": "BraTS-GLI-02066",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02066-105"
+   },
+   {
+    "case_id": "BraTS-GLI-02103-100",
+    "patient_id": "BraTS-GLI-02103",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02103-100"
+   },
+   {
+    "case_id": "BraTS-GLI-02103-101",
+    "patient_id": "BraTS-GLI-02103",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02103-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02103-102",
+    "patient_id": "BraTS-GLI-02103",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02103-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02103-103",
+    "patient_id": "BraTS-GLI-02103",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02103-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02103-104",
+    "patient_id": "BraTS-GLI-02103",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02103-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02103-105",
+    "patient_id": "BraTS-GLI-02103",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02103-105"
+   },
+   {
+    "case_id": "BraTS-GLI-02103-106",
+    "patient_id": "BraTS-GLI-02103",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02103-106"
+   },
+   {
+    "case_id": "BraTS-GLI-02143-101",
+    "patient_id": "BraTS-GLI-02143",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02143-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02143-102",
+    "patient_id": "BraTS-GLI-02143",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02143-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02143-103",
+    "patient_id": "BraTS-GLI-02143",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02143-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02143-104",
+    "patient_id": "BraTS-GLI-02143",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02143-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02514-101",
+    "patient_id": "BraTS-GLI-02514",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02514-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02514-102",
+    "patient_id": "BraTS-GLI-02514",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02514-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02514-103",
+    "patient_id": "BraTS-GLI-02514",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02514-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02514-104",
+    "patient_id": "BraTS-GLI-02514",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02514-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02514-105",
+    "patient_id": "BraTS-GLI-02514",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02514-105"
+   },
+   {
+    "case_id": "BraTS-GLI-02609-101",
+    "patient_id": "BraTS-GLI-02609",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02609-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02609-102",
+    "patient_id": "BraTS-GLI-02609",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02609-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02609-103",
+    "patient_id": "BraTS-GLI-02609",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02609-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02609-104",
+    "patient_id": "BraTS-GLI-02609",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02609-104"
+   }
+  ]
+ }
+}
