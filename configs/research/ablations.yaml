@@ -1,0 +1,11 @@
+# Ablation definitions for selective study (signal subsets; all post-hoc, no retraining).
+ablations:
+  - {name: cls_only, features: [cls_entropy, maxprob]}
+  - {name: seg_only, features: [seg_entropy, fg_mass]}
+  - {name: disagreement_only, features: [disagreement]}
+  - {name: cls_seg, features: [cls_entropy, maxprob, seg_entropy, fg_mass]}
+  - {name: all_with_disagreement, features: [cls_entropy, maxprob, seg_entropy, fg_mass, disagreement]}
+  - {name: all_plus_ensemble_std, features: [cls_entropy, maxprob, seg_entropy, fg_mass, disagreement, ensemble_std]}
+single_signal_baselines: [neg_maxprob, cls_entropy, seg_entropy, disagreement]
+primary_endpoint: AURC (val-corrupted, seed-averaged) + selective risk at 90% coverage
+falsification: H-D supported only if all-signals logistic beats best single signal on AURC with paired-bootstrap 95% CI excluding 0, on validation-corrupted AND dedup-test

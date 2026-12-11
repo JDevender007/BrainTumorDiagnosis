@@ -1,0 +1,24 @@
+# Research selective-prediction experiment (post-hoc disagreement abstention).
+# No retraining: uses verified checkpoints in outputs/runs/*/best.pt.
+# Abstention model + thresholds fitted on VALIDATION-clean only (see selective_prediction.py).
+selective:
+  arms: [reliability, concat, attention, cons]   # multitask arms (cls-only arm reported separately)
+  seeds: [42, 43, 44]
+  splits: [val, official_test]
+  conditions:
+    - {name: clean, severity: 0}
+    - {name: gaussian_noise, severity: 2}
+    - {name: gaussian_blur, severity: 2}
+    - {name: motion_blur, severity: 2}
+    - {name: contrast, severity: 2}
+    - {name: brightness, severity: 2}
+    - {name: pixelate, severity: 2}
+  coverages: [0.80, 0.90, 0.95]
+  feature_sets:
+    cls_only: [cls_entropy, maxprob]
+    seg_only: [seg_entropy, fg_mass]
+    disagreement_only: [disagreement]
+    cls_seg: [cls_entropy, maxprob, seg_entropy, fg_mass]
+    all: [cls_entropy, maxprob, seg_entropy, fg_mass, disagreement]
+  dedup_test: true   # also report de-duplicated official-test subset (no train near-dup)
+output_dir: outputs/research_selective

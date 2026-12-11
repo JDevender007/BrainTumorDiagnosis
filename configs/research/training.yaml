@@ -1,0 +1,14 @@
+# Reference training protocol (unchanged from verified project).
+# Headline research experiments reuse existing checkpoints; retraining only
+# via experiments.run with configs/brisc_multitask.yaml and requires approval.
+protocol:
+  optimizer: AdamW
+  learning_rate: 0.0003
+  weight_decay: 0.0001
+  epochs_max: 30
+  patience: 7
+  batch_size: 32
+  amp: true
+  grad_clip: 1.0
+  selection: validation macro-F1 only
+  test_policy: official test evaluated after training, never for selection/tuning
