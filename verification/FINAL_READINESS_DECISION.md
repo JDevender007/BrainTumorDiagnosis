@@ -11,7 +11,7 @@ Not "READY FOR SUBMISSION" unconditionally, and not "NOT READY". The research pa
 5. Pull cons_s44 predictions (1 file) or footnote stored-only status.
 
 ## Evidence summary
-- PASS 19 · PARTIAL 11 · FAIL 0 · NOT VERIFIED 2 sub-items (current AMD balance; cons_s44 recompute) — see VERIFICATION_SCORECARD.md.
+- PASS 17 · PARTIAL 15 · FAIL 0 · NOT VERIFIED 2 sub-items (current AMD balance; cons_s44 recompute) — see VERIFICATION_SCORECARD.md.
 - Headline metrics independently recomputed exact (classification 18/18 testable runs, segmentation s42 exact, MRRS/ensemble/temperature/McNemar exact).
 - No patient-level claim for BRISC; BraTS patient split verified 0 overlap; test selection hygiene verified in code + queue logs.
 - Novelty: architecture-novelty NOT supported (gate falsified by own MRRS evidence, reported honestly); protocol/evaluation contribution supported.

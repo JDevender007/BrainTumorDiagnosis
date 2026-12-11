@@ -37,4 +37,4 @@ Status: PASS / PARTIAL / FAIL / NOT VERIFIED / N/A. Severity: CRITICAL/HIGH/MEDI
 | 31 | Manuscript claims | PASS | HIGH if violated | Grep: no forbidden unsupported phrases; numbers trace to artifacts | Fix cover-letter author block |
 | 32 | Storage hygiene | PARTIAL | LOW | Duplicated checkpoints (pullback tar 1.28GB + copies) | Delete pullback tar after verification |
 
-Counts: PASS 19 · PARTIAL 11 · FAIL 0 · NOT VERIFIED 2 (sub-items: current AMD balance; cons_s44 recompute) · N/A 0 (excluded datasets counted as PASS-handling).
+Counts (32 checks): PASS 17 · PARTIAL 15 · FAIL 0 · NOT VERIFIED 2 sub-items inside PARTIAL rows (current AMD balance; cons_s44 recompute) · N/A 0.
