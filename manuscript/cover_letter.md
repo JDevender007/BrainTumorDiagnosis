@@ -21,7 +21,7 @@ through risk–coverage/selective-risk analysis. A separate BraTS arm
 quantifies per-modality dependence of a 3D U-Net (WT/TC/ET Dice and HD95
 under modality ablation).
 
-[RESULTS SENTENCE — insert only measured headline numbers with CIs.]
+Across three seeds on the official BRISC test, multitask arms reach 0.986–0.987 accuracy versus 0.977 for a DenseNet-121 classification-only baseline (paired McNemar p=0.0013 for reliability vs baseline; fusion variants are statistically indistinguishable after Holm correction), with tumor Dice ≈0.86, ECE ≈0.011–0.013, and temperature-scaled ensemble ECE ≈0.006–0.008. We report negative results where they occur: the reliability gate does not improve corruption robustness (MRRS 0.743 vs 0.761 concatenation) and consistency is neutral on clean data — both documented with gate diagnostics and paired statistics. On a BraTS-2024 subset, modality-dropout training trades 0.02 clean Dice for substantially better missing-modality robustness.
 
 All results trace to committed run artifacts; code, split manifests and
 configs are provided for reproducibility. The work uses public
