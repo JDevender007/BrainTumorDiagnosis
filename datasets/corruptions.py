@@ -43,7 +43,7 @@ def gaussian_blur(x, severity: float, gen: torch.Generator):
 
 def motion_blur(x, severity: float, gen: torch.Generator):
     length = max(3, int(severity))
-    kern = torch.zeros(1, x.shape[1], 1, length, device=x.device)
+    kern = torch.zeros(x.shape[1], 1, 1, length, device=x.device)
     kern[:, :, 0, :] = 1.0 / length
     return _clamp(F.conv2d(F.pad(x, (length // 2, length // 2, 0, 0), mode="reflect"), kern, groups=x.shape[1]))
 

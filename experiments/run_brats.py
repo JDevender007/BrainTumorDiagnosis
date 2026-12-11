@@ -25,6 +25,8 @@ def main() -> int:
     ap.add_argument("--epochs", type=int, default=None)
     ap.add_argument("--modality-dropout-p", type=float, default=None)
     ap.add_argument("--patch-size", type=int, default=None)
+    ap.add_argument("--max-train-cases", type=int, default=None, help="evenly-spaced subset (for bounded local runs)")
+    ap.add_argument("--max-val-cases", type=int, default=None)
     ap.add_argument("--smoke", action="store_true")
     ap.add_argument("--device", default="auto")
     args = ap.parse_args()
@@ -39,8 +41,14 @@ def main() -> int:
     device = resolve_device(args.device)
     set_seed(seed)
     manifest = json.loads(Path(data_cfg["split_manifest"]).read_text(encoding="utf-8"))
-    train_cases = cases_from_manifest(manifest, "train")
-    val_cases = cases_from_manifest(manifest, "validation")
+    def _subset(cases, n):
+        if n is None or n >= len(cases):
+            return cases
+        idx = [round(i * (len(cases) - 1) / max(n - 1, 1)) for i in range(n)]
+        return [cases[i] for i in sorted(set(idx))]
+
+    train_cases = _subset(cases_from_manifest(manifest, "train"), args.max_train_cases)
+    val_cases = _subset(cases_from_manifest(manifest, "validation"), args.max_val_cases)
     if args.smoke:
         train_cases, val_cases = train_cases[:4], val_cases[:2]
     patch = (args.patch_size,) * 3 if args.patch_size else tuple(data_cfg.get("patch_size", [96, 96, 96]))
