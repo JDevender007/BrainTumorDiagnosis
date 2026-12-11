@@ -175,7 +175,151 @@ def seg_qualitative_fig(pred_npz: Path, images_dir: Path | None, out_dir: Path, 
     _save(fig, out_dir, "fig6_segmentation_qualitative")
 
 
-def generate_all(runs_dir: str | Path, out_dir: str | Path, pred_npz: str | None = None, robust_json: str | None = None):
+def seg_box_fig(runs_dir: Path, out_dir: Path):
+    """Fig8: per-sample Dice distribution per multitask arm (seed42)."""
+    groups = {"reliability": "brisc_reliability_densenet121-reliability_s42",
+              "concat": "brisc_reliability_densenet121-concat_s42",
+              "attention": "brisc_reliability_densenet121-attention_s42",
+              "consistency": "brisc_reliability_densenet121-reliability_cons0.5_s42"}
+    data, labels = [], []
+    for lab, run in groups.items():
+        mf = Path(runs_dir) / run / "eval_official_test/metrics.json"
+        if mf.exists():
+            m = json.loads(mf.read_text())
+            if "segmentation" in m:
+                data.append(m["segmentation"]["per_sample_dice"]); labels.append(lab)
+    if not data:
+        print("seg_box: no metrics found, skipping"); return
+    fig, ax = plt.subplots(figsize=(8, 4.5))
+    ax.boxplot(data, tick_labels=labels, showfliers=False)
+    ax.set_ylabel("Per-sample tumor Dice")
+    ax.set_title("Segmentation Dice distribution on official BRISC test (seed42 per arm; both-empty=1)")
+    ax.grid(axis="y", alpha=0.3)
+    fig.tight_layout()
+    _save(fig, out_dir, "fig8_seg_box")
+
+
+def ablation_fig(runs_dir: Path, out_dir: Path):
+    """Fig10: accuracy/Dice bars per arm (mean over seeds from metrics.json)."""
+    import re as _re
+    groups: dict[str, list[dict]] = {}
+    for mf in sorted(Path(runs_dir).glob("*/eval_official_test/metrics.json")):
+        m = json.loads(mf.read_text())
+        g = _re.sub(r"_s\d+$", "", mf.parent.parent.name)
+        groups.setdefault(g, []).append(m)
+    labels, accs, dices = [], [], []
+    for g, ms in sorted(groups.items()):
+        short = g.replace("brisc_reliability_densenet121-", "").replace("brisc_baseline_cls-", "")
+        labels.append(short)
+        accs.append(float(np.mean([m["accuracy"] for m in ms])))
+        dv = [m["segmentation"]["dice_tumor_mean"] for m in ms if "segmentation" in m]
+        dices.append(float(np.mean(dv)) if dv else np.nan)
+    if not labels:
+        print("ablation: no metrics, skipping"); return
+    fig, axes = plt.subplots(1, 2, figsize=(13, 4.6))
+    x = np.arange(len(labels))
+    axes[0].bar(x, accs)
+    axes[0].set_xticks(x, labels, rotation=35, ha="right", fontsize=8)
+    axes[0].set_ylabel("Accuracy (official test)"); axes[0].set_ylim(0.95, 1.0)
+    axes[0].set_title("Classification accuracy by arm (mean over seeds)"); axes[0].grid(axis="y", alpha=0.3)
+    valid = [(l, d) for l, d in zip(labels, dices) if not np.isnan(d)]
+    axes[1].bar(range(len(valid)), [v[1] for v in valid])
+    axes[1].set_xticks(range(len(valid)), [v[0] for v in valid], rotation=35, ha="right", fontsize=8)
+    axes[1].set_ylabel("Tumor Dice (mean)"); axes[1].set_ylim(0.75, 0.9)
+    axes[1].set_title("Segmentation Dice by arm"); axes[1].grid(axis="y", alpha=0.3)
+    fig.tight_layout()
+    _save(fig, out_dir, "fig10_ablation")
+
+
+def failure_fig(pred_npz: Path, brisc_root: Path, out_dir: Path):
+    """Fig12: lowest-confidence errors (needs full predictions.npz with probs/labels + BRISC test images)."""
+    from PIL import Image as PILImage
+    from datasets.brisc import load_brisc_official_test
+    d = np.load(pred_npz)
+    probs, labels = d["probs"], d["labels"]
+    pred = probs.argmax(1)
+    wrong = np.where(pred != labels)[0]
+    if len(wrong) == 0:
+        print("failure_fig: no errors"); return
+    test_samples = load_brisc_official_test(brisc_root)
+    names = ["Glioma", "Meningioma", "Pituitary", "No Tumor"]
+    worst = wrong[np.argsort(probs[wrong].max(1))[:8]]
+    fig, axes = plt.subplots(2, 4, figsize=(12, 6))
+    for ax, i in zip(axes.flat, worst):
+        img = PILImage.open(test_samples[i].image_path).convert("RGB").resize((224, 224))
+        ax.imshow(img)
+        ax.set_title(f"true={names[labels[i]]} pred={names[pred[i]]} ({probs[i].max():.2f})", fontsize=9)
+        ax.axis("off")
+    for ax in axes.flat[len(worst):]:
+        ax.axis("off")
+    fig.suptitle(f"Lowest-confidence errors ({len(wrong)}/1000 total errors)")
+    fig.tight_layout()
+    _save(fig, out_dir, "fig12_failure_analysis")
+
+
+def gradcam_fig(checkpoint: Path, brisc_root: Path, out_dir: Path, n_samples: int = 60):
+    """Fig11: Grad-CAM panel + mass-in-mask stats (needs a multitask checkpoint + BRISC data)."""
+    import torch
+    from datasets.brisc import BriscPairedDataset, load_brisc_official_test
+    from evaluation.explainability import gradcam, mass_in_mask, uniform_baseline
+    from models.multitask import MultiTaskConfig, ReliabilityGatedMultiTaskNet
+    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    model = ReliabilityGatedMultiTaskNet(MultiTaskConfig(backbone="densenet121", pretrained=False, fusion="reliability", seg_decoder="unet"))
+    ck = torch.load(checkpoint, map_location=device, weights_only=False)
+    model.load_state_dict(ck["model_state_dict"] if isinstance(ck, dict) else ck)
+    model.to(device).eval()
+    samples = [s for s in load_brisc_official_test(brisc_root) if s.class_index != 3][:n_samples]
+    ds = BriscPairedDataset(samples, image_size=224, augment=False)
+    masses, unifs, examples = [], [], []
+    for i in range(len(samples)):
+        x, y, mask = ds[i]
+        heat, _ = gradcam(model, x.unsqueeze(0), target_class=y.item())
+        gt = mask.numpy() > 0
+        if gt.sum() < 50:
+            continue
+        masses.append(mass_in_mask(heat, gt)); unifs.append(uniform_baseline(gt))
+        if len(examples) < 3:
+            examples.append((i, heat, gt, masses[-1]))
+    stats = {"n": len(masses), "mass_in_mask_mean": float(np.mean(masses)) if masses else None,
+             "uniform_mean": float(np.mean(unifs)) if unifs else None,
+             "lift_vs_uniform": float(np.mean(masses) / max(np.mean(unifs), 1e-9)) if masses else None,
+             "sample_selection": "first tumor slices in official-test discovery order (non-random; disclosed)"}
+    (Path(out_dir) / "gradcam_stats.json").write_text(json.dumps(stats, indent=2))
+    fig, axes = plt.subplots(3, 3, figsize=(9, 9))
+    for row, (i, heat, gt, mass_i) in enumerate(examples):
+        x, y, mask = ds[i]
+        img = np.clip(x.numpy().transpose(1, 2, 0) * np.array([0.229, 0.224, 0.225]) + np.array([0.485, 0.456, 0.406]), 0, 1)
+        axes[row, 0].imshow(img); axes[row, 0].set_title(f"input (true {int(y)})"); axes[row, 0].axis("off")
+        axes[row, 1].imshow(img); axes[row, 1].imshow(np.ma.masked_where(~gt, gt), cmap="Reds", alpha=0.6)
+        axes[row, 1].set_title("GT tumor mask"); axes[row, 1].axis("off")
+        axes[row, 2].imshow(img); axes[row, 2].imshow(heat, cmap="jet", alpha=0.55)
+        axes[row, 2].set_title(f"Grad-CAM mass-in-mask={mass_i:.3f}"); axes[row, 2].axis("off")
+    fig.suptitle("Grad-CAM faithfulness (reliability seed42, official test tumor slices)")
+    fig.tight_layout()
+    _save(fig, out_dir, "fig11_gradcam")
+    print("gradcam stats:", stats)
+
+
+def research_figs(out_dir: Path, selective_dir: Path = Path("outputs/selective")):
+    """MRRS bars from selective JSONs (research risk-coverage/AUROC figs live in visualization/research)."""
+    sel_dir = Path(selective_dir)
+    if not sel_dir.exists():
+        print("research_figs: no selective dir, skipping"); return
+    from visualization.research.robustness import mrrs_bars
+    mrrs = {}
+    for p in sorted(sel_dir.glob("*.json")):
+        d = json.loads(p.read_text())
+        short = p.stem.replace("brisc_reliability_densenet121-", "").replace("brisc_baseline_cls-", "")
+        if "robustness_seed42_val" in d:
+            mrrs[short] = d["robustness_seed42_val"]["mrrs"]
+    if mrrs:
+        mrrs_bars(mrrs, Path(out_dir) / "fig_research_mrrs")
+    from visualization.research.architecture import architecture_diagram
+    architecture_diagram(Path(out_dir))
+
+
+def generate_all(runs_dir: str | Path, out_dir: str | Path, pred_npz: str | None = None, robust_json: str | None = None,
+                 gradcam_checkpoint: str | None = None, brisc_root: str | None = None):
     out = Path(out_dir)
     architecture_diagram(out)
     workflow_diagram(out)
@@ -184,8 +328,22 @@ def generate_all(runs_dir: str | Path, out_dir: str | Path, pred_npz: str | None
         confusion_roc_pr(Path(pred_npz), out, class_names)
         calibration_fig(Path(pred_npz), out)
         seg_qualitative_fig(Path(pred_npz), None, out)
+        if brisc_root:
+            try:
+                failure_fig(Path(pred_npz), Path(brisc_root), out)
+            except Exception as e:
+                print(f"failure_fig skipped: {e}")
     if robust_json and Path(robust_json).exists():
         robustness_fig(Path(robust_json), out)
+    if Path(runs_dir).exists():
+        seg_box_fig(Path(runs_dir), out)
+        ablation_fig(Path(runs_dir), out)
+    if gradcam_checkpoint and Path(gradcam_checkpoint).exists() and brisc_root:
+        try:
+            gradcam_fig(Path(gradcam_checkpoint), Path(brisc_root), out)
+        except Exception as e:
+            print(f"gradcam_fig skipped: {e}")
+    research_figs(out)
     print(f"figures in {out}")
 
 
@@ -195,8 +353,11 @@ def main() -> int:
     ap.add_argument("--out", default="outputs/figures")
     ap.add_argument("--pred-npz", default=None)
     ap.add_argument("--robust-json", default=None)
+    ap.add_argument("--gradcam-checkpoint", default=None)
+    ap.add_argument("--brisc-root", default=None)
     args = ap.parse_args()
-    generate_all(args.runs, args.out, args.pred_npz, args.robust_json)
+    generate_all(args.runs, args.out, args.pred_npz, args.robust_json,
+                 gradcam_checkpoint=args.gradcam_checkpoint, brisc_root=args.brisc_root)
     return 0
 
 
