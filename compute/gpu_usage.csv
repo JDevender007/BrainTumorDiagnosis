@@ -1,3 +1,5 @@
 date_utc,instance,hours,estimated_usd,activity,notes
 2026-12-10,brain-tumor-research (628527192),0.35,0.70,provisioning+smoke+queue-start,ROCm verified; BRISC queue launched 17:15Z
 2026-12-10,brain-tumor-research (628527192),1.60,3.18,training queue (5 runs complete + s43 in progress),powered OFF by owner instruction at ~18:37Z; resume via queue_resume.sh
+2026-12-11,brain-tumor-research (628527192),9.0,13.25,billing-verified total (console: Credits applied $13.25, Available $86.75, expiry 2026-12-28),includes powered-off reservation billing ~9h; verified via devcloud billing page 2026-12-11
+2026-12-11,brain-tumor-research (628527192),0.5,1.0,parallel workers x3 launched (VRAM 20.6GB/192GB),concat s43 resumed epoch17; reliability s44 + cons s44 started
