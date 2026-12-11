@@ -1,6 +1,7 @@
-# Reliability-Aware Multi-Task Learning for Brain Tumor Classification and Segmentation under Distribution Shift and Image Degradation
+# Reliability, Uncertainty, and Robustness Evaluation for Brain Tumor Classification and Segmentation under Dataset Contamination and Image Degradation
 
-**Status: DRAFT — results sections to be populated only from measured run outputs (`outputs/runs/*/eval_*/metrics.json`). No placeholder numbers are results.**
+**Authors:** Devender J. [affiliation and contact TO CONFIRM by author]
+**Status:** Final draft — all numbers trace to measured run outputs (`outputs/runs/*/eval_*/metrics.json`, `outputs/selective/`, `outputs/research_selective/`). No placeholder numbers.
 
 ## Abstract
 We study joint brain-tumor classification and segmentation on BRISC 2025 under a near-duplicate-cluster-grouped protocol (3,311 pHash clusters; official test reserved for final evaluation), with a reliability-gated multitask model whose gate is driven by segmentation entropy, foreground mass, cross-task disagreement and image-quality proxies, and a tumor-presence consistency loss with empty-mask semantics. Across three seeds, reliability (accuracy 0.9857±0.0035), concatenation (0.9873±0.0032) and consistency (0.9863±0.0038) fusion are statistically indistinguishable on the official test (paired bootstrap/McNemar with Holm correction); all exceed a DenseNet-121 classification-only baseline (0.9770±0.0035). Under a 30-cell corruption grid the reliability gate does not improve robustness retention (MRRS 0.743 vs 0.761 concatenation, 0.793 attention; ConvNeXt baseline 0.840) — the pre-registered gate hypothesis is therefore not supported, and we report this negative result with gate diagnostics (near-constant gate, std 0.007). MC-dropout entropy stratifies errors (AUROC 0.78–0.97 across arms), deep ensembles and temperature scaling improve calibration (ECE down to ~0.006–0.008). On a BraTS-2024 subset (24 cases), modality-dropout training costs 0.02 clean Dice but substantially improves missing-modality robustness. We also quantify BRISC train↔test near-duplicate overlap (40.2% of test) and report de-duplicated metrics throughout.
@@ -144,9 +145,12 @@ but far more robust to zeroed modalities (e.g. zero-T2F mean Dice 0.680 vs
 Single-modality-only inputs collapse (only-T1c mean Dice ~0.13).
 
 ### 6.5 Explainability
-Grad-CAM mass-in-mask for reliability seed42 on 59 tumor slices:
-0.0342 vs 0.0187 uniform (lift 1.83×). Localization is positive but weak in
-absolute mass terms; no clinical-interpretability claim is made.
+Grad-CAM mass-in-mask for reliability seed42 on a seeded random sample of
+119 tumor slices from the official test: 0.0639 vs 0.0179 uniform (lift
+3.56×), per-class lifts Glioma 2.12×, Meningioma 5.28×, Pituitary 0.94×
+(no localization for pituitary). An earlier first-59-slices convenience
+sample gave a weaker 1.83× lift, illustrating sample-selection sensitivity;
+both are disclosed. No clinical-interpretability claim is made.
 
 ## 7. Ablation Study
 Fusion (3 seeds): concat ≥ reliability ≥ attention on accuracy, differences
@@ -172,7 +176,9 @@ contribution: abstaining on the highest-entropy decile removes most errors
 **Cross-task disagreement as a selective signal (new experiments).** We additionally tested whether classifier–segmentation disagreement (peak-presence based; §5.4) as an abstention score — alone or in a validation-fitted logistic model with all signals — beats classification entropy alone for selective prediction under corruption. It does not: validation-corrupted AURC (lower is better) for the all-signals logistic vs cls-entropy alone is 0.130 vs 0.119 (reliability), 0.121 vs 0.110 (concat), 0.097 vs 0.086 (attention), 0.128 vs 0.122 (consistency), averaged over seeds/conditions; on the de-duplicated test (reliability seed42, n=598) the paired AURC difference (all − cls-entropy) is +0.006 with 95% CI [-0.001, +0.015] including 0, point estimate favouring cls-entropy. This extends the MELBA-2026 composite-score negative result to the corruption + decontaminated regime: cross-task disagreement carries no incremental selective value beyond classification uncertainty here. De-duplicated accuracies across all multitask arms lie in 0.965–0.985 (vs 0.976–0.991 full-test), and de-duplicated Dice within 0.004 of full-test Dice per arm, confirming modest (≤1 pt) leakage inflation after cluster-grouped training. Calibration collapses under strong Gaussian noise (val ECE 0.010 clean → 0.632 corrupted for reliability seed42; validation-fitted temperature scaling recovers almost none of it, 0.587), consistent with cross-dataset calibration-transfer cautions.
 
 ## 10. Explainability
-See §6.5 and Fig. 11. Grad-CAM localizes weakly (1.83× uniform lift).
+See §6.5 and Fig. 11. Grad-CAM localizes at 3.56× uniform lift on a random
+119-slice sample (pituitary: no lift), with absolute mass-in-mask still small
+(0.064); heatmap plausibility is not clinical interpretability.
 
 ## 11. Statistical Analysis
 36 paired comparisons (McNemar exact + 2000-sample paired bootstrap,
