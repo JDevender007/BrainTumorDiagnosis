@@ -28,4 +28,5 @@ configs are provided for reproducibility. The work uses public
 de-identified data and makes no clinical-deployment claim.
 
 Sincerely,
-[Author block — to complete]
+Devender J.
+[Affiliation, department, address, professional email, and ORCID — TO CONFIRM by author before submission; see verification/final_development/AUTHOR_INFORMATION_TEMPLATE.md]

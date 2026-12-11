@@ -1,28 +1,30 @@
-# Clean-Environment Reproducibility (Phase 9)
+# Clean-Environment Reproducibility (Phase 9 — executed 2026-12-11)
 
-Date: 2026-12-11 · Location: `D:\bt_clean_env_test` (separate venv, outside repo; user Python untouched)
-
-## Setup executed
+Environment: fresh venv `D:\bt_clean_env_test` (Python 3.13, separate from user global install — global untouched).
+Install (exact commands):
 ```
 py -3.13 -m venv D:\bt_clean_env_test
 D:\bt_clean_env_test\Scripts\python.exe -m pip install --upgrade pip
 D:\bt_clean_env_test\Scripts\python.exe -m pip install numpy scipy scikit-learn pandas matplotlib seaborn pillow tqdm PyYAML nibabel pytest python-docx reportlab
-D:\bt_clean_env_test\Scripts\python.exe -m pip install torch --index-url https://download.pytorch.org/whl/cpu   # torch 2.15.0+cpu
-D:\bt_clean_env_test\Scripts\python.exe -m pip install torchvision --index-url https://download.pytorch.org/whl/cpu  # torchvision 0.29.2+cpu (initially missed; added after collection errors — recorded honestly)
+D:\bt_clean_env_test\Scripts\python.exe -m pip install torch --index-url https://download.pytorch.org/whl/cpu        # torch 2.15.0+cpu
+D:\bt_clean_env_test\Scripts\python.exe -m pip install torchvision --index-url https://download.pytorch.org/whl/cpu  # torchvision 0.29.2+cpu (added after first collection failure — see below)
 ```
-Versions: Python 3.13 (venv), torch 2.15.0+cpu, torchvision 0.29.2+cpu, numpy/scipy/sklearn/pandas current wheels (see install log), nibabel, python-docx, reportlab. Hardware: CPU execution (no CUDA in venv by design).
+Hardware: CPU execution in venv (torch CPU build); OS Windows; host GPU RTX 3050 not used by venv torch.
 
-## Tests executed in clean venv (all PASS)
-1. Imports: torch/torchvision/sklearn/scipy/nibabel/docx/reportlab OK (after torchvision install; first attempt failed collection with ModuleNotFoundError: torchvision — documented, fixed by installing it).
-2. Manifest loading: brisc_cluster_split.json parses (3,311 clusters; 3499/750/751) ✓.
-3. Full suite: `python -m pytest tests -q -p no:cacheprovider` → **27 passed** (34 s, CPU) ✓.
-4. Checkpoint load + forward: reliability_s42 best.pt strict-loads into fresh model on CPU, forward [1,4] ✓.
-5. Manuscript generation: build_docx wrote outputs/clean_env_test_manuscript.docx ✓ (pandoc absent → PDF via reportlab builder).
-6. Figure generation: architecture_diagram wrote fig1 ✓.
+## Test outcomes in clean venv
+| Step | Command | Outcome |
+|---|---|---|
+| Imports | import torch/torchvision/sklearn/scipy/nibabel/docx/reportlab | PASS (after torchvision install; first attempt failed ModuleNotFoundError: torchvision — documented, fixed by installing it) |
+| Manifest load | parse data/splits/brisc_cluster_split.json | PASS (3,311 clusters; 3499/750/751) |
+| Unit tests | `python -m pytest tests -q -p no:cacheprovider` | **27 passed, 1 warning** (34 s first venv run, 27 s rerun) |
+| Checkpoint load + fwd | reliability_s42 best.pt strict-load (CPU) + forward [1,4] | PASS |
+| Figure generation | architecture_diagram → outputs/clean_env_figs | PASS |
+| Manuscript DOCX | build_docx → outputs/clean_env_test_manuscript.docx (pandoc absent note printed) | PASS |
 
 ## Limitations
-- CPU torch build here vs CUDA/ROCm builds used for headline results: bitwise reproducibility across devices not expected (documented); metric-level reproducibility verified on GPU/ROCm during build phase.
-- pip resolved latest wheels at install time (requirements.txt deliberately unpinned for torch; other deps >= minimums) — exact versions in venv site-packages at test time; reinstalling later may pull newer wheels.
-- Datasets/weights: local existing data only; no downloads beyond pip packages. Pretrained encoder weights NOT downloaded in clean test (pretrained=False probes/tests) — full training reproducibility requires torchvision weight download (network) on the target machine, documented in reproducibility/installation_commands.sh.
+- CPU torch in venv vs CUDA/ROCm builds for headline results: bitwise identity not expected (documented); metric-level reproducibility was verified on GPU/ROCm during build phase.
+- pip resolved latest wheels at install time (requirements.txt unpinned for torch by design; other deps >= minimums) — reinstalling later may pull newer wheels; exact versions above are this test's.
+- Pretrained ImageNet weights were NOT downloaded (tests/probes use pretrained=False); full training reproducibility requires network access for torchvision weights on the target machine (documented in reproducibility/installation_commands.sh).
+- Datasets accessed from existing local paths only; no downloads.
 
-Verdict: clean-environment execution PASS (with torchvision-miss documented+fixed; CPU-only caveat noted).
+Verdict: **PASS** (closes the previous PARTIAL clean-env item, with torchvision-miss documented and CPU-build caveat noted).
