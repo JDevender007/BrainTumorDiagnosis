@@ -26,7 +26,7 @@ Old-project archive: `D:\BrainTumorDiagnosis_OldArchive\models_and_results\`
 - [~] References verified — 13 verified (Crossref/arXiv); temperature-scaling & selective-classification records flagged [VERIFY] in literature_database.csv and excluded from references.bib until checked
 - [x] Reproducibility instructions tested (local + AMD droplet end-to-end smoke/full runs; commands in reproducibility/)
 - [x] GPU spending documented (compute/gpu_usage.csv; billing-verified $13.25 used of $100 by Dec 11 morning check)
-- [~] Checkpoints backed up — old project: archived folder (verified). New project: best.pt pull-back in progress via chunked download (outputs/pullback/); verify count/hash before droplet shutdown
+- [x] Checkpoints backed up — old project: archived folder (verified). New project: all 21 best.pt (19 BRISC + 2 BraTS) pulled to outputs/runs/*/best.pt + outputs/pullback/, load-tested locally 2026-12-11
 - [x] Git history clean and documented (local commits per milestone; not pushed to remote — owner decision)
 - [x] Final research integrity audit completed (this file)
 
