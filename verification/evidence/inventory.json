@@ -1,0 +1,511 @@
+{
+ "root": "D:\\BrainTumorDiagnosis",
+ "git": {
+  "branch": "main",
+  "head": "dfd8bd4238ca8967636857d64f690566dd17eda3",
+  "last_commit": "2026-12-11 12:53:22 +0530 docs: cover letter results sentence from measured outcomes",
+  "status": [],
+  "tracked_files": 104,
+  " remote": ""
+ },
+ "total_files_excl_git_pycache": 33222,
+ "by_extension_top20": [
+  [
+   ".jpg",
+   27130
+  ],
+  [
+   ".png",
+   4814
+  ],
+  [
+   ".nii",
+   1000
+  ],
+  [
+   ".json",
+   63
+  ],
+  [
+   ".pt",
+   45
+  ],
+  [
+   ".py",
+   42
+  ],
+  [
+   "",
+   27
+  ],
+  [
+   ".pdf",
+   22
+  ],
+  [
+   ".md",
+   21
+  ],
+  [
+   ".npz",
+   19
+  ],
+  [
+   ".log",
+   16
+  ],
+  [
+   ".yaml",
+   4
+  ],
+  [
+   ".csv",
+   3
+  ],
+  [
+   ".jpeg",
+   3
+  ],
+  [
+   ".ps1",
+   2
+  ],
+  [
+   ".sh",
+   2
+  ],
+  [
+   ".sha256",
+   2
+  ],
+  [
+   ".yml",
+   1
+  ],
+  [
+   ".txt",
+   1
+  ],
+  [
+   ".cmd",
+   1
+  ]
+ ],
+ "by_top_dir": {
+  ".gitignore": 1,
+  "environment.yml": 1,
+  "LICENSE": 1,
+  "README.md": 1,
+  "requirements.txt": 1,
+  "compute": 5,
+  "configs": 4,
+  "datasets": 6,
+  "docs": 2,
+  "evaluation": 9,
+  "experiments": 3,
+  "literature": 6,
+  "losses": 2,
+  "manuscript": 29,
+  "metrics": 2,
+  "models": 7,
+  "outputs": 186,
+  "reproducibility": 7,
+  "research_audit": 3,
+  "supplementary": 1,
+  "tests": 5,
+  "training": 2,
+  "visualization": 2,
+  "data": 32936
+ },
+ "largest_files": [
+  {
+   "path": "outputs\\pullback\\checkpoints.tar.gz",
+   "mb": 1288.42
+  },
+  {
+   "path": "outputs\\runs\\brisc_reliability_densenet121-reliability_s42\\eval_official_test\\predictions.npz",
+   "mb": 178.61
+  },
+  {
+   "path": "data\\external\\kaggle_brain_tumor\\brain-tumor-mri-dataset.zip",
+   "mb": 155.79
+  },
+  {
+   "path": "outputs\\runs\\brisc_baseline_cls-convnext_tiny_s42\\best.pt",
+   "mb": 112.14
+  },
+  {
+   "path": "outputs\\pullback\\outputs\\runs\\brisc_baseline_cls-convnext_tiny_s42\\best.pt",
+   "mb": 112.14
+  },
+  {
+   "path": "outputs\\runs\\brisc_baseline_cls-swin_t_s42\\best.pt",
+   "mb": 111.17
+  },
+  {
+   "path": "outputs\\pullback\\outputs\\runs\\brisc_baseline_cls-swin_t_s42\\best.pt",
+   "mb": 111.17
+  },
+  {
+   "path": "outputs\\runs\\brisc_baseline_cls-resnet50_s42\\best.pt",
+   "mb": 96.46
+  },
+  {
+   "path": "outputs\\pullback\\outputs\\runs\\brisc_baseline_cls-resnet50_s42\\best.pt",
+   "mb": 96.46
+  },
+  {
+   "path": "outputs\\runs\\brisc_baseline_cls-efficientnet_v2_s_s42\\best.pt",
+   "mb": 82.94
+  },
+  {
+   "path": "outputs\\pullback\\outputs\\runs\\brisc_baseline_cls-efficientnet_v2_s_s42\\best.pt",
+   "mb": 82.94
+  },
+  {
+   "path": "outputs\\checkpoints_local\\reliability_s42_best.pt",
+   "mb": 74.39
+  },
+  {
+   "path": "outputs\\runs\\brisc_reliability_densenet121-reliability_cons0.5_s42\\best.pt",
+   "mb": 74.39
+  },
+  {
+   "path": "outputs\\runs\\brisc_reliability_densenet121-reliability_cons0.5_s43\\best.pt",
+   "mb": 74.39
+  },
+  {
+   "path": "outputs\\runs\\brisc_reliability_densenet121-reliability_cons0.5_s44\\best.pt",
+   "mb": 74.39
+  },
+  {
+   "path": "outputs\\runs\\brisc_reliability_densenet121-reliability_s42\\best.pt",
+   "mb": 74.39
+  },
+  {
+   "path": "outputs\\runs\\brisc_reliability_densenet121-reliability_s43\\best.pt",
+   "mb": 74.39
+  },
+  {
+   "path": "outputs\\runs\\brisc_reliability_densenet121-reliability_s44\\best.pt",
+   "mb": 74.39
+  },
+  {
+   "path": "outputs\\pullback\\outputs\\runs\\brisc_reliability_densenet121-reliability_cons0.5_s42\\best.pt",
+   "mb": 74.39
+  },
+  {
+   "path": "outputs\\pullback\\outputs\\runs\\brisc_reliability_densenet121-reliability_cons0.5_s43\\best.pt",
+   "mb": 74.39
+  },
+  {
+   "path": "outputs\\pullback\\outputs\\runs\\brisc_reliability_densenet121-reliability_cons0.5_s44\\best.pt",
+   "mb": 74.39
+  },
+  {
+   "path": "outputs\\pullback\\outputs\\runs\\brisc_reliability_densenet121-reliability_s42\\best.pt",
+   "mb": 74.39
+  },
+  {
+   "path": "outputs\\pullback\\outputs\\runs\\brisc_reliability_densenet121-reliability_s43\\best.pt",
+   "mb": 74.39
+  },
+  {
+   "path": "outputs\\pullback\\outputs\\runs\\brisc_reliability_densenet121-reliability_s44\\best.pt",
+   "mb": 74.39
+  },
+  {
+   "path": "outputs\\runs\\brisc_reliability_densenet121-attention_s42\\best.pt",
+   "mb": 73.6
+  }
+ ],
+ "empty_files": [
+  "outputs\\pullback_download.err.log",
+  "outputs\\brats_local\\train_stdout.log"
+ ],
+ "entry_points": [
+  "datasets\\brats.py",
+  "datasets\\manifest.py",
+  "evaluation\\aggregate.py",
+  "evaluation\\brats_eval.py",
+  "evaluation\\evaluate.py",
+  "evaluation\\selective_eval.py",
+  "experiments\\run.py",
+  "experiments\\run_brats.py",
+  "manuscript\\build_docx.py",
+  "manuscript\\build_pdf.py",
+  "manuscript\\graphical_abstract.py",
+  "visualization\\figures.py"
+ ],
+ "tracked_files_list_sample": [
+  ".gitignore",
+  "LICENSE",
+  "README.md",
+  "compute/checkpoint_schedule.md",
+  "compute/gpu_budget.json",
+  "compute/gpu_usage.csv",
+  "compute/progress.cmd",
+  "compute/training_schedule.md",
+  "configs/brats_seg.yaml",
+  "configs/brats_subset.yaml",
+  "configs/brisc_baselines.yaml",
+  "configs/brisc_multitask.yaml",
+  "data/splits/brats/split_manifest.json",
+  "data/splits/brats_split.json",
+  "data/splits/brats_subset_manifest.json",
+  "data/splits/brisc_cluster_split.json",
+  "datasets/__init__.py",
+  "datasets/brats.py",
+  "datasets/brisc.py",
+  "datasets/corruptions.py",
+  "datasets/manifest.py",
+  "datasets/phash.py",
+  "docs/ARCHITECTURE.md",
+  "docs/DATASET.md",
+  "environment.yml",
+  "evaluation/__init__.py",
+  "evaluation/aggregate.py",
+  "evaluation/brats_eval.py",
+  "evaluation/evaluate.py",
+  "evaluation/explainability.py",
+  "evaluation/robustness.py",
+  "evaluation/selective_eval.py",
+  "evaluation/statistics.py",
+  "evaluation/uncertainty.py",
+  "experiments/__init__.py",
+  "experiments/run.py",
+  "experiments/run_brats.py",
+  "literature/baseline_comparison.md",
+  "literature/literature_database.csv",
+  "literature/novelty_analysis.md",
+  "literature/references.bib",
+  "literature/related_work.md",
+  "literature/research_gap_matrix.md",
+  "losses/__init__.py",
+  "losses/losses.py",
+  "manuscript/build_docx.py",
+  "manuscript/build_pdf.py",
+  "manuscript/cover_letter.md",
+  "manuscript/figures/fig10_ablation.pdf",
+  "manuscript/figures/fig10_ablation.png"
+ ],
+ "hardcoded_path_hits": [
+  {
+   "path": "compute\\progress.cmd",
+   "line": 3,
+   "text": "echo Connecting to droplet 134.199.194.49 ..."
+  },
+  {
+   "path": "compute\\progress.cmd",
+   "line": 4,
+   "text": "ssh -i \"%USERPROFILE%\\.ssh\\id_ed25519_amd_braintumor\" -o BatchMode=yes -o ConnectTimeout=30 root@134.199.194.49 \"rocm-smi --showmeminfo vram"
+  },
+  {
+   "path": "reproducibility\\amd_environment.md",
+   "line": 24,
+   "text": "- Connect: `ssh -i ~/.ssh/id_ed25519_amd_braintumor root@134.199.194.49`"
+  },
+  {
+   "path": "reproducibility\\download_chunks.ps1",
+   "line": 8,
+   "text": "[string]$Droplet = \"root@134.199.194.49\","
+  },
+  {
+   "path": "reproducibility\\upload_dataset_chunks.ps1",
+   "line": 9,
+   "text": "[string]$Droplet = \"root@134.199.194.49\","
+  }
+ ],
+ "hardcoded_count": 5,
+ "secret_like_hits_locations_only": [],
+ "todo_fixme": [],
+ "configs": [
+  "environment.yml",
+  "configs\\brats_seg.yaml",
+  "configs\\brats_subset.yaml",
+  "configs\\brisc_baselines.yaml",
+  "configs\\brisc_multitask.yaml"
+ ],
+ "checkpoints_local": [
+  {
+   "path": "outputs\\checkpoints_local\\reliability_s42_best.pt",
+   "mb": 74.39
+  },
+  {
+   "path": "outputs\\pullback\\outputs\\runs\\brats_subset_unet3d_mdp0.3_s42\\best.pt",
+   "mb": 5.61
+  },
+  {
+   "path": "outputs\\pullback\\outputs\\runs\\brats_subset_unet3d_s42\\best.pt",
+   "mb": 5.61
+  },
+  {
+   "path": "outputs\\pullback\\outputs\\runs\\brisc_baseline_cls-convnext_tiny_s42\\best.pt",
+   "mb": 112.14
+  },
+  {
+   "path": "outputs\\pullback\\outputs\\runs\\brisc_baseline_cls-densenet121_s42\\best.pt",
+   "mb": 29.48
+  },
+  {
+   "path": "outputs\\pullback\\outputs\\runs\\brisc_baseline_cls-densenet121_s43\\best.pt",
+   "mb": 29.48
+  },
+  {
+   "path": "outputs\\pullback\\outputs\\runs\\brisc_baseline_cls-densenet121_s44\\best.pt",
+   "mb": 29.48
+  },
+  {
+   "path": "outputs\\pullback\\outputs\\runs\\brisc_baseline_cls-efficientnet_v2_s_s42\\best.pt",
+   "mb": 82.94
+  },
+  {
+   "path": "outputs\\pullback\\outputs\\runs\\brisc_baseline_cls-resnet50_s42\\best.pt",
+   "mb": 96.46
+  },
+  {
+   "path": "outputs\\pullback\\outputs\\runs\\brisc_baseline_cls-swin_t_s42\\best.pt",
+   "mb": 111.17
+  },
+  {
+   "path": "outputs\\pullback\\outputs\\runs\\brisc_reliability_densenet121-attention_s42\\best.pt",
+   "mb": 73.6
+  },
+  {
+   "path": "outputs\\pullback\\outputs\\runs\\brisc_reliability_densenet121-attention_s43\\best.pt",
+   "mb": 73.6
+  },
+  {
+   "path": "outputs\\pullback\\outputs\\runs\\brisc_reliability_densenet121-attention_s44\\best.pt",
+   "mb": 73.6
+  },
+  {
+   "path": "outputs\\pullback\\outputs\\runs\\brisc_reliability_densenet121-concat_s42\\best.pt",
+   "mb": 73.6
+  },
+  {
+   "path": "outputs\\pullback\\outputs\\runs\\brisc_reliability_densenet121-concat_s43\\best.pt",
+   "mb": 73.6
+  },
+  {
+   "path": "outputs\\pullback\\outputs\\runs\\brisc_reliability_densenet121-concat_s44\\best.pt",
+   "mb": 73.6
+  },
+  {
+   "path": "outputs\\pullback\\outputs\\runs\\brisc_reliability_densenet121-reliability_cons0.5_s42\\best.pt",
+   "mb": 74.39
+  },
+  {
+   "path": "outputs\\pullback\\outputs\\runs\\brisc_reliability_densenet121-reliability_cons0.5_s43\\best.pt",
+   "mb": 74.39
+  },
+  {
+   "path": "outputs\\pullback\\outputs\\runs\\brisc_reliability_densenet121-reliability_cons0.5_s44\\best.pt",
+   "mb": 74.39
+  },
+  {
+   "path": "outputs\\pullback\\outputs\\runs\\brisc_reliability_densenet121-reliability_s42\\best.pt",
+   "mb": 74.39
+  },
+  {
+   "path": "outputs\\pullback\\outputs\\runs\\brisc_reliability_densenet121-reliability_s43\\best.pt",
+   "mb": 74.39
+  },
+  {
+   "path": "outputs\\pullback\\outputs\\runs\\brisc_reliability_densenet121-reliability_s44\\best.pt",
+   "mb": 74.39
+  },
+  {
+   "path": "outputs\\runs\\brats_subset_unet3d_mdp0.3_s42\\best.pt",
+   "mb": 5.61
+  },
+  {
+   "path": "outputs\\runs\\brats_subset_unet3d_s42\\best.pt",
+   "mb": 5.61
+  },
+  {
+   "path": "outputs\\runs\\brats_unet3d_s42\\best.pt",
+   "mb": 5.61
+  },
+  {
+   "path": "outputs\\runs\\brats_unet3d_s42\\last.pt",
+   "mb": 16.84
+  },
+  {
+   "path": "outputs\\runs\\brisc_baseline_cls-convnext_tiny_s42\\best.pt",
+   "mb": 112.14
+  },
+  {
+   "path": "outputs\\runs\\brisc_baseline_cls-densenet121_s42\\best.pt",
+   "mb": 29.48
+  },
+  {
+   "path": "outputs\\runs\\brisc_baseline_cls-densenet121_s43\\best.pt",
+   "mb": 29.48
+  },
+  {
+   "path": "outputs\\runs\\brisc_baseline_cls-densenet121_s44\\best.pt",
+   "mb": 29.48
+  },
+  {
+   "path": "outputs\\runs\\brisc_baseline_cls-efficientnet_v2_s_s42\\best.pt",
+   "mb": 82.94
+  },
+  {
+   "path": "outputs\\runs\\brisc_baseline_cls-resnet50_s42\\best.pt",
+   "mb": 96.46
+  },
+  {
+   "path": "outputs\\runs\\brisc_baseline_cls-swin_t_s42\\best.pt",
+   "mb": 111.17
+  },
+  {
+   "path": "outputs\\runs\\brisc_reliability_densenet121-attention_s42\\best.pt",
+   "mb": 73.6
+  },
+  {
+   "path": "outputs\\runs\\brisc_reliability_densenet121-attention_s43\\best.pt",
+   "mb": 73.6
+  },
+  {
+   "path": "outputs\\runs\\brisc_reliability_densenet121-attention_s44\\best.pt",
+   "mb": 73.6
+  },
+  {
+   "path": "outputs\\runs\\brisc_reliability_densenet121-concat_s42\\best.pt",
+   "mb": 73.6
+  },
+  {
+   "path": "outputs\\runs\\brisc_reliability_densenet121-concat_s43\\best.pt",
+   "mb": 73.6
+  },
+  {
+   "path": "outputs\\runs\\brisc_reliability_densenet121-concat_s44\\best.pt",
+   "mb": 73.6
+  },
+  {
+   "path": "outputs\\runs\\brisc_reliability_densenet121-reliability_cons0.5_s42\\best.pt",
+   "mb": 74.39
+  },
+  {
+   "path": "outputs\\runs\\brisc_reliability_densenet121-reliability_cons0.5_s43\\best.pt",
+   "mb": 74.39
+  },
+  {
+   "path": "outputs\\runs\\brisc_reliability_densenet121-reliability_cons0.5_s44\\best.pt",
+   "mb": 74.39
+  },
+  {
+   "path": "outputs\\runs\\brisc_reliability_densenet121-reliability_s42\\best.pt",
+   "mb": 74.39
+  },
+  {
+   "path": "outputs\\runs\\brisc_reliability_densenet121-reliability_s43\\best.pt",
+   "mb": 74.39
+  },
+  {
+   "path": "outputs\\runs\\brisc_reliability_densenet121-reliability_s44\\best.pt",
+   "mb": 74.39
+  }
+ ]
+}

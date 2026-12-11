@@ -1,0 +1,84 @@
+{
+ "brisc_manifest": {
+  "statistics": {
+   "n_samples": 5000,
+   "n_clusters": 3311,
+   "largest_cluster": 103,
+   "per_split": {
+    "train": 3499,
+    "val": 750,
+    "test_local": 751
+   },
+   "per_split_class": {
+    "train": {
+     "Glioma": 803,
+     "Meningioma": 930,
+     "No Tumor": 747,
+     "Pituitary": 1019
+    },
+    "val": {
+     "Glioma": 172,
+     "Meningioma": 199,
+     "No Tumor": 160,
+     "Pituitary": 219
+    },
+    "test_local": {
+     "Glioma": 172,
+     "Meningioma": 200,
+     "No Tumor": 160,
+     "Pituitary": 219
+    }
+   }
+  },
+  "split_level": "near_duplicate_cluster (NOT patient-level; no patient IDs in BRISC)",
+  "clusters_spanning_splits": 0,
+  "split_names": [
+   "train",
+   "val",
+   "test_local"
+  ]
+ },
+ "brisc_train_test_overlap": {
+  "n_test": 1000,
+  "n_train": 3499,
+  "near_dup_le6": 402,
+  "near_dup_frac": 0.402,
+  "exact_phash_match": 61,
+  "exact_frac": 0.061
+ },
+ "brisc_train_exact_dup_sample500": {
+  "n": 500,
+  "unique": 500,
+  "dupes": 0
+ },
+ "filename_overlap_train_test": 0,
+ "brats_full": {
+  "patients_per_split": {
+   "train": 27,
+   "validation": 6,
+   "test": 6
+  },
+  "patient_overlap_violations": 0
+ },
+ "brats_subset24": {
+  "patients_per_split": {
+   "train": {
+    "cases": 16,
+    "patients": 16
+   },
+   "validation": {
+    "cases": 4,
+    "patients": 4
+   },
+   "test": {
+    "cases": 4,
+    "patients": 4
+   }
+  },
+  "patient_overlap_violations": 0
+ },
+ "split_units": {
+  "BRISC": "near-duplicate cluster (image-level; NO patient IDs in dataset)",
+  "BraTS_loss": "patient (case prefix; verified 0 overlap both manifests)"
+ }
+}

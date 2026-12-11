@@ -1,0 +1,542 @@
+{
+ "environment": {
+  "python": "3.13.14",
+  "torch": "2.11.0+cu128",
+  "cuda_available": true,
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "torchvision": {
+   "present": true,
+   "version": "0.26.0+cu128"
+  },
+  "sklearn": {
+   "present": true,
+   "version": "1.9.0"
+  },
+  "scipy": {
+   "present": true,
+   "version": "1.18.0"
+  },
+  "pandas": {
+   "present": true,
+   "version": "2.3.3"
+  },
+  "numpy": {
+   "present": true,
+   "version": "2.5.2"
+  },
+  "PIL": {
+   "present": true,
+   "version": "12.3.0"
+  },
+  "yaml": {
+   "present": true,
+   "version": "6.0.3"
+  },
+  "nibabel": {
+   "present": true,
+   "version": "5.4.2"
+  },
+  "monai": {
+   "present": false,
+   "version": null
+  },
+  "timm": {
+   "present": true,
+   "version": "1.0.28"
+  },
+  "albumentations": {
+   "present": true,
+   "version": "2.0.8"
+  },
+  "SimpleITK": {
+   "present": false,
+   "version": null
+  },
+  "cv2": {
+   "present": true,
+   "version": "5.0.0"
+  },
+  "docx": {
+   "present": true,
+   "version": "1.2.0"
+  }
+ },
+ "model_probes": {
+  "BackboneClassifier-densenet121": {
+   "params": 7217796,
+   "trainable": 7217796,
+   "logits_shape": [
+    2,
+    4
+   ],
+   "seg_shape": null,
+   "backward_finite_grad": true,
+   "seconds": 2.1
+  },
+  "BackboneClassifier-resnet50": {
+   "params": 24034116,
+   "trainable": 24034116,
+   "logits_shape": [
+    2,
+    4
+   ],
+   "seg_shape": null,
+   "backward_finite_grad": true,
+   "seconds": 0.24
+  },
+  "BackboneClassifier-efficientnet_v2_s": {
+   "params": 20506964,
+   "trainable": 20506964,
+   "logits_shape": [
+    2,
+    4
+   ],
+   "seg_shape": null,
+   "backward_finite_grad": true,
+   "seconds": 0.7
+  },
+  "BackboneClassifier-convnext_tiny": {
+   "params": 28016996,
+   "trainable": 28016996,
+   "logits_shape": [
+    2,
+    4
+   ],
+   "seg_shape": null,
+   "backward_finite_grad": true,
+   "seconds": 8.38
+  },
+  "BackboneClassifier-swin_t": {
+   "params": 27716222,
+   "trainable": 27716222,
+   "logits_shape": [
+    2,
+    4
+   ],
+   "seg_shape": null,
+   "backward_finite_grad": true,
+   "seconds": 0.61
+  },
+  "Multitask-reliability": {
+   "params": 18433966,
+   "trainable": 18433966,
+   "logits_shape": [
+    2,
+    4
+   ],
+   "seg_shape": [
+    2,
+    1,
+    224,
+    224
+   ],
+   "backward_finite_grad": true,
+   "seconds": 1.08
+  },
+  "Multitask-concat": {
+   "params": 18236105,
+   "trainable": 18236105,
+   "logits_shape": [
+    2,
+    4
+   ],
+   "seg_shape": [
+    2,
+    1,
+    224,
+    224
+   ],
+   "backward_finite_grad": true,
+   "seconds": 0.24
+  },
+  "Multitask-attention": {
+   "params": 18236619,
+   "trainable": 18236619,
+   "logits_shape": [
+    2,
+    4
+   ],
+   "seg_shape": [
+    2,
+    1,
+    224,
+    224
+   ],
+   "backward_finite_grad": true,
+   "seconds": 0.19
+  },
+  "UNet3D": {
+   "params": 350789,
+   "trainable": 350789,
+   "logits_shape": [
+    1,
+    5,
+    32,
+    32,
+    32
+   ],
+   "seg_shape": null,
+   "backward_finite_grad": true,
+   "seconds": 0.15
+  }
+ },
+ "grep_absence": {
+  "vit_b_16": [],
+  "ViT": [],
+  "SimCLR": [],
+  "simclr": []
+ },
+ "checkpoint_registry": [
+  {
+   "path": "outputs\\runs\\brats_subset_unet3d_mdp0.3_s42\\best.pt",
+   "size_mb": 5.61,
+   "sha256": "1606643289f48d0cebd84d5d57b2f415159becfc8f896f95380c8f0db41da5a7",
+   "run_info": null,
+   "history_epochs": 29,
+   "load_ok": true,
+   "epoch": 19,
+   "val_metric": 0.4973041611878677,
+   "state_keys_sample": [
+    "enc1.block.0.weight",
+    "enc1.block.3.weight",
+    "enc2.block.0.weight"
+   ]
+  },
+  {
+   "path": "outputs\\runs\\brats_subset_unet3d_s42\\best.pt",
+   "size_mb": 5.61,
+   "sha256": "5c791d4a79105dc05b4c2a50a00ca4f55964e0d8196ea2c8e147c31b37204436",
+   "run_info": null,
+   "history_epochs": 29,
+   "load_ok": true,
+   "epoch": 19,
+   "val_metric": 0.5087366963095863,
+   "state_keys_sample": [
+    "enc1.block.0.weight",
+    "enc1.block.3.weight",
+    "enc2.block.0.weight"
+   ]
+  },
+  {
+   "path": "outputs\\runs\\brats_unet3d_s42\\best.pt",
+   "size_mb": 5.61,
+   "sha256": "5d2bd928d1f7ec94eff1ef8fdfa7398082364b8e480f5842c672582a57151c55",
+   "run_info": {
+    "run_name": "brats_unet3d_s42",
+    "seed": 42,
+    "modality_dropout_p": 0.0,
+    "device": "cuda",
+    "n_train_cases": 40,
+    "n_val_cases": 10,
+    "parameters": 1401221
+   },
+   "history_epochs": 1,
+   "load_ok": true,
+   "epoch": 1,
+   "val_metric": 0.11204956181322534,
+   "state_keys_sample": [
+    "enc1.block.0.weight",
+    "enc1.block.3.weight",
+    "enc2.block.0.weight"
+   ]
+  },
+  {
+   "path": "outputs\\runs\\brisc_baseline_cls-convnext_tiny_s42\\best.pt",
+   "size_mb": 112.14,
+   "sha256": "7d0feb2f738a342f4828f0cd787e0c8fa99b720d016b67ce44319199663ba9c8",
+   "run_info": {
+    "config_file": "configs/brisc_baselines.yaml",
+    "run_name": "brisc_baseline_cls-convnext_tiny_s42",
+    "seed": 42,
+    "epochs": 30,
+    "classification_only": true,
+    "device": "cuda",
+    "created_at": "2026-12-11T04:33:06+00:00",
+    "git_head": "unknown",
+    "split_manifest": "data/splits/brisc_cluster_split.json",
+    "n_train": 3499,
+    "n_val": 750,
+    "parameters": 28016996
+   },
+   "history_epochs": 30,
+   "load_ok": true,
+   "epoch": 28,
+   "val_metric": 0.9866003210671458,
+   "state_keys_sample": [
+    "encoder.body.0.0.weight",
+    "encoder.body.0.0.bias",
+    "encoder.body.0.1.weight"
+   ]
+  },
+  {
+   "path": "outputs\\runs\\brisc_baseline_cls-densenet121_s42\\best.pt",
+   "size_mb": 29.48,
+   "sha256": "7c04e00eeda6956ae94f1ffd3e099e2b8b4a0821afffc27ad54e86601b9a82f7",
+   "run_info": null,
+   "history_epochs": null,
+   "load_ok": true,
+   "epoch": 6,
+   "val_metric": 0.9770227417668329,
+   "state_keys_sample": [
+    "encoder.body.conv0.weight",
+    "encoder.body.norm0.weight",
+    "encoder.body.norm0.bias"
+   ]
+  },
+  {
+   "path": "outputs\\runs\\brisc_baseline_cls-densenet121_s43\\best.pt",
+   "size_mb": 29.48,
+   "sha256": "f0ed579a2e59882c479bdef373da366b54b8470931a2df4fe5b66c74578bf8cb",
+   "run_info": null,
+   "history_epochs": 23,
+   "load_ok": true,
+   "epoch": 16,
+   "val_metric": 0.985096414738042,
+   "state_keys_sample": [
+    "encoder.body.conv0.weight",
+    "encoder.body.norm0.weight",
+    "encoder.body.norm0.bias"
+   ]
+  },
+  {
+   "path": "outputs\\runs\\brisc_baseline_cls-densenet121_s44\\best.pt",
+   "size_mb": 29.48,
+   "sha256": "553608514565aee36eec8c88ac6eb48e7c3769cf856b4c8eb81b98b727d28931",
+   "run_info": null,
+   "history_epochs": 26,
+   "load_ok": true,
+   "epoch": 19,
+   "val_metric": 0.9766750103783708,
+   "state_keys_sample": [
+    "encoder.body.conv0.weight",
+    "encoder.body.norm0.weight",
+    "encoder.body.norm0.bias"
+   ]
+  },
+  {
+   "path": "outputs\\runs\\brisc_baseline_cls-efficientnet_v2_s_s42\\best.pt",
+   "size_mb": 82.94,
+   "sha256": "e0a88a3ca4a2de49b001f004f8f0d0455335574200f0df773dcb55ab74f4ec4a",
+   "run_info": null,
+   "history_epochs": null,
+   "load_ok": true,
+   "epoch": 9,
+   "val_metric": 0.9784340731759605,
+   "state_keys_sample": [
+    "encoder.body.0.0.weight",
+    "encoder.body.0.1.weight",
+    "encoder.body.0.1.bias"
+   ]
+  },
+  {
+   "path": "outputs\\runs\\brisc_baseline_cls-resnet50_s42\\best.pt",
+   "size_mb": 96.46,
+   "sha256": "f8256f3533deb07e5dddd7e765819e3b892ff48467d9ccda81accd1d4bb0ea74",
+   "run_info": null,
+   "history_epochs": 29,
+   "load_ok": true,
+   "epoch": 22,
+   "val_metric": 0.982504666476296,
+   "state_keys_sample": [
+    "encoder.stem.0.weight",
+    "encoder.stem.1.weight",
+    "encoder.stem.1.bias"
+   ]
+  },
+  {
+   "path": "outputs\\runs\\brisc_baseline_cls-swin_t_s42\\best.pt",
+   "size_mb": 111.17,
+   "sha256": "904ea48b03f7f91227ea8ccc997e5f16abc95a7762f9444c2838d184d4ced5fe",
+   "run_info": null,
+   "history_epochs": null,
+   "load_ok": true,
+   "epoch": 7,
+   "val_metric": 0.9759424695506428,
+   "state_keys_sample": [
+    "encoder.body.0.0.weight",
+    "encoder.body.0.0.bias",
+    "encoder.body.0.2.weight"
+   ]
+  },
+  {
+   "path": "outputs\\runs\\brisc_reliability_densenet121-attention_s42\\best.pt",
+   "size_mb": 73.6,
+   "sha256": "d940bd227891800a84da4e7a3195adf70342bc3b41d91fb801531a83dafdbb08",
+   "run_info": null,
+   "history_epochs": null,
+   "load_ok": true,
+   "epoch": 11,
+   "val_metric": 0.9768831509060137,
+   "state_keys_sample": [
+    "encoder.body.conv0.weight",
+    "encoder.body.norm0.weight",
+    "encoder.body.norm0.bias"
+   ]
+  },
+  {
+   "path": "outputs\\runs\\brisc_reliability_densenet121-attention_s43\\best.pt",
+   "size_mb": 73.6,
+   "sha256": "51dde990f3e4d1ae2650a14a14ef16b1d0d9b24397da5134520de68e3f624824",
+   "run_info": null,
+   "history_epochs": 27,
+   "load_ok": true,
+   "epoch": 20,
+   "val_metric": 0.983821978817834,
+   "state_keys_sample": [
+    "encoder.body.conv0.weight",
+    "encoder.body.norm0.weight",
+    "encoder.body.norm0.bias"
+   ]
+  },
+  {
+   "path": "outputs\\runs\\brisc_reliability_densenet121-attention_s44\\best.pt",
+   "size_mb": 73.6,
+   "sha256": "c4d3449a366823aacb1bfa2b309e10dddc275f530e86e52d95230d69bf93543e",
+   "run_info": null,
+   "history_epochs": 30,
+   "load_ok": true,
+   "epoch": 27,
+   "val_metric": 0.98276272864283,
+   "state_keys_sample": [
+    "encoder.body.conv0.weight",
+    "encoder.body.norm0.weight",
+    "encoder.body.norm0.bias"
+   ]
+  },
+  {
+   "path": "outputs\\runs\\brisc_reliability_densenet121-concat_s42\\best.pt",
+   "size_mb": 73.6,
+   "sha256": "643ef61a2da1e2594b4b71e248d9f7435c0cd0de383a3ed3cab89161dea27880",
+   "run_info": null,
+   "history_epochs": null,
+   "load_ok": true,
+   "epoch": 27,
+   "val_metric": 0.98399001011625,
+   "state_keys_sample": [
+    "encoder.body.conv0.weight",
+    "encoder.body.norm0.weight",
+    "encoder.body.norm0.bias"
+   ]
+  },
+  {
+   "path": "outputs\\runs\\brisc_reliability_densenet121-concat_s43\\best.pt",
+   "size_mb": 73.6,
+   "sha256": "30c619e9546ea9aa63cb058e6a9aa1261f9742bfc88bc76ab9bfd929ea58c624",
+   "run_info": null,
+   "history_epochs": null,
+   "load_ok": true,
+   "epoch": 25,
+   "val_metric": 0.9880596340508385,
+   "state_keys_sample": [
+    "encoder.body.conv0.weight",
+    "encoder.body.norm0.weight",
+    "encoder.body.norm0.bias"
+   ]
+  },
+  {
+   "path": "outputs\\runs\\brisc_reliability_densenet121-concat_s44\\best.pt",
+   "size_mb": 73.6,
+   "sha256": "568e1212e46890f62f0d4e3aefb0c3eb7120fffd45e1d7621a0965d51f469003",
+   "run_info": null,
+   "history_epochs": 30,
+   "load_ok": true,
+   "epoch": 24,
+   "val_metric": 0.9891109316967777,
+   "state_keys_sample": [
+    "encoder.body.conv0.weight",
+    "encoder.body.norm0.weight",
+    "encoder.body.norm0.bias"
+   ]
+  },
+  {
+   "path": "outputs\\runs\\brisc_reliability_densenet121-reliability_cons0.5_s42\\best.pt",
+   "size_mb": 74.39,
+   "sha256": "012d5469f7a42168d42770baf5dea8465bca16980192fab690fd05ef9b07ad00",
+   "run_info": null,
+   "history_epochs": null,
+   "load_ok": true,
+   "epoch": 19,
+   "val_metric": 0.9837866907858664,
+   "state_keys_sample": [
+    "encoder.body.conv0.weight",
+    "encoder.body.norm0.weight",
+    "encoder.body.norm0.bias"
+   ]
+  },
+  {
+   "path": "outputs\\runs\\brisc_reliability_densenet121-reliability_cons0.5_s43\\best.pt",
+   "size_mb": 74.39,
+   "sha256": "b6bcbff72f19b26ed114c180fd818f964413f30e05dc985f1512721892252bd7",
+   "run_info": null,
+   "history_epochs": 23,
+   "load_ok": true,
+   "epoch": 16,
+   "val_metric": 0.9802570991480791,
+   "state_keys_sample": [
+    "encoder.body.conv0.weight",
+    "encoder.body.norm0.weight",
+    "encoder.body.norm0.bias"
+   ]
+  },
+  {
+   "path": "outputs\\runs\\brisc_reliability_densenet121-reliability_cons0.5_s44\\best.pt",
+   "size_mb": 74.39,
+   "sha256": "a0c1996f22b17311726b09066565f100993147090eb00c0b6758526090a21569",
+   "run_info": null,
+   "history_epochs": null,
+   "load_ok": true,
+   "epoch": 14,
+   "val_metric": 0.9842296098132917,
+   "state_keys_sample": [
+    "encoder.body.conv0.weight",
+    "encoder.body.norm0.weight",
+    "encoder.body.norm0.bias"
+   ]
+  },
+  {
+   "path": "outputs\\runs\\brisc_reliability_densenet121-reliability_s42\\best.pt",
+   "size_mb": 74.39,
+   "sha256": "59400537992cab5f04a981382a1dfa5b4d825be7a323153a79d10f12ec55d375",
+   "run_info": null,
+   "history_epochs": null,
+   "load_ok": true,
+   "epoch": 30,
+   "val_metric": 0.9892120573699857,
+   "state_keys_sample": [
+    "encoder.body.conv0.weight",
+    "encoder.body.norm0.weight",
+    "encoder.body.norm0.bias"
+   ]
+  },
+  {
+   "path": "outputs\\runs\\brisc_reliability_densenet121-reliability_s43\\best.pt",
+   "size_mb": 74.39,
+   "sha256": "2372467de1c8d98e3cc71db2adf093741e7e6a4c33c341726a5d29d68f0cd78e",
+   "run_info": null,
+   "history_epochs": null,
+   "load_ok": true,
+   "epoch": 17,
+   "val_metric": 0.987844724119373,
+   "state_keys_sample": [
+    "encoder.body.conv0.weight",
+    "encoder.body.norm0.weight",
+    "encoder.body.norm0.bias"
+   ]
+  },
+  {
+   "path": "outputs\\runs\\brisc_reliability_densenet121-reliability_s44\\best.pt",
+   "size_mb": 74.39,
+   "sha256": "49af03315a797c706a59cce7d9acf7c06519e70bcd59676877ce169aa1db3dad",
+   "run_info": null,
+   "history_epochs": null,
+   "load_ok": true,
+   "epoch": 14,
+   "val_metric": 0.982557361759771,
+   "state_keys_sample": [
+    "encoder.body.conv0.weight",
+    "encoder.body.norm0.weight",
+    "encoder.body.norm0.bias"
+   ]
+  }
+ ]
+}
