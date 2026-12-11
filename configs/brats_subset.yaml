@@ -1,0 +1,30 @@
+# BraTS subset24 bounded run (16 train / 4 val / 4 test cases, patient-level).
+# Full 200-case protocol: configs/brats_seg.yaml (same code, full manifest).
+experiment:
+  name: brats_subset_unet3d
+  task: brats_seg
+  seed: 42
+  epochs: 30
+  batch_size: 2
+  learning_rate: 0.0003
+  weight_decay: 0.00001
+  patience: 10
+  num_workers: 4
+  amp: true
+  grad_clip: 1.0
+  grad_accumulation: 2
+model:
+  in_channels: 4
+  num_classes: 5
+  base_channels: 16
+  dropout: 0.1
+  modality_dropout_p: 0.0
+loss:
+  seg: dice_ce_multiclass
+data:
+  brats_root: data/raw/BraTS2024
+  split_manifest: data/splits/brats_subset_manifest.json
+  patch_size: [96, 96, 96]
+  samples_per_case: 8
+  foreground_ratio: 0.7
+output_dir: outputs/runs

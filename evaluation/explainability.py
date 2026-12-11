@@ -13,7 +13,8 @@ def gradcam(model, x: torch.Tensor, target_class: int | None = None) -> tuple[np
     classifier with .encoder (baselines). Falls back to last conv via feature map.
     """
     model.eval()
-    x = x.detach().clone().requires_grad_(True)
+    device = next(model.parameters()).device
+    x = x.detach().clone().to(device).requires_grad_(True)
     if hasattr(model, "encode") and hasattr(model, "cls_head"):
         # multitask model: single forward that also returns the feature map
         full = model(x, return_map=True)

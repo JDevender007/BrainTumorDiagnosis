@@ -39,8 +39,10 @@ def collect(runs_dir: Path, split: str = "official_test"):
         if not mf.exists():
             continue
         m = json.loads(mf.read_text())
+        small = run_dir / f"eval_{split}" / "probs_labels.npz"
+        full = run_dir / f"eval_{split}" / "predictions.npz"
         entry = {"run": run_dir.name, "seed": _seed_of(run_dir.name), "metrics": m,
-                 "pred_npz": str(run_dir / f"eval_{split}" / "predictions.npz")}
+                 "pred_npz": str(small if small.exists() else full)}
         groups.setdefault(_group_key(run_dir.name), []).append(entry)
     return groups
 
@@ -78,7 +80,7 @@ def write_tables(rows: list[dict], out_dir: Path):
              "|---|---|---|---|---|---|---|"]
     for r in rows:
         lines.append(f"| {r['group']} | {fmt(r['accuracy'])} | {fmt(r['macro_f1'])} | {fmt(r['ece_15'])} | "
-                     f"{fmt(r['brier'])} | {fmt(r['seg_dice']) if r['seg_dice'][2] else '—'} | {r['n_seeds']} |")
+                     f"{fmt(r['brier'])} | {fmt(r['seg_dice']) if r['seg_dice'][2] else '-'} | {r['n_seeds']} |")
     (out_dir / "table_main_results.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"wrote {out_dir/'table_main_results.md'}")
 

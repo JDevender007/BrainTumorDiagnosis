@@ -20,7 +20,7 @@ def gaussian_noise(x, severity: float, gen: torch.Generator):
 
 def shot_noise(x, severity: float, gen: torch.Generator):
     lam = max(float(severity), 1.0)
-    return _clamp(torch.poisson(x.clamp(0, 1) * lam).float() / lam)
+    return _clamp(torch.poisson(x.clamp(0, 1) * lam, generator=gen).float() / lam)
 
 
 def impulse_noise(x, severity: float, gen: torch.Generator):

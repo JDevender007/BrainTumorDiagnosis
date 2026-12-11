@@ -1,0 +1,149 @@
+{
+ "schema_version": 1,
+ "dataset": "BraTS2024-subset24",
+ "split_level": "patient",
+ "seed": 42,
+ "note": "Evenly-spaced subset of brats_split.json for bounded droplet training (full 200-case run documented as rerun).",
+ "statistics": {
+  "train": {
+   "cases": 16,
+   "patients": 16
+  },
+  "validation": {
+   "cases": 4,
+   "patients": 4
+  },
+  "test": {
+   "cases": 4,
+   "patients": 4
+  }
+ },
+ "splits": {
+  "train": [
+   {
+    "case_id": "BraTS-GLI-02062-100",
+    "patient_id": "BraTS-GLI-02062",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02062-100"
+   },
+   {
+    "case_id": "BraTS-GLI-02072-104",
+    "patient_id": "BraTS-GLI-02072",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02072-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02085-101",
+    "patient_id": "BraTS-GLI-02085",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02085-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02092-105",
+    "patient_id": "BraTS-GLI-02092",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02092-105"
+   },
+   {
+    "case_id": "BraTS-GLI-02093-108",
+    "patient_id": "BraTS-GLI-02093",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02093-108"
+   },
+   {
+    "case_id": "BraTS-GLI-02105-107",
+    "patient_id": "BraTS-GLI-02105",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02105-107"
+   },
+   {
+    "case_id": "BraTS-GLI-02164-101",
+    "patient_id": "BraTS-GLI-02164",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02164-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02196-100",
+    "patient_id": "BraTS-GLI-02196",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02196-100"
+   },
+   {
+    "case_id": "BraTS-GLI-02198-103",
+    "patient_id": "BraTS-GLI-02198",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02198-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02205-104",
+    "patient_id": "BraTS-GLI-02205",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02205-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02209-104",
+    "patient_id": "BraTS-GLI-02209",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02209-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02218-101",
+    "patient_id": "BraTS-GLI-02218",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02218-101"
+   },
+   {
+    "case_id": "BraTS-GLI-02244-102",
+    "patient_id": "BraTS-GLI-02244",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02244-102"
+   },
+   {
+    "case_id": "BraTS-GLI-02247-103",
+    "patient_id": "BraTS-GLI-02247",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02247-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02520-104",
+    "patient_id": "BraTS-GLI-02520",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02520-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02632-104",
+    "patient_id": "BraTS-GLI-02632",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02632-104"
+   }
+  ],
+  "validation": [
+   {
+    "case_id": "BraTS-GLI-02129-100",
+    "patient_id": "BraTS-GLI-02129",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02129-100"
+   },
+   {
+    "case_id": "BraTS-GLI-02132-104",
+    "patient_id": "BraTS-GLI-02132",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02132-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02194-106",
+    "patient_id": "BraTS-GLI-02194",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02194-106"
+   },
+   {
+    "case_id": "BraTS-GLI-02524-105",
+    "patient_id": "BraTS-GLI-02524",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02524-105"
+   }
+  ],
+  "test": [
+   {
+    "case_id": "BraTS-GLI-02063-100",
+    "patient_id": "BraTS-GLI-02063",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02063-100"
+   },
+   {
+    "case_id": "BraTS-GLI-02066-104",
+    "patient_id": "BraTS-GLI-02066",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02066-104"
+   },
+   {
+    "case_id": "BraTS-GLI-02143-103",
+    "patient_id": "BraTS-GLI-02143",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02143-103"
+   },
+   {
+    "case_id": "BraTS-GLI-02609-104",
+    "patient_id": "BraTS-GLI-02609",
+    "case_dir": "data/raw/BraTS2024/BraTS-GLI-02609-104"
+   }
+  ]
+ }
+}
