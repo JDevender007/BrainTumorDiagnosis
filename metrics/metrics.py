@@ -128,13 +128,30 @@ def hd95(pred: np.ndarray, gt: np.ndarray, spacing=(1.0, 1.0, 1.0)) -> float:
     def _surf(a):
         er = ndimage.binary_erosion(a)
         return a & ~er
+    sp = tuple(spacing)[: pred.ndim] if len(spacing) >= pred.ndim else tuple(spacing) + (1.0,) * (pred.ndim - len(spacing))
     ps, gs = _surf(pred), _surf(gt)
-    dt_g = ndimage.distance_transform_edt(~gs, sampling=spacing)
-    dt_p = ndimage.distance_transform_edt(~ps, sampling=spacing)
+    dt_g = ndimage.distance_transform_edt(~gs, sampling=sp)
+    dt_p = ndimage.distance_transform_edt(~ps, sampling=sp)
     d1 = dt_g[ps]
     d2 = dt_p[gs]
     all_d = np.concatenate([d1.ravel(), d2.ravel()])
     return float(np.percentile(all_d, 95))
+
+
+def assd(pred: np.ndarray, gt: np.ndarray, spacing=(1.0, 1.0, 1.0)) -> float:
+    """Average symmetric surface distance (mm). Both-empty=0; one-empty=NaN."""
+    pred = pred.astype(bool); gt = gt.astype(bool)
+    if pred.sum() == 0 and gt.sum() == 0:
+        return 0.0
+    if pred.sum() == 0 or gt.sum() == 0:
+        return float("nan")
+    def _surf(a):
+        return a & ~ndimage.binary_erosion(a)
+    sp = tuple(spacing)[: pred.ndim] if len(spacing) >= pred.ndim else tuple(spacing) + (1.0,) * (pred.ndim - len(spacing))
+    ps, gs = _surf(pred), _surf(gt)
+    dt_g = ndimage.distance_transform_edt(~gs, sampling=sp)
+    dt_p = ndimage.distance_transform_edt(~ps, sampling=sp)
+    return float(0.5 * (dt_g[ps].mean() + dt_p[gs].mean()))
 
 
 def region_dice_3d(pred_labels: np.ndarray, gt_labels: np.ndarray) -> dict:

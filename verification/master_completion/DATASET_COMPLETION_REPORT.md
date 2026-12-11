@@ -1,0 +1,3 @@
+# Dataset Completion Report
+
+Summary of section_06. BRISC 2025: CC BY 4.0 verified (Crossref), counts/splits verified, contamination quantified — COMPLETE except unrecorded acquisition date (paperwork). BraTS 2024: local 200-case copy, patient-level splits verified, subset24 executed; access/licence UNRESOLVED (owner-blocked G3) — PARTIAL. BraTS-Africa/internal/Kaggle pools: present-or-absent documented, EXCLUDED from claims. No downloads/redistribution this phase; data/ gitignored. Evidence: DATASET_PROVENANCE_FINAL.md, DATASET_LICENCE_STATUS.md, BRISC_LEAKAGE_DISCLOSURE.md, BRATS_EVIDENCE_STATUS.md.

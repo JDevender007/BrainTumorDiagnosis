@@ -63,6 +63,34 @@ def mcnemar_test(y_true: np.ndarray, pred_a: np.ndarray, pred_b: np.ndarray) -> 
             "statistic": float(min(b_only, c_only)), "p_value": float(p), "n_discordant": int(n)}
 
 
+def delong_test(y_true: np.ndarray, score_a: np.ndarray, score_b: np.ndarray) -> dict:
+    """Paired DeLong test for two correlated ROC AUCs (binary y_true).
+
+    Uses placement-value (structural components) variance/covariance.
+    Returns AUCs, z, two-sided p (normal approx).
+    """
+    from scipy.stats import norm as _norm
+    y = np.asarray(y_true); a = np.asarray(score_a, float); b = np.asarray(score_b, float)
+    pos, neg = y == 1, y == 0
+    m, n = int(pos.sum()), int(neg.sum())
+    if m == 0 or n == 0:
+        return {"auc_a": float("nan"), "auc_b": float("nan"), "z": float("nan"), "p": float("nan")}
+    def _psi(x, z):  # [m,n] placement kernel with tie=0.5
+        return (x[:, None] > z[None, :]).astype(float) + 0.5 * (x[:, None] == z[None, :])
+    def _components(s):
+        V10 = _psi(s[pos], s[neg]).mean(axis=1)   # per-positive
+        V01 = _psi(s[pos], s[neg]).mean(axis=0)   # per-negative
+        return V10, V01, float(V10.mean())
+    V10a, V01a, auc_a = _components(a)
+    V10b, V01b, auc_b = _components(b)
+    S10 = np.cov(np.vstack([V10a, V10b]), ddof=1) / m if m > 1 else np.zeros((2, 2))
+    S01 = np.cov(np.vstack([V01a, V01b]), ddof=1) / n if n > 1 else np.zeros((2, 2))
+    var = (S10 + S01).sum()
+    z = float((auc_a - auc_b) / np.sqrt(var)) if var > 0 else float("nan")
+    p = float(2 * (1 - _norm.cdf(abs(z)))) if np.isfinite(z) else float("nan")
+    return {"auc_a": float(auc_a), "auc_b": float(auc_b), "z": z, "p": p, "n_pos": m, "n_neg": n}
+
+
 def holm_correct(p_values: dict[str, float]) -> dict[str, dict]:
     items = sorted(p_values.items(), key=lambda kv: kv[1])
     m = len(items)

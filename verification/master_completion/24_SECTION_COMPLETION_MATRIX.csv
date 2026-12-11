@@ -1,0 +1,25 @@
+section,title,status,evidence_file
+1,Project governance,COMPLETE,section_01_*.md
+2,Research contribution,COMPLETE,section_02_*.md
+3,Repository audit,COMPLETE,section_03_*.md
+4,Literature & novelty,PARTIAL,section_04_*.md
+5,Research questions,COMPLETE,section_05_*.md
+6,Dataset provenance,PARTIAL,section_06_*.md
+7,Data architecture,COMPLETE,section_07_*.md
+8,Proposed architecture,PARTIAL,section_08_*.md
+9,Loss functions,PARTIAL,section_09_*.md
+10,Baselines,PARTIAL,section_10_*.md
+11,Training infrastructure,COMPLETE,section_11_*.md
+12,Compute optimization,PARTIAL,section_12_*.md
+13,Experimental design,PARTIAL,section_13_*.md
+14,Metrics,COMPLETE,section_14_*.md
+15,Statistics,COMPLETE,section_15_*.md
+16,Explainability,PARTIAL,section_16_*.md
+17,Quality assurance,COMPLETE,section_17_*.md
+18,Reproducibility,COMPLETE,section_18_*.md
+19,Manuscript,PARTIAL,section_19_*.md
+20,Journal preparation,PARTIAL,section_20_*.md
+21,Repository structure,COMPLETE,section_21_*.md
+22,Deliverables,PARTIAL,section_22_*.md
+23,Phase closure,PARTIAL,section_23_*.md
+24,Scientific integrity,COMPLETE,section_24_*.md

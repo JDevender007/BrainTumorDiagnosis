@@ -1,0 +1,3 @@
+# Metric Verification Report
+
+Summary of §14. 19/19 BRISC classification runs recomputed EXACT (diff 0.0); BRISC seg exact on saved fg/masks; MRRS/ensemble/temperature/selective arithmetic exact; BraTS per-case arithmetic exact + mask-level recompute exact (patch64, diff 0.0) + ASSD added/executed this phase (WT 6.99/TC 11.08/ET 4.20 mm). HD95 2D-spacing bug found+fixed+test-locked. Empty-mask conventions explicit. Evidence: verification/evidence/metric_recomputation.json, verification/submission_release/evidence/brats_mask_recompute.json, verification/master_completion/evidence/master_evidence.json.

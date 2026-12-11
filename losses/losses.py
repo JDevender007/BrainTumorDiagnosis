@@ -73,6 +73,34 @@ def multiclass_dice_ce(logits: torch.Tensor, targets: torch.Tensor, include_back
     return 0.5 * dice + 0.5 * ce
 
 
+def generalized_dice_loss(logits: torch.Tensor, targets: torch.Tensor, include_background: bool = True) -> torch.Tensor:
+    """Multiclass Generalized Dice (Sudre et al.): inverse-volume class weights.
+
+    logits [B,C,...], targets [B,...] long. Returns 1 - weighted Dice in [0,1].
+    """
+    prob = torch.softmax(logits.float(), dim=1)
+    C = logits.shape[1]
+    tgt = F.one_hot(targets.long(), C)
+    # move channel dim to 1 regardless of spatial rank
+    tgt = tgt.movedim(-1, 1).float()
+    dims = tuple(range(2, prob.ndim))
+    inter = (prob * tgt).sum(dim=(0,) + dims)          # [C]
+    denom = (prob + tgt).sum(dim=(0,) + dims)          # [C]
+    if include_background:
+        inter, denom = inter, denom
+    else:
+        inter, denom = inter[1:], denom[1:]
+    gt_vol = tgt.sum(dim=(0,) + dims)  # [C] (already sliced if include_background=False via inter slice? recompute below)
+    if not include_background:
+        gt_vol = tgt.sum(dim=(0,) + dims)[1:]
+    # Sudre weights from GT volumes; classes absent from GT are excluded
+    # (their 1/0 weight would otherwise dominate) — documented behaviour.
+    w = torch.where(gt_vol > 0, 1.0 / (gt_vol + 1e-6), torch.zeros_like(gt_vol))
+    w = w / (w.sum() + 1e-6)
+    gdice = 2.0 * (w * inter).sum() / ((w * denom).sum() + 1e-6)
+    return 1.0 - gdice
+
+
 def tumor_presence_consistency(cls_logits: torch.Tensor, seg_logits: torch.Tensor,
                                no_tumor_index: int = 3, confidence_weighted: bool = False) -> torch.Tensor:
     """Align classifier tumor-presence with segmentation tumor-presence.
