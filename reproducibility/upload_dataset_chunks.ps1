@@ -18,7 +18,7 @@ ssh -i $Key -o BatchMode=yes $Droplet "mkdir -p /shared-docker/brain-tumor/parts
 Get-ChildItem $partsDir | Sort-Object Name | ForEach-Object {
   $n = $_.Name
   $remoteSize = ssh -i $Key -o BatchMode=yes $Droplet "stat -c%s /shared-docker/brain-tumor/parts/$n 2>/dev/null"
-  if ($remoteSize -trim -eq "$($_.Length)") { Write-Host "skip $n (already complete)"; return }
+  if ($null -ne $remoteSize -and $remoteSize.Trim() -eq "$($_.Length)") { Write-Host "skip $n (already complete)"; return }
   scp -i $Key -o BatchMode=yes $_.FullName "${Droplet}:/shared-docker/brain-tumor/parts/$n"
   Write-Host "uploaded $n"
 }

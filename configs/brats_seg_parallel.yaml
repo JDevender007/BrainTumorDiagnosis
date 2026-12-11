@@ -1,0 +1,32 @@
+# BraTS full parallel variant: physical batch 4 x accum 1 (effective batch 4,
+# identical to brats_seg.yaml batch2 x accum2) for concurrent multi-run training
+# on MI300X. All other settings identical to configs/brats_seg.yaml.
+experiment:
+  name: brats_unet3d
+  task: brats_seg
+  seed: 42
+  epochs: 60
+  batch_size: 4
+  learning_rate: 0.0003
+  weight_decay: 0.00001
+  patience: 12
+  num_workers: 2
+  amp: true
+  grad_clip: 1.0
+  grad_accumulation: 1
+model:
+  in_channels: 4
+  num_classes: 5
+  base_channels: 16
+  dropout: 0.1
+  modality_dropout_p: 0.0
+loss:
+  seg: dice_ce_multiclass
+  class_weights: null
+data:
+  brats_root: data/raw/BraTS2024
+  split_manifest: data/splits/brats_split.json
+  patch_size: [96, 96, 96]
+  samples_per_case: 6
+  foreground_ratio: 0.7
+output_dir: outputs/runs
