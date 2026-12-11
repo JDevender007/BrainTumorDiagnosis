@@ -50,10 +50,11 @@ def build_model(arm: str, device):
 
 
 @torch.no_grad()
-def run_condition(model, loader, device, cond_name, sev_idx, seed):
+def run_condition(model, loader, device, cond_name, sev_idx, seed, mc_passes: int = 0):
     model.eval()
     probs_all, labels_all, dice_all = [], [], []
     sig_acc = {k: [] for k in SIGNAL_NAMES}
+    mc_acc = {"mc_entropy": [], "mc_mi": [], "mc_probs": []}
     for bi, batch in enumerate(loader):
         x = batch[0].to(device)
         labels = batch[1].numpy()
@@ -70,6 +71,12 @@ def run_condition(model, loader, device, cond_name, sev_idx, seed):
         sig = compute_signals(out)
         for k in SIGNAL_NAMES:
             sig_acc[k].append(np.asarray(sig[k].cpu(), dtype=np.float64))
+        if mc_passes > 0 and hasattr(model, "predict_mc"):
+            from models.research.uncertainty_module import mc_signals
+            mc = mc_signals(model, batch[0], passes=mc_passes)
+            mc_acc["mc_entropy"].append(mc["mc_entropy"])
+            mc_acc["mc_mi"].append(mc["mc_mi"])
+            mc_acc["mc_probs"].append(mc["mc_mean_probs"].astype(np.float32))
         if masks is not None and out.get("fg_prob") is not None:
             pred = (out["fg_prob"].float()[:, 0].cpu().numpy() > 0.5)
             gt = masks.numpy() > 0
@@ -82,6 +89,10 @@ def run_condition(model, loader, device, cond_name, sev_idx, seed):
         data[f"sig_{k}"] = np.concatenate(sig_acc[k]) if sig_acc[k] else np.array([])
     if dice_all:
         data["dice"] = np.array(dice_all, dtype=np.float64)
+    if mc_acc["mc_entropy"]:
+        data["mc_entropy"] = np.concatenate(mc_acc["mc_entropy"])
+        data["mc_mi"] = np.concatenate(mc_acc["mc_mi"])
+        data["mc_probs"] = np.concatenate(mc_acc["mc_probs"])
     return data
 
 
@@ -92,6 +103,7 @@ def main() -> int:
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--device", default="auto")
     ap.add_argument("--smoke", action="store_true")
+    ap.add_argument("--mc-passes", type=int, default=0, help="if >0, also store MC-dropout mean probs/entropy/MI (clean condition recommended)")
     args = ap.parse_args()
 
     cfg = yaml.safe_load(open(args.config))
@@ -126,7 +138,8 @@ def main() -> int:
         for cond in conditions:
             sev_idx = int(cond.get("severity", 0)) - 1 if cond["name"] != "clean" else 0
             sev_idx = max(sev_idx, 0)
-            data = run_condition(model, loader, device, cond["name"], sev_idx, args.seed)
+            data = run_condition(model, loader, device, cond["name"], sev_idx, args.seed,
+                                 mc_passes=args.mc_passes if cond["name"] == "clean" else 0)
             out_path = out_dir / f"{split_name}__{cond['name']}.npz"
             np.savez_compressed(out_path, **data)
             acc = float((data["probs"].argmax(1) == data["labels"]).mean())

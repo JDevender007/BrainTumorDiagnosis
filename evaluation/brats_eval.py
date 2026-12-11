@@ -75,12 +75,17 @@ def load_case_volume(case, zero_modalities: tuple[str, ...] = ()) -> np.ndarray:
     return np.stack(vols, axis=0)
 
 
-def evaluate_cases(model, cases, device, zero_modalities: tuple[str, ...] = (), patch=(96, 96, 96)) -> dict:
+def evaluate_cases(model, cases, device, zero_modalities: tuple[str, ...] = (), patch=(96, 96, 96), save_masks_dir=None) -> dict:
     per_case = []
     for case in cases:
         vol = load_case_volume(case, zero_modalities)
         gt = _load_volume(case.seg_path).astype(np.int64)
         pred = sliding_window_predict(model, vol, device, patch=patch)
+        if save_masks_dir is not None:
+            import nibabel as nib
+            from pathlib import Path as _P
+            _P(save_masks_dir).mkdir(parents=True, exist_ok=True)
+            nib.save(nib.Nifti1Image(pred.astype(np.int32), affine=np.eye(4)), str(_P(save_masks_dir) / f"{case.case_id}_pred.nii"))
         rd = region_dice_3d(pred, gt)
         entry = {"case_id": case.case_id, "patient_id": case.patient_id, **{k: rd[k] for k in ("WT", "TC", "ET")}}
         for region, labs in REGIONS.items():
@@ -108,6 +113,8 @@ def main() -> int:
     ap.add_argument("--modality-ablation", action="store_true")
     ap.add_argument("--out", default=None)
     ap.add_argument("--device", default="auto")
+    ap.add_argument("--save-masks-dir", default=None, help="if set, save full-modality prediction masks (NIfTI) here")
+    ap.add_argument("--full-only", action="store_true", help="only full-modality evaluation (no ablation configs)")
     args = ap.parse_args()
     device = resolve_device(args.device)
     manifest = json.loads(Path(args.manifest).read_text(encoding="utf-8"))
@@ -118,8 +125,8 @@ def main() -> int:
     model.eval()
     patch = (args.patch,) * 3
     result = {"split": args.split, "checkpoint": args.checkpoint,
-              "full": evaluate_cases(model, cases, device, (), patch)}
-    if args.modality_ablation:
+              "full": evaluate_cases(model, cases, device, (), patch, save_masks_dir=args.save_masks_dir)}
+    if args.modality_ablation and not args.full_only:
         result["modality_ablation"] = {}
         for m in MODALITIES:
             print(f"ablating {m}...", flush=True)
