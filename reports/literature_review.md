@@ -1,0 +1,27 @@
+# Literature Review (Phase 2) — brain tumor cls/seg, multitask, uncertainty, missing modality, leakage
+
+Scope: 2022–2026 prioritized + foundational. Every entry below was verified this phase via Crossref DOI record or arXiv API record (fetched directly); author/title/venue/DOI as in those records. Dataset/metric/patient details are included ONLY where the fetched record/abstract stated them; otherwise marked "not in fetched record" rather than invented.
+
+| # | Paper (verified) | Venue/DOI | Dataset (as recorded) | Relevance / gap it exposes |
+|---|---|---|---|---|
+|L1|Ren, Zou et al. Uncertainty-Informed Mutual Learning for Joint Medical Image Classification and Segmentation|MICCAI 2023, LNCS pp35–45, DOI 10.1007/978-3-031-43901-8_4; arXiv:2303.10049|Public datasets (abstract-level; codecs)|Evidential DL pixel+image confidences; Uncertainty Navigator Decoder; Uncertainty Instructor screens masks for cls. **Occupies generic uncertainty-conditioned cross-task exchange.** Our CUGE must differ by supervision signal (counterfactual utility), not by "using uncertainty".|
+|L2|Yang et al. Structural uncertainty estimation for medical image segmentation|MedIA 2025, DOI 10.1016/j.media.2025.103602|Not in fetched record|Structural (not just pixel) uncertainty — crowded uncertainty-estimation space.|
+|L3|Lee et al. Missing Modality-Aware Calibration for Trustworthy Brain Tumor Segmentation|MICCAI 2026, DOI 10.1007/978-3-032-38079-1_39 (published; prior arXiv noted)|Brain tumor (title-level)|Missing-modality + calibration occupied; our BraTS MDP pilot is incremental, not novel.|
+|L4|Zhao et al. Modality-Adaptive Feature Interaction for Brain Tumor Segmentation with Missing Modalities|MICCAI 2022, DOI 10.1007/978-3-031-16443-9_18|Brain tumor|Modality-adaptive interaction pre-dates us; Proposal C rejected on collision.|
+|L5|Wang et al. Joint learning of 3D lesion segmentation and classification for explainable COVID-19 diagnosis|IEEE TMI 40(9):2463–2476 (2021), DOI 10.1109/TMI.2021.3079709 (via Ren refs)|COVID-19 CT|Joint cls+seg explainability lineage (TMI).|
+|L6|Zhu et al. DSI-Net: deep synergistic interaction network for joint classification and segmentation|IEEE TMI 40(12):3315–3325 (2021), DOI 10.1109/TMI.2021.3083586|Endoscope|Cross-task interaction occupied since 2021.|
+|L7|Kang et al. Thyroid nodule segmentation and classification through intra-and inter-task consistent learning|MedIA 79:102443 (2022), DOI 10.1016/j.media.2022.102443|Thyroid US|Inter-task consistency occupied (our presence-consistency also neutral).|
+|L8|Liu et al. DARE-FUSE: domain aligned evidence guided learning for joint brain tumor MRI segmentation and classification|npj Digital Medicine 9(1):178 (2026), DOI 10.1038/s41746-026-02365-3 (prior phase verified)|Brain tumor MRI joint|Closest joint-task competitor on same task family.|
+|L9|Mehrtash et al. Confidence calibration and predictive uncertainty estimation for deep medical image segmentation|IEEE TMI 39:3868–3878 (2020), DOI 10.1109/TMI.2020.3006437 (via DARE-FUSE refs)|Medical seg|Calibration-under-shift precedent.|
+|L10|Vajjhala et al. Validation Is Not Enough: duplicate-aware frozen-feature benchmark on BRISC 2025|Information 17(11):1175 (2026), DOI 10.3390/info17111175|BRISC 6000; filtered 5477|Duplicate audit τ=4 + visual/ECC precision + DINOv2 probe. Direct overlap (see novelty audit).|
+|L11|Huang et al. Near-duplicate contamination inflates brain MRI benchmark performance: size-matched multi-seed MedNeXt-B study|Front Med 13:1955863 (2026), DOI 10.3389/fmed.2026.1955863|BRISC screened 3781, frozen test 995|Size-matched contaminated-vs-screened causal contrast (acc +0.0261). Direct overlap.|
+|L12|Fateh et al. BRISC dataset paper|Sci Data 13:361 (2026), DOI 10.1038/s41597-026-06753-y|6000 slices|Dataset source; CC BY 4.0; no patient IDs.|
+|L13|Isensee et al. nnU-Net|Nat Methods 18:203–211 (2021)|Multi-dataset|Segmentation baseline standard (not retrained here).|
+|L14|Angelopoulos & Bates. Gentle introduction to conformal prediction|arXiv:2107.07511 (2021)|—|Conformal comparator (implemented Phase 5-extension this cycle).|
+|L15|Gal & Ghahramani MC dropout; Lakshminarayanan ensembles; Guo calibration; Geifman selective|2016/2017 (arXiv records verified prior phases)|—|Uncertainty stack foundations — established, not novel.|
+
+## Synthesis — where a defensible mechanism could still sit
+1. Generic uncertainty-conditioned exchange (L1), synergistic interaction (L6), inter-task consistency (L7), modality-adaptive fusion (L4), missing-modality calibration (L3) are all occupied. Module-combination novelty claims would fail review.
+2. Unoccupied-by-these-records angle: **supervision signal** — exchange weights trained to predict counterfactual downstream-utility (loss reduction from seg features, computed by ablation passes, including under corruption), vs evidential confidence (L1) or IoU-proxy (our falsified gate). This is a narrow, testable difference — incremental-methodological, honestly not guaranteed venue-novel until ablations under full protocol beat concat/attention on pre-declared endpoints (MRRS + corrupted AURC).
+3. Evaluation contributions (leakage replication, threshold sensitivity, conformal-under-corruption) are corroborated by L10/L11 as the active frontier; differentiation is extension, not priority.
+No citation above was invented; papers whose fetched records lacked dataset/metric tables are labelled as such and no metrics are quoted for them.

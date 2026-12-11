@@ -1,0 +1,6 @@
+# Statistical Analysis (consolidated, verified)
+
+Methods in repo: evaluation/statistics.py (paired_bootstrap_ci 2000×, mcnemar_test exact, holm_correct, delong_test), evaluation/research/statistical_tests.py (paired_dice_bootstrap). Units: BRISC image/cluster (never patient — no IDs), BraTS case. Multiple comparisons: Holm over 36 primary comparisons.
+Key results (traced): multitask vs DenseNet-cls p=0.0013 (survives Holm); fusion-vs-fusion ns; consistency p=1.0; disagreement dedup AURC diff +0.006 CI[-0.001,0.015]; DeLong tumor AUC saturated 1.000 (non-estimable) vs DenseNet-cls p=.41 ns. BraTS n=4: no significance claimed. Effect sizes (Cohen dz) + CIs in outputs/statistics/statistics.json.
+Known limitation vs best practice: Vajjhala et al. use group bootstrap over candidate groups; ours is image-level paired bootstrap (partially mitigated by cluster-grouped splits + cluster-aware selective study). Group-bootstrap CIs from stored predictions are a $0 future refinement (Proposal R4).
+New analyses this cycle use stored predictions only: threshold-sensitivity (descriptive, no p-values claimed across thresholds), conformal coverage (descriptive vs nominal). CUGE feasibility: single-seed subset — no statistical test performed or claimed.

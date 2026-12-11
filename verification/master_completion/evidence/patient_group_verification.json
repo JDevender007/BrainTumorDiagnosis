@@ -1,0 +1,65 @@
+{
+ "brats_full": {
+  "path": "data\\splits\\brats_split.json",
+  "per_split": {
+   "train": {
+    "n_cases": 136,
+    "n_patients": 27
+   },
+   "validation": {
+    "n_cases": 32,
+    "n_patients": 6
+   },
+   "test": {
+    "n_cases": 32,
+    "n_patients": 6
+   }
+  },
+  "patient_overlaps": {
+   "train-validation": 0,
+   "train-test": 0,
+   "validation-test": 0
+  }
+ },
+ "brats_subset": {
+  "path": "data\\splits\\brats_subset_manifest.json",
+  "per_split": {
+   "train": {
+    "n_cases": 16,
+    "n_patients": 16
+   },
+   "validation": {
+    "n_cases": 4,
+    "n_patients": 4
+   },
+   "test": {
+    "n_cases": 4,
+    "n_patients": 4
+   }
+  },
+  "patient_overlaps": {
+   "train-validation": 0,
+   "train-test": 0,
+   "validation-test": 0
+  }
+ },
+ "brisc_manifest_patient_fields": [],
+ "brisc_manifest_header": [
+  "relative_path",
+  "filename",
+  "task",
+  "split",
+  "index",
+  "tumor_code",
+  "tumor_label",
+  "plane_code",
+  "plane_label",
+  "sequence",
+  "is_mask",
+  "linked_image",
+  "width",
+  "height",
+  "file_size_bytes",
+  "sha256"
+ ]
+}
