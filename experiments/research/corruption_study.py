@@ -54,7 +54,7 @@ def main() -> int:
                     zs = z / max(T, 1e-6); zs = zs - zs.max(1, keepdims=True)
                     e = np.exp(zs); pt = e / e.sum(1, keepdims=True)
                     key = f"s{seed}:{cond}"
-                    entry[split.split("_")[0]][key] = {
+                    entry["val" if split == "val" else "test"][key] = {
                         "acc": float((probs.argmax(1) == labels).mean()),
                         "ece": compute_ece(probs, labels), "ece_temp": compute_ece(pt, labels),
                         "adaptive_ece": adaptive_ece(probs, labels), "classwise_ece": classwise_ece(probs, labels),

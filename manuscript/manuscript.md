@@ -169,6 +169,8 @@ reduces ECE. Selective prediction is therefore the most defensible
 contribution: abstaining on the highest-entropy decile removes most errors
 (selective risk at 90% coverage ≤0.005 for reliability seed42).
 
+**Cross-task disagreement as a selective signal (new experiments).** We additionally tested whether classifier–segmentation disagreement (peak-presence based; §5.4) as an abstention score — alone or in a validation-fitted logistic model with all signals — beats classification entropy alone for selective prediction under corruption. It does not: validation-corrupted AURC (lower is better) for the all-signals logistic vs cls-entropy alone is 0.130 vs 0.119 (reliability), 0.121 vs 0.110 (concat), 0.097 vs 0.086 (attention), 0.128 vs 0.122 (consistency), averaged over seeds/conditions; on the de-duplicated test (reliability seed42, n=598) the paired AURC difference (all − cls-entropy) is +0.006 with 95% CI [-0.001, +0.015] including 0, point estimate favouring cls-entropy. This extends the MELBA-2026 composite-score negative result to the corruption + decontaminated regime: cross-task disagreement carries no incremental selective value beyond classification uncertainty here. De-duplicated accuracies across all multitask arms lie in 0.965–0.985 (vs 0.976–0.991 full-test), and de-duplicated Dice within 0.004 of full-test Dice per arm, confirming modest (≤1 pt) leakage inflation after cluster-grouped training. Calibration collapses under strong Gaussian noise (val ECE 0.010 clean → 0.632 corrupted for reliability seed42; validation-fitted temperature scaling recovers almost none of it, 0.587), consistent with cross-dataset calibration-transfer cautions.
+
 ## 10. Explainability
 See §6.5 and Fig. 11. Grad-CAM localizes weakly (1.83× uniform lift).
 
@@ -187,9 +189,13 @@ What does hold up: (i) multitask training with a consumed predicted mask and a
 U-Net decoder beats classification-only DenseNet-121 on paired tests;
 (ii) ensembles + temperature scaling + entropy-based abstention provide
 usable selective prediction; (iii) modality-dropout training on BraTS trades
-small clean Dice for large missing-modality gains. Negative results are
-reported as measured; the decontaminated protocol and dedup reporting are
-intended as reusable methodology for BRISC-scale studies.
+small clean Dice for large missing-modality gains. Cross-task disagreement
+adds nothing as an abstention signal beyond classification entropy — alone
+or in a combined logistic model, clean or corrupted, full or de-duplicated
+test — mirroring the MELBA-2026 composite-score finding in a different
+regime. Negative results are reported as measured; the decontaminated
+protocol and dedup reporting are intended as reusable methodology for
+BRISC-scale studies.
 
 ## 13. Limitations
 BraTS results use a 24-case subset (16/4/4) due to dataset size (44.6 GB full local copy exceeds feasible upload within budget); full 200-case training is documented for rerun with the identical code/config. No patient identifiers in BRISC (cluster-grouped image-level splits only);
@@ -210,13 +216,15 @@ Seeded training, committed split manifests, config-per-run provenance
 documented in reproducibility/. Commands: reproducibility/experiment_commands.md.
 
 ## 16. Conclusion
-Under a decontaminated BRISC protocol, reliability-gated fusion and
-tumor-presence consistency do not outperform simpler fusion on clean or
-corrupted data (pre-registered criteria unmet), while multitask segmentation
-supervision, ensembling, temperature scaling and entropy-based selective
-prediction provide measurable, statistically supported benefits. On BraTS,
-modality-dropout training is the robust choice when sequences may be missing.
-All numbers trace to committed run artifacts; no clinical claim is made.
+Under a decontaminated BRISC protocol, reliability-gated fusion,
+tumor-presence consistency, and cross-task-disagreement selective prediction
+do not outperform simpler fusion or classification-entropy abstention on
+clean or corrupted data (pre-registered criteria unmet, paired CIs include
+0), while multitask segmentation supervision, ensembling, temperature
+scaling and entropy-based selective prediction provide measurable,
+statistically supported benefits. On BraTS, modality-dropout training is
+the robust choice when sequences may be missing. All numbers trace to
+committed run artifacts; no clinical claim is made.
 
 ## References
 See references.bib (verified entries only at submission).
