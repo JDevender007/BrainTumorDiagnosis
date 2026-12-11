@@ -1,0 +1,499 @@
+{
+ "repo_root": "D:\\BrainTumorDiagnosis",
+ "branch": "research/novelty-development",
+ "head": "59ef3b2700212e6a7c2308e611160264fc5fe21d",
+ "status": [],
+ "backup_bundle": "D:\\BrainTumorDiagnosis_backup_20261211.bundle (git history; outputs/checkpoints are local-disk gitignored artifacts, listed below)",
+ "models": [
+  "models\\__init__.py",
+  "models\\baselines.py",
+  "models\\encoders.py",
+  "models\\fusion.py",
+  "models\\heads.py",
+  "models\\multitask.py",
+  "models\\unet3d.py"
+ ],
+ "configs": [
+  "configs\\brats_seg.yaml",
+  "configs\\brats_subset.yaml",
+  "configs\\brisc_baselines.yaml",
+  "configs\\brisc_multitask.yaml"
+ ],
+ "losses": [
+  "losses\\__init__.py",
+  "losses\\losses.py"
+ ],
+ "evaluation_modules": [
+  "evaluation\\__init__.py",
+  "evaluation\\aggregate.py",
+  "evaluation\\brats_eval.py",
+  "evaluation\\evaluate.py",
+  "evaluation\\explainability.py",
+  "evaluation\\robustness.py",
+  "evaluation\\selective_eval.py",
+  "evaluation\\statistics.py",
+  "evaluation\\uncertainty.py"
+ ],
+ "datasets_modules": [
+  "datasets\\__init__.py",
+  "datasets\\brats.py",
+  "datasets\\brisc.py",
+  "datasets\\corruptions.py",
+  "datasets\\manifest.py",
+  "datasets\\phash.py"
+ ],
+ "manifest_brisc_cluster": {
+  "path": "data/splits/brisc_cluster_split.json",
+  "statistics": {
+   "n_samples": 5000,
+   "n_clusters": 3311,
+   "largest_cluster": 103,
+   "per_split": {
+    "train": 3499,
+    "val": 750,
+    "test_local": 751
+   },
+   "per_split_class": {
+    "train": {
+     "Glioma": 803,
+     "Meningioma": 930,
+     "No Tumor": 747,
+     "Pituitary": 1019
+    },
+    "val": {
+     "Glioma": 172,
+     "Meningioma": 199,
+     "No Tumor": 160,
+     "Pituitary": 219
+    },
+    "test_local": {
+     "Glioma": 172,
+     "Meningioma": 200,
+     "No Tumor": 160,
+     "Pituitary": 219
+    }
+   }
+  },
+  "split_level": "near_duplicate_cluster (NOT patient-level; no patient IDs in BRISC)"
+ },
+ "manifest_brats_full": {
+  "path": "data/splits/brats_split.json",
+  "statistics": {
+   "total_cases": 200,
+   "total_patients": 39,
+   "cases_per_split": {
+    "train": 136,
+    "validation": 32,
+    "test": 32
+   },
+   "patients_per_split": {
+    "train": 27,
+    "validation": 6,
+    "test": 6
+   }
+  },
+  "split_level": "patient"
+ },
+ "manifest_brats_subset24": {
+  "path": "data/splits/brats_subset_manifest.json",
+  "statistics": {
+   "train": {
+    "cases": 16,
+    "patients": 16
+   },
+   "validation": {
+    "cases": 4,
+    "patients": 4
+   },
+   "test": {
+    "cases": 4,
+    "patients": 4
+   }
+  },
+  "split_level": "patient"
+ },
+ "runs": [
+  {
+   "run": "brats_subset_unet3d_mdp0.3_s42",
+   "best_pt": true,
+   "run_info": false,
+   "config_used": false,
+   "history": true,
+   "eval_val_metrics": false,
+   "eval_official_metrics": false,
+   "probs_labels": false,
+   "full_predictions_npz": false,
+   "brats_eval": true
+  },
+  {
+   "run": "brats_subset_unet3d_s42",
+   "best_pt": true,
+   "run_info": false,
+   "config_used": false,
+   "history": true,
+   "eval_val_metrics": false,
+   "eval_official_metrics": false,
+   "probs_labels": false,
+   "full_predictions_npz": false,
+   "brats_eval": true
+  },
+  {
+   "run": "brats_unet3d_s42",
+   "best_pt": true,
+   "run_info": true,
+   "config_used": false,
+   "history": true,
+   "eval_val_metrics": false,
+   "eval_official_metrics": false,
+   "probs_labels": false,
+   "full_predictions_npz": false,
+   "brats_eval": false,
+   "seed": 42,
+   "device": "cuda"
+  },
+  {
+   "run": "brisc_baseline_cls-convnext_tiny_s42",
+   "best_pt": true,
+   "run_info": true,
+   "config_used": false,
+   "history": true,
+   "eval_val_metrics": true,
+   "eval_official_metrics": true,
+   "probs_labels": true,
+   "full_predictions_npz": false,
+   "brats_eval": false,
+   "official_accuracy": 0.984,
+   "official_macroF1": 0.98507892344825,
+   "seed": 42,
+   "device": "cuda"
+  },
+  {
+   "run": "brisc_baseline_cls-densenet121_s42",
+   "best_pt": true,
+   "run_info": false,
+   "config_used": false,
+   "history": false,
+   "eval_val_metrics": false,
+   "eval_official_metrics": true,
+   "probs_labels": true,
+   "full_predictions_npz": false,
+   "brats_eval": false,
+   "official_accuracy": 0.975,
+   "official_macroF1": 0.9772792110172496
+  },
+  {
+   "run": "brisc_baseline_cls-densenet121_s43",
+   "best_pt": true,
+   "run_info": false,
+   "config_used": false,
+   "history": true,
+   "eval_val_metrics": true,
+   "eval_official_metrics": true,
+   "probs_labels": true,
+   "full_predictions_npz": false,
+   "brats_eval": false,
+   "official_accuracy": 0.981,
+   "official_macroF1": 0.9818858567262841
+  },
+  {
+   "run": "brisc_baseline_cls-densenet121_s44",
+   "best_pt": true,
+   "run_info": false,
+   "config_used": false,
+   "history": true,
+   "eval_val_metrics": true,
+   "eval_official_metrics": true,
+   "probs_labels": true,
+   "full_predictions_npz": false,
+   "brats_eval": false,
+   "official_accuracy": 0.975,
+   "official_macroF1": 0.9764171343373997
+  },
+  {
+   "run": "brisc_baseline_cls-efficientnet_v2_s_s42",
+   "best_pt": true,
+   "run_info": false,
+   "config_used": false,
+   "history": false,
+   "eval_val_metrics": false,
+   "eval_official_metrics": true,
+   "probs_labels": true,
+   "full_predictions_npz": false,
+   "brats_eval": false,
+   "official_accuracy": 0.981,
+   "official_macroF1": 0.9823568606337041
+  },
+  {
+   "run": "brisc_baseline_cls-resnet50_s42",
+   "best_pt": true,
+   "run_info": false,
+   "config_used": false,
+   "history": true,
+   "eval_val_metrics": true,
+   "eval_official_metrics": true,
+   "probs_labels": true,
+   "full_predictions_npz": false,
+   "brats_eval": false,
+   "official_accuracy": 0.98,
+   "official_macroF1": 0.9793752383198682
+  },
+  {
+   "run": "brisc_baseline_cls-swin_t_s42",
+   "best_pt": true,
+   "run_info": false,
+   "config_used": false,
+   "history": false,
+   "eval_val_metrics": false,
+   "eval_official_metrics": true,
+   "probs_labels": true,
+   "full_predictions_npz": false,
+   "brats_eval": false,
+   "official_accuracy": 0.965,
+   "official_macroF1": 0.9668554126422756
+  },
+  {
+   "run": "brisc_reliability_densenet121-attention_s42",
+   "best_pt": true,
+   "run_info": false,
+   "config_used": false,
+   "history": false,
+   "eval_val_metrics": false,
+   "eval_official_metrics": true,
+   "probs_labels": true,
+   "full_predictions_npz": false,
+   "brats_eval": false,
+   "official_accuracy": 0.982,
+   "official_macroF1": 0.9816338812511137,
+   "official_dice": 0.8406669896908588
+  },
+  {
+   "run": "brisc_reliability_densenet121-attention_s43",
+   "best_pt": true,
+   "run_info": false,
+   "config_used": false,
+   "history": true,
+   "eval_val_metrics": true,
+   "eval_official_metrics": true,
+   "probs_labels": true,
+   "full_predictions_npz": false,
+   "brats_eval": false,
+   "official_accuracy": 0.976,
+   "official_macroF1": 0.975835644031296,
+   "official_dice": 0.8552311453578307
+  },
+  {
+   "run": "brisc_reliability_densenet121-attention_s44",
+   "best_pt": true,
+   "run_info": false,
+   "config_used": false,
+   "history": true,
+   "eval_val_metrics": true,
+   "eval_official_metrics": true,
+   "probs_labels": true,
+   "full_predictions_npz": false,
+   "brats_eval": false,
+   "official_accuracy": 0.982,
+   "official_macroF1": 0.9816423006229635,
+   "official_dice": 0.856430814714347
+  },
+  {
+   "run": "brisc_reliability_densenet121-concat_s42",
+   "best_pt": true,
+   "run_info": false,
+   "config_used": false,
+   "history": false,
+   "eval_val_metrics": true,
+   "eval_official_metrics": true,
+   "probs_labels": true,
+   "full_predictions_npz": false,
+   "brats_eval": false,
+   "official_accuracy": 0.985,
+   "official_macroF1": 0.9848010621616142,
+   "official_dice": 0.8573020738806372
+  },
+  {
+   "run": "brisc_reliability_densenet121-concat_s43",
+   "best_pt": true,
+   "run_info": false,
+   "config_used": false,
+   "history": false,
+   "eval_val_metrics": false,
+   "eval_official_metrics": true,
+   "probs_labels": true,
+   "full_predictions_npz": false,
+   "brats_eval": false,
+   "official_accuracy": 0.986,
+   "official_macroF1": 0.9856261446698651,
+   "official_dice": 0.8617351524208662
+  },
+  {
+   "run": "brisc_reliability_densenet121-concat_s44",
+   "best_pt": true,
+   "run_info": false,
+   "config_used": false,
+   "history": true,
+   "eval_val_metrics": true,
+   "eval_official_metrics": true,
+   "probs_labels": true,
+   "full_predictions_npz": false,
+   "brats_eval": false,
+   "official_accuracy": 0.991,
+   "official_macroF1": 0.9907820840925162,
+   "official_dice": 0.8610629442389781
+  },
+  {
+   "run": "brisc_reliability_densenet121-reliability_cons0.5_s42",
+   "best_pt": true,
+   "run_info": false,
+   "config_used": false,
+   "history": false,
+   "eval_val_metrics": false,
+   "eval_official_metrics": true,
+   "probs_labels": true,
+   "full_predictions_npz": false,
+   "brats_eval": false,
+   "official_accuracy": 0.988,
+   "official_macroF1": 0.9878259331354975,
+   "official_dice": 0.858828662556982
+  },
+  {
+   "run": "brisc_reliability_densenet121-reliability_cons0.5_s43",
+   "best_pt": true,
+   "run_info": false,
+   "config_used": false,
+   "history": true,
+   "eval_val_metrics": true,
+   "eval_official_metrics": true,
+   "probs_labels": true,
+   "full_predictions_npz": false,
+   "brats_eval": false,
+   "official_accuracy": 0.982,
+   "official_macroF1": 0.9816609242860719,
+   "official_dice": 0.8477627256579958
+  },
+  {
+   "run": "brisc_reliability_densenet121-reliability_cons0.5_s44",
+   "best_pt": true,
+   "run_info": false,
+   "config_used": false,
+   "history": false,
+   "eval_val_metrics": false,
+   "eval_official_metrics": true,
+   "probs_labels": false,
+   "full_predictions_npz": false,
+   "brats_eval": false,
+   "official_accuracy": 0.989,
+   "official_macroF1": 0.989048134739524,
+   "official_dice": 0.8483262224936301
+  },
+  {
+   "run": "brisc_reliability_densenet121-reliability_s42",
+   "best_pt": true,
+   "run_info": false,
+   "config_used": false,
+   "history": false,
+   "eval_val_metrics": true,
+   "eval_official_metrics": true,
+   "probs_labels": false,
+   "full_predictions_npz": true,
+   "brats_eval": false,
+   "official_accuracy": 0.989,
+   "official_macroF1": 0.9894429470573205,
+   "official_dice": 0.862446737176749
+  },
+  {
+   "run": "brisc_reliability_densenet121-reliability_s43",
+   "best_pt": true,
+   "run_info": false,
+   "config_used": false,
+   "history": false,
+   "eval_val_metrics": false,
+   "eval_official_metrics": true,
+   "probs_labels": true,
+   "full_predictions_npz": false,
+   "brats_eval": false,
+   "official_accuracy": 0.986,
+   "official_macroF1": 0.9862518574614181,
+   "official_dice": 0.8589791392714982
+  },
+  {
+   "run": "brisc_reliability_densenet121-reliability_s44",
+   "best_pt": true,
+   "run_info": false,
+   "config_used": false,
+   "history": false,
+   "eval_val_metrics": false,
+   "eval_official_metrics": true,
+   "probs_labels": true,
+   "full_predictions_npz": false,
+   "brats_eval": false,
+   "official_accuracy": 0.982,
+   "official_macroF1": 0.9831738516515911,
+   "official_dice": 0.8517416275199347
+  }
+ ],
+ "selective_jsons": [
+  "brisc_baseline_cls-convnext_tiny.json",
+  "brisc_baseline_cls-densenet121.json",
+  "brisc_baseline_cls-efficientnet_v2_s.json",
+  "brisc_baseline_cls-resnet50.json",
+  "brisc_baseline_cls-swin_t.json",
+  "brisc_reliability_densenet121-attention.json",
+  "brisc_reliability_densenet121-concat.json",
+  "brisc_reliability_densenet121-reliability.json",
+  "brisc_reliability_densenet121-reliability_cons0.5.json"
+ ],
+ "statistics_file": true,
+ "tables": [
+  "table_brats.md",
+  "table_main_results.md",
+  "table_selective.md"
+ ],
+ "figures": [
+  "fig10_ablation.pdf",
+  "fig11_gradcam.pdf",
+  "fig12_failure_analysis.pdf",
+  "fig1_architecture.pdf",
+  "fig2_workflow.pdf",
+  "fig3_confusion_roc_pr.pdf",
+  "fig6_segmentation_qualitative.pdf",
+  "fig7_calibration_riskcoverage.pdf",
+  "fig8_seg_box.pdf",
+  "fig9_robustness.pdf"
+ ],
+ "manuscript_files": [
+  "build_docx.py",
+  "build_pdf.py",
+  "cover_letter.md",
+  "graphical_abstract.pdf",
+  "graphical_abstract.png",
+  "graphical_abstract.py",
+  "manuscript.docx",
+  "manuscript.md",
+  "manuscript.pdf"
+ ],
+ "verification_files": [
+  "AMD_CLOUD_COST_AND_COMPATIBILITY.md",
+  "CRITICAL_FIXES.md",
+  "DATASET_AUDIT.md",
+  "ENVIRONMENT_AUDIT.md",
+  "EXPERIMENT_AUDIT.md",
+  "FINAL_READINESS_DECISION.md",
+  "FINAL_VERIFICATION_REPORT.md",
+  "LEAKAGE_AND_SPLIT_AUDIT.md",
+  "LITERATURE_AND_NOVELTY_MATRIX.md",
+  "METRIC_RECOMPUTATION.md",
+  "MODEL_AUDIT.md",
+  "REPOSITORY_INVENTORY.md",
+  "REPRODUCIBILITY_CHECKLIST.md",
+  "VERIFICATION_SCORECARD.md"
+ ],
+ "literature_files": [
+  "baseline_comparison.md",
+  "literature_database.csv",
+  "novelty_analysis.md",
+  "references.bib",
+  "related_work.md",
+  "research_gap_matrix.md"
+ ]
+}
