@@ -1,0 +1,18 @@
+# Scientific Contribution Matrix (Phase 3)
+
+| # | Research question | Hypothesis (pre-registered) | Design / dataset / n | Baseline | Result | Statistics | Class | Publication relevance |
+|---|---|---|---|---|---|---|---|---|
+|C1|Leakage impact on BRISC benchmark|Official split is clean|pHash≤6 audit; train 5,000 vs test 1,000; dedup n=598|—|402/1000 near-dup (40.2%), 61 exact; dedup acc −≤1.1pt|Recomputed twice, identical|D Evaluation|Headline: warns all BRISC users; protocol reusable|
+|C2|Multitask vs classification-only|Joint seg supervision improves cls|12 multitask (4 arms×3 seeds) vs DenseNet-cls×3; official test n=1000 + dedup 598|DenseNet-121 cls-only .9770±.0035|Multitask .9800–.9873; Dice .851–.860|Paired p=0.0013 (Holm-surviving)|A Supported|A useful positive; modest magnitude, contaminated ceiling caveated|
+|C3|Reliability gating|Signal gate beats concat/attention clean+corrupted|3 fusion arms×3 seeds; MRRS 30-cell|Concat/attention|acc ties (ns); MRRS .743<.761<.793; gate .53±.007 near-constant|Holm ns|B Falsified|Negative with mechanism (noisy-OR saturation + IoU-target misalignment) — prevents wasted replication|
+|C4|Presence consistency|Consistency loss improves joint learning|Cons arm×3 seeds + corruption selective|Reliability arm|Δacc ≤0.002; MRRS .713<.743|p=1.0 seed42 paired|C Neutral→mild harm corrupted|Neutral finding reported without spin|
+|C5|Disagreement selective signal|Cross-task disagreement beats cls-entropy under corruption|15 runs signals; val-corrupted sev2; dedup test n=598|Cls-entropy AURC|Worse all arms (.130 vs .119 rel. etc.); dedup +0.006|95% CI [-0.001,0.015] incl. 0|B Falsified|Extends MELBA'26 composite negative to corruption+dedup regime|
+|C6|Calibration transfer|Temperature scaling fixes shift miscalibration|Val-fit temp; clean vs Gaussian-noise val|Unscaled ECE|Clean ECE→.006–.014 (works); noise .010→.632, temp .587 (fails)|Exact recompute|B (transfer) falsified / A (clean) supported|Practical warning: clean calibration certificates do not transfer|
+|C7|Uncertainty stratification|MC entropy/ensembles rank errors|MC T=20, 3-seed ensembles; val+test|—|Error AUROC .78–.97 (concat MI .978); ensembles acc .987–.992|Recomputed exact| A Supported (clean)|Supports entropy abstention as defensible selective mechanism|
+|C8|Missing-modality robustness|Modality-dropout training helps missing sequences|BraTS subset24 (16/4/4), patch96; ablations|Standard UNet3D|Clean mean Dice .772 vs .793; zero-T2F .680 vs .529|n=4 test — pilot, no sig. claim|C Neutral-positive (pilot)|Hypothesis-generating only; needs full BraTS|
+|C9|Explainability faithfulness|Grad-CAM localizes tumor|Random-119 (GC) + n=24 GC-vs-GC++|Uniform baseline|GC 3.56× (pituitary 0.94×); GC++ 2.05×<GC 3.01×|Mass-in-mask|C Partial|Honest localization limits; sample-sensitivity disclosed (1.83× convenience)|
+|C10|AUC ranking under saturation|DeLong ranks multitask arms|Tumor-vs-not AUC official test n=1000|DenseNet-cls|All multitask AUC=1.000 → non-estimable; vs DenseNet p=.41|DeLong|D Evaluation|Demonstrates contaminated tests cannot rank systems|
+
+Future directions (E): corruption-trained gate v2; full BraTS; external frozen-checkpoint validation; conformal selective comparator.
+
+Why negatives are useful: each falsification is paired, pre-registered, mechanistically diagnosed, and reproduced across seeds/conditions — they close off three plausible design directions for this benchmark family and redirect effort to what demonstrably works (ensembles/entropy abstention, dedup evaluation, modality-dropout where sequences may miss). Reporting them prevents publication-bias-driven replication of dead ends.
