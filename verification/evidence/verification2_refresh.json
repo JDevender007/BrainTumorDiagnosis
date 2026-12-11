@@ -1,0 +1,197 @@
+{
+ "branch": "research/novelty-development",
+ "head": "b489e1c82598ceff7eff54a3e9874a2875ba0f00",
+ "status": [],
+ "tracked": 184,
+ "brisc_cluster_spans": 0,
+ "brisc_manifest_stats": {
+  "n_samples": 5000,
+  "n_clusters": 3311,
+  "largest_cluster": 103,
+  "per_split": {
+   "train": 3499,
+   "val": 750,
+   "test_local": 751
+  },
+  "per_split_class": {
+   "train": {
+    "Glioma": 803,
+    "Meningioma": 930,
+    "No Tumor": 747,
+    "Pituitary": 1019
+   },
+   "val": {
+    "Glioma": 172,
+    "Meningioma": 199,
+    "No Tumor": 160,
+    "Pituitary": 219
+   },
+   "test_local": {
+    "Glioma": 172,
+    "Meningioma": 200,
+    "No Tumor": 160,
+    "Pituitary": 219
+   }
+  }
+ },
+ "dedup_flags": {
+  "n": 1000,
+  "overlap_count": 402,
+  "overlap_frac": 0.402
+ },
+ "brats_full_patient_violations": 0,
+ "brats_subset_patient_violations": 0,
+ "selective_aggregate_arithmetic": {
+  "reliability::all": {
+   "recomputed": 0.13016064345010603,
+   "stored": 0.13016064345010603,
+   "diff": 0.0
+  },
+  "reliability::single:cls_entropy": {
+   "recomputed": 0.11944796449300034,
+   "stored": 0.11944796449300034,
+   "diff": 0.0
+  },
+  "concat::all": {
+   "recomputed": 0.12126841406087063,
+   "stored": 0.12126841406087063,
+   "diff": 0.0
+  },
+  "concat::single:cls_entropy": {
+   "recomputed": 0.11041167068232084,
+   "stored": 0.11041167068232084,
+   "diff": 0.0
+  },
+  "attention::all": {
+   "recomputed": 0.09711399888827026,
+   "stored": 0.09711399888827026,
+   "diff": 0.0
+  },
+  "attention::single:cls_entropy": {
+   "recomputed": 0.08585047787137279,
+   "stored": 0.08585047787137279,
+   "diff": 0.0
+  },
+  "cons::all": {
+   "recomputed": 0.1278063955017524,
+   "stored": 0.1278063955017524,
+   "diff": 0.0
+  },
+  "cons::single:cls_entropy": {
+   "recomputed": 0.12225646237193327,
+   "stored": 0.12225646237193327,
+   "diff": 0.0
+  }
+ },
+ "primary_paired_test_stored": {
+  "reliability_s42_dedup_aurc_all_minus_cls_entropy": {
+   "aurc_all": 0.011078838751898657,
+   "aurc_single": 0.004824514766164343,
+   "diff_mean": 0.006166664666169213,
+   "ci_low": -0.0008819995903777659,
+   "ci_high": 0.014897832701645384,
+   "n": 598
+  }
+ },
+ "manuscript_phrase_counts": {
+  "state of the art": 0,
+  "clinically validated": 0,
+  "patient-independent": 0,
+  "generalizes across hospitals": 0,
+  "real-world deployment ready": 0,
+  "superior to all": 0,
+  "statistically significant": 0,
+  "clinically ready": 0
+ },
+ "bib_entries": 28,
+ "total_files": 33524,
+ "by_top": {
+  ".gitignore": 1,
+  "environment.yml": 1,
+  "LICENSE": 1,
+  "README.md": 1,
+  "requirements.txt": 1,
+  "compute": 5,
+  "configs": 7,
+  "datasets": 6,
+  "docs": 2,
+  "evaluation": 14,
+  "experiments": 9,
+  "literature": 12,
+  "losses": 4,
+  "manuscript": 45,
+  "metrics": 2,
+  "models": 13,
+  "novelty_development": 4,
+  "outputs": 408,
+  "reproducibility": 7,
+  "research_audit": 3,
+  "supplementary": 1,
+  "tests": 12,
+  "training": 2,
+  "verification": 20,
+  "visualization": 7,
+  "data": 32936
+ },
+ "entry_points": [
+  "datasets\\brats.py",
+  "datasets\\manifest.py",
+  "evaluation\\aggregate.py",
+  "evaluation\\brats_eval.py",
+  "evaluation\\evaluate.py",
+  "evaluation\\selective_eval.py",
+  "experiments\\research\\ablation_study.py",
+  "experiments\\research\\corruption_study.py",
+  "experiments\\research\\evaluate_proposed.py",
+  "experiments\\research\\selective_study.py",
+  "experiments\\research\\train_proposed.py",
+  "experiments\\run.py",
+  "experiments\\run_brats.py",
+  "manuscript\\build_docx.py",
+  "manuscript\\build_pdf.py",
+  "manuscript\\graphical_abstract.py",
+  "visualization\\figures.py"
+ ],
+ "largest_mb": [
+  {
+   "path": "outputs\\pullback\\checkpoints.tar.gz",
+   "mb": 1288.4
+  },
+  {
+   "path": "outputs\\runs\\brisc_reliability_densenet121-reliability_s42\\eval_official_test\\predictions.npz",
+   "mb": 178.6
+  },
+  {
+   "path": "data\\external\\kaggle_brain_tumor\\brain-tumor-mri-dataset.zip",
+   "mb": 155.8
+  },
+  {
+   "path": "outputs\\runs\\brisc_baseline_cls-convnext_tiny_s42\\best.pt",
+   "mb": 112.1
+  },
+  {
+   "path": "outputs\\pullback\\outputs\\runs\\brisc_baseline_cls-convnext_tiny_s42\\best.pt",
+   "mb": 112.1
+  },
+  {
+   "path": "outputs\\runs\\brisc_baseline_cls-swin_t_s42\\best.pt",
+   "mb": 111.2
+  },
+  {
+   "path": "outputs\\pullback\\outputs\\runs\\brisc_baseline_cls-swin_t_s42\\best.pt",
+   "mb": 111.2
+  },
+  {
+   "path": "outputs\\runs\\brisc_baseline_cls-resnet50_s42\\best.pt",
+   "mb": 96.5
+  },
+  {
+   "path": "outputs\\pullback\\outputs\\runs\\brisc_baseline_cls-resnet50_s42\\best.pt",
+   "mb": 96.5
+  },
+  {
+   "path": "outputs\\runs\\brisc_baseline_cls-efficientnet_v2_s_s42\\best.pt",
+   "mb": 82.9
+  }
+ ]
+}

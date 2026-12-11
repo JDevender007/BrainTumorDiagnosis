@@ -19,3 +19,6 @@ BRISC (Sci Data 2026, DOI verified Crossref, CC-BY), nnU-Net (Nat Methods 2021, 
 | BRISC benchmark papers | Same dataset/task | Cluster-grouped split + dedup reporting (40.2% test overlap quantified) | Manifest + recomputation evidence |
 
 **Verdict:** Novelty as architecture = NOT SUPPORTED (honestly withdrawn). Novelty as evaluation protocol + negative-result documentation = supported by evidence. Manuscript framing matches this (no SOTA/superiority claims — grep-verified).
+
+## Update 2026-12-11 (second audit)
+Literature expanded (novelty phase): literature_matrix.csv (26 records), novelty_comparison.csv, updated_related_work.md, citation_verification.md, rejected_novelty_claims.md. Guo et al. (arXiv:1706.04599) and Geifman & El-Yaniv (arXiv:1705.08500) verified and added to references.bib (now 28 entries). Closest prior work: MELBA 2026 glioma task-aware UQ (composite negative), EGTA-KD/TED (MedIA uncertainty fusion), FedTumor seg-guided head, Kaliaperumal degradation UQ, MMA-LTS. Novelty verdict unchanged: architecture claim rejected; protocol/evaluation contribution stands. ResNet/DenseNet/BraTS-benchmark DOIs remain indirect-provenance (direct re-verify pending, CRITICAL_FIXES F2).

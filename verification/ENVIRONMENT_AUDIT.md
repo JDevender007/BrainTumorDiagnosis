@@ -19,3 +19,6 @@ Evidence: `evidence/env_models_checkpoints.json` (local), `reproducibility/amd_e
 
 ## Clean-environment verdict
 PARTIAL: documented commands were executed successfully on two real environments, but a from-scratch clean install was not repeated during this audit. Exact setup: `reproducibility/installation_commands.sh`.
+
+## Update 2026-12-11 (second audit)
+Local env unchanged (py3.13.14, torch2.11+cu128, RTX3050). Test suite now **27 passed** (14 prior + 13 research). Droplet session Dec 11 re-verified ROCm/torch (MI300X, 2.15+rocm10.2, fwd/bwd/AMP) then gracefully powered off (SSH poweroff exit 0; console Offline + SSH timeout double-verified this audit). Balance verified live: $85.41 available, expiry Dec 28 2026. Clean-env reinstall still not executed (PARTIAL stands).

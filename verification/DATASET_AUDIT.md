@@ -27,3 +27,6 @@ Not on disk. No access/licence verified. No external-validation claim made. Corr
 
 ## Limitations (all datasets)
 No patient-level independence for 2D tasks; BRISC masks single-annotator-pipeline (expert-reviewed per paper); BraTS subset test n=4 cases.
+
+## Update 2026-12-11 (second audit)
+Counts/manifests unchanged (BRISC cluster manifest, BraTS full+subset). Dedup flags recomputed and saved (outputs/research_selective/dedup_flags.npz: overlap 402/1000). Dedup metrics now computed for **all** multitask arms (outputs/tables/table_dedup_all_arms.md). BraTS subset24 manifest patient-disjoint re-verified (0 violations). Licences: BRISC CC-BY verified; BraTS local licence still undocumented in-repo (stands).

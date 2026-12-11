@@ -22,3 +22,6 @@ experiments/run.py, experiments/run_brats.py, evaluation/evaluate.py, evaluation
 
 ## Critical files
 `models/multitask.py`, `models/encoders.py`, `models/fusion.py`, `losses/losses.py`, `training/trainer.py`, `datasets/brisc.py`, `datasets/manifest.py`, `datasets/brats.py`, `evaluation/evaluate.py`, `evaluation/selective_eval.py`, `experiments/run.py`, `data/splits/brisc_cluster_split.json`, `data/splits/brats_split.json`, `data/splits/brats_subset_manifest.json`.
+
+## Update 2026-12-11 (second audit)
+Branch now `research/novelty-development` @b489e1c; tracked files 184 (was 104). New trees: models/research/, losses/research/, evaluation/research/, experiments/research/, visualization/research/, tests/research/, configs/research/, novelty_development/. Total files 33,524. Hardcoded-path/secret/TODO scans re-run: only droplet IP in ops scripts; no secrets. Entry points now incl. experiments/research/evaluate_proposed.py (all --help verified in build phase).

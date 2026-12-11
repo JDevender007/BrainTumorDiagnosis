@@ -21,3 +21,6 @@ Evidence: `evidence/leakage_recomputation.json` (recomputed 2026-12-11 from mani
 - Train/official-test leakage: **HIGH inherent**, transparently reported with dedup subset; relative arm comparisons under identical leakage conditions remain interpretable, absolute values must carry the caveat (manuscript §6.1 does).
 - BraTS: **LOW** (patient-disjoint verified; subset selection evenly-spaced within each split, no cross-split case reuse — verified by manifest construction).
 - Internal/Kaggle pools: **NOT USED** (would be HIGH risk if treated as independent external sets; correctly excluded).
+
+## Update 2026-12-11 (second audit)
+Recomputed: BRISC cluster spans = 0; dedup overlap 402/1000 (saved flags); BraTS patient violations = 0 (full+subset). Dedup accuracy/Dice now reported for **all** multitask arms (outputs/tables/table_dedup_all_arms.md): dedup acc .965–.985 vs full .976–.991. Risk ratings unchanged (train/val LOW; train↔test HIGH inherent, mitigated by reporting).

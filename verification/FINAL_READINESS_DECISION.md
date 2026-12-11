@@ -1,26 +1,20 @@
-# Final Readiness Decision
+# Final Readiness Decision (second audit)
 
-## Decision: READY AFTER MINOR FIXES
-
-Not "READY FOR SUBMISSION" unconditionally, and not "NOT READY". The research package is scientifically defensible today (honest negative reliability/consistency results, decontaminated protocol, exact metric recomputation, complete BRISC experiment matrix), conditional on five minor, bounded fixes (CRITICAL_FIXES F1–F6 subset) that require no new training:
-
-1. Destroy droplet (owner decision) to stop reservation billing — data already pulled+verified.
-2. Verify two excluded citations (temperature scaling; selective classification) or keep them uncited-as-named-methods.
-3. Journal-formatted PDF with embedded figures (current PDF is text-only fallback).
-4. Fold fig8/10/11/12 generators into repo; fill cover-letter author block.
-5. Pull cons_s44 predictions (1 file) or footnote stored-only status.
+## Decision: READY AFTER MINOR FIXES (unchanged class, narrower blockers)
 
 ## Evidence summary
-- PASS 17 · PARTIAL 15 · FAIL 0 · NOT VERIFIED 2 sub-items (current AMD balance; cons_s44 recompute) — see VERIFICATION_SCORECARD.md.
-- Headline metrics independently recomputed exact (classification 18/18 testable runs, segmentation s42 exact, MRRS/ensemble/temperature/McNemar exact).
-- No patient-level claim for BRISC; BraTS patient split verified 0 overlap; test selection hygiene verified in code + queue logs.
-- Novelty: architecture-novelty NOT supported (gate falsified by own MRRS evidence, reported honestly); protocol/evaluation contribution supported.
+- PASS 18 · PARTIAL 14 · FAIL 0 · NOT VERIFIED 0 standalone (sub-items inside PARTIALs) — see VERIFICATION_SCORECARD.md.
+- **19/19 BRISC classification runs recompute exactly** from saved predictions; segmentation/MRRS/ensemble/temperature/selective aggregates exact; BraTS arithmetic exact.
+- Research-phase selective experiments complete and honestly negative (H-D falsified, CIs include 0); dedup metrics now reported for all arms.
+- Droplet OFF double-verified (console Offline + SSH timeout); balance verified live: **$85.41 available, expiry Dec 28, 2026**.
+- Manuscript claims grep-clean (0 forbidden phrases); literature 28 bib entries (Guo + Geifman now verified from API records).
 
-## Blockers to unconditional readiness
-- PDF/journal formatting + author block (cosmetic-submission, not scientific).
-- Two citations unverified (reference integrity).
-- Droplet financial decision outstanding (reservation billing while off; credit expiry Dec 28, 2026).
-- BraTS at subset scale (n=4 test cases) — manuscript already scopes all BraTS claims accordingly; full run optional (F8).
+## Remaining blockers to unconditional READY FOR SUBMISSION
+1. Droplet destroy decision (reservation billing ~$0.9/hr while off; data safe locally either way).
+2. Direct DOI verification for 3 entries (ResNet, DenseNet, BraTS-benchmark) — minor.
+3. Journal PDF formatting + cover-letter author block.
+4. Fold remaining figure generators into repo; delete pullback duplicate tar.
+5. Optional: full BraTS (needs spend approval); clean-env rerun.
 
 ## Deadline statement
-All above minor fixes are achievable well before 26 December 2026 with no GPU spend except optionally F8. No blocker requires new BRISC training.
+All blockers above are achievable before 26 December 2026 with **zero GPU spend** (except optional F6 BraTS-full). No scientific blocker remains: the paper's claims match its evidence, including its negative results.

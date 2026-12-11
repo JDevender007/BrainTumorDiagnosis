@@ -27,3 +27,6 @@ Seeds recorded per run (run_info.json). Nondeterministic ops: CUDA/ROCm convolut
 - Clean-environment (fresh venv/container) end-to-end rerun not performed in audit window — PARTIAL.
 - Fig8/10/11/12 scripts not committed to repo (outputs exist); fold them into visualization/figures.py before submission for full figure reproducibility.
 - requirements.txt intentionally leaves torch unpinned (per-hardware installs documented) — exact versions recorded in evidence JSON + amd_environment.md instead of a lockfile.
+
+## Update 2026-12-11 (second audit)
+New commands verified: `python -m experiments.research.evaluate_proposed --arm reliability --seed 42 --smoke` (droplet PASS full runs), `python -m experiments.research.selective_study` (local PASS), `corruption_study` (PASS after split-key fix), `ablation_study` (PASS), `visualization.research` figures (PASS), `manuscript.build_docx/build_pdf` (PASS; PDF reportlab fallback). Tests: 27 passed. Clean-env from-scratch rerun still not executed (PARTIAL stands). Fig8/10/11/12 generators remain session scripts (outputs exist) — fold into figures.py (CRITICAL_FIXES F4).

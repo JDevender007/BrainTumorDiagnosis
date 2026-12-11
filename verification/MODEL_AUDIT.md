@@ -27,3 +27,6 @@ Evidence: `evidence/env_models_checkpoints.json` (probes with pretrained=False, 
 ## Issues
 - MEDIUM: ViT/SimCLR absent vs Phase-5 checklist of predecessor prompt — exclusions are documented in literature/baseline_comparison.md and manuscript limitations; not hidden defects.
 - LOW: SegDecoderUNet channel halving heuristic (`max(base, cin//2)`) is backbone-specific in effect; verified shapes for DenseNet (default) — other encoders fall back to lightweight decoder by design.
+
+## Update 2026-12-11 (second audit)
+Research modules added and tested: models/research/{proposed_model,reliability_estimator,selective_prediction,uncertainty_module,feature_fusion}.py. Selective signals use **peak presence** (max fg) — noisy-OR saturation flaw found by tests and documented (losses/research/proposed_losses.py). All prior encoder/multitask probes stand (unchanged code); checkpoint spot-hash identical to first-audit registry. ViT/SimCLR still absent (documented).

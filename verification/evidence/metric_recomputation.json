@@ -205,7 +205,17 @@
    "match": true
   },
   "brisc_reliability_densenet121-reliability_cons0.5_s44": {
-   "status": "no-local-predictions"
+   "n": 1000,
+   "acc_recomputed": 0.989,
+   "acc_stored": 0.989,
+   "acc_diff": 0.0,
+   "macroF1_recomputed": 0.989048134739524,
+   "macroF1_stored": 0.989048134739524,
+   "ece_recomputed": 0.008319834738969845,
+   "ece_stored": 0.008319834738969845,
+   "brier_recomputed": 0.01929209665647148,
+   "brier_stored": 0.01929209665647148,
+   "match": true
   },
   "brisc_reliability_densenet121-reliability_s42": {
    "n": 1000,

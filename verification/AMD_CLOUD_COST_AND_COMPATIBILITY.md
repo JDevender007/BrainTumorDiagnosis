@@ -1,22 +1,21 @@
-# AMD Cloud Cost and Compatibility
+# AMD Cloud Cost and Compatibility (second audit)
 
-## Verified facts (2026-12-10/11, with evidence)
-- Account: AMD AI Developer Program member (Devender J, Builder 500 pts) — seen logged-in in console during build.
-- Credit: **$100.00 available, expiry 2026-12-28** (billing page 2026-12-11 morning: Credits applied $13.25, Available $86.75). **Current balance NOT re-verified in this audit** (browser logged out; droplet OFF).
-- Droplet: `brain-tumor-research` (628527192), ATL1, plan gpu-mi300x1-192gb-devcloud: 1× MI300X 192 GB (gfx942, 191 GB usable reported), 20 vCPU, 240 GB RAM, 720 GB boot NVMe.
-- Price: **$1.99/GPU/hr** (console total-cost + billing). Storage/network pricing: **not separately verified** (boot disk included in droplet; no volumes purchased).
-- Image: PyTorch 2.15.0 (ROCm 10.2) Ubuntu 24.04 marketplace container `rocm/pytorch:rocm10.2.0_ubuntu26.04_py3.14_pytorch_release_2.15.0`; torch 2.15.0+rocm10.2.0, Python 3.14.4 in container. Verified smoke: cuda(HIP) available, fwd/bwd, AMP, checkpoint save/restore — full training executed (19 runs).
-- Billing while off: inferred ~$0.9/hr reservation (billing total $13.25 vs ~$4.9 on-time Dec 10) — provider dialog confirms billing continues while off; destroy stops billing. **Exact off-rate NOT VERIFIED** (no tariff page fetched).
-- Spend estimate to date: $13.25 verified (Dec 11 AM) + Dec 11 session ~1.8 h on (~$3.6) + off-reservation since. Remaining ≈ $80±3 (estimate only; verify in console).
+## Verified live this audit (2026-12-11, browser console, logged-in session)
+- **Available Credits: $85.41** (of $100; $14.59 used), expiry **December 28, 2026** (billing page line-item).
+- Droplet `brain-tumor-research` (628527192): status **Offline** (console) + SSH timeout — double-verified OFF. It was powered on/off in sessions Dec 10–11; last shutdown via graceful SSH `poweroff`.
+- Plan/price (verified Dec 10): gpu-mi300x1-192gb-devcloud, $1.99/GPU/hr, ATL1. Boot disk included; no volumes purchased.
+- GPU/ROCm (verified Dec 10–11 on the actual instance): MI300X VF gfx942, 191 GB usable, ROCm 10.2, torch 2.15.0+rocm10.2.0 (py3.14 container), fwd/bwd/AMP/checkpoint-restore OK; 19 training runs + selective inference executed.
+- Storage/network pricing: **NOT VERIFIED** (no tariff page fetched; no storage purchases made).
 
-## Current state
-Droplet **powered off gracefully via SSH `poweroff`** at end of final session (verified: SSH timeout + console Offline at that time). SSH key `braintumor-devcloud-2026` (local private key path recorded in reproducibility/amd_environment.md; never commit private key).
+## Billing-while-off warning (quantified from billing snapshots)
+Dec 10 on-time ≈2.4 h ($4.9) vs $13.25 total by Dec 11 AM ⇒ powered-off reservation ≈ $0.9/h inferred. Dec 11 session +$1.34 net by this audit's check ($14.59 total). Leaving the droplet off until Dec 28 expiry would burn ≈$0.9×24×17 ≈ $367 > remaining credit → auto-destroy at exhaustion (provider notice: destroyed after credit used, no payment method on file). **All artifacts (21 checkpoints, signals, metrics) are already pulled + hash-verified locally, so destroying now loses nothing.**
 
-## Manual checks for the owner (exact next actions)
-1. Log in at devcloud.amd.com → Billing: confirm Available Credits + expiry date.
-2. Droplet page: confirm status Offline; note any "destroyed after credit used" warnings.
-3. Decide: **destroy** (stops reservation billing; all artifacts already pulled+verified locally) vs keep off (burns ~$0.9/hr until Dec 28 expiry/credit exhaustion, then auto-destroy risk).
-4. If powering on again: estimate hours × $1.99 first; keep ≥$10 reserve; shut down via SSH `poweroff` when SSH responsive.
+## Spending safeguards (standing)
+- No power-on without explicit user approval + cost estimate (done for research inference session Dec 11).
+- Single droplet only; reserve ≥$10 intended; alerts at $25/50/75/90 of $100.
+- Shutdown via SSH `poweroff` when responsive (provider-recommended); console Turn Off only when SSH unreachable (used once under load; provider tries graceful first either way).
 
-## Compatibility risks
-ROCm-specific: MIOpen kernel warnings harmless; no CUDA-only ops in code (HIP abstraction verified). Container pip installs (sklearn/scipy/nibabel) not persisted across droplet destruction — reinstall script in reproducibility/installation_commands.sh.
+## Next actions (owner)
+1. Confirm balance/expiry in console (done this audit ✓ — re-check before any future power-on).
+2. **Destroy droplet** to stop reservation billing (data verified local) — or explicitly accept burn until Dec 28.
+3. If ever powering on again: re-verify GPU/ROCm on the instance first (do not assume), estimate hours × $1.99, pull data, power off same session.

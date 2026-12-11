@@ -19,3 +19,6 @@ Identical split manifest, preprocessing, augmentation (train-only), epochs/batch
 - cons_s44 prediction file not pulled locally (metrics.json present; probs on droplet) — recompute pending.
 - BraTS runs: patch-level val Dice for selection; full-volume test Dice only at final eval ✓ correct order.
 - No experiment-tracking server (MLflow absent by design); provenance via per-run config_used.yaml/run_info.json/training_history.json — sufficient for this scale.
+
+## Update 2026-12-11 (second audit)
+New experiments executed (MI300X, Dec 11): evaluate_proposed inference for 12 multitask runs + DenseNet-cls (clean+6 corruptions, val+test) → outputs/research_selective/*/ (*.npz signals, 178 files pulled local). Abstention/temperature fitted on validation-clean only (selective_study.py); corruption calibration in corruption_calibration.json. Checkpoint registry unchanged (no retraining; best.pt hashes spot-identical). cons_s44 predictions pulled → recompute now complete 19/19.

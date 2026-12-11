@@ -1,32 +1,31 @@
-# Final Verification Report — BrainTumorDiagnosis (clean-slate project)
+# Final Verification Report — BrainTumorDiagnosis (second independent audit)
 
-Date: 2026-12-11 · Auditor mode: independent, evidence-based, read-only (no project files edited; only this `verification/` tree created; no GPU training launched; droplet remained OFF; no credits spent)
-Repository: `D:\BrainTumorDiagnosis`, branch `main`, HEAD `dfd8bd4238ca8967636857d64f690566dd17eda3` ("docs: cover letter results sentence…", 2026-12-11), working tree clean at audit start (104 tracked files).
-Environment for audit: Python 3.13.14 (global), torch 2.11.0+cu128, RTX 3050 Laptop 4 GB. AMD droplet evidence is historical (verified 2026-12-10/11, see AMD report) — droplet was OFF throughout this audit.
+Date: 2026-12-11 (second audit, after novelty-development phase) · Mode: read-only (only `verification/` outputs written; no droplet power-on, no credits spent, no training)
+Repository: `D:\BrainTumorDiagnosis`, branch `research/novelty-development`, HEAD `b489e1c82598ceff7eff54a3e9874a2875ba0f00`, tree clean at audit start (184 tracked files).
+Audit env: Python 3.13.14, torch 2.11.0+cu128, RTX 3050 Laptop 4 GB. Droplet (brain-tumor-research, MI300X) verified OFF this audit (console Offline + SSH timeout) without powering on.
 
 ## Executive summary
-The project is a coherent, tested, config-driven research codebase whose headline BRISC results **recompute exactly** from saved predictions (18/18 locally testable runs, diff = 0.0), whose segmentation/MRRS/ensemble arithmetic verifies exactly, and whose statistics spot-checks reproduce. The central reliability-gate hypothesis is **honestly falsified by the project's own evidence** (MRRS 0.743 < concat 0.761 < attention 0.793; gate SD 0.007) and the manuscript now reports this. Principal residual risks are (1) inherent BRISC train↔test near-duplicate overlap (40.2%) making official-test absolutes optimistic — mitigated by de-duplicated reporting, (2) BraTS evidence at subset scale (24 cases, test n=4), (3) two literature citations deliberately excluded as unverified, and (4) submission polish (journal PDF formatting, author block, git push, droplet destroy decision).
+Since the first verification (PASS 17/PARTIAL 15), the project completed its pre-registered selective-prediction experiments on the MI300X (12 multitask runs × clean+6 corruptions, signals pulled locally), pulled the last missing prediction file, and updated the manuscript. **All 19 BRISC classification results now recompute exactly from saved predictions.** The new headline scientific finding is a second honest negative: cross-task disagreement does **not** improve selective prediction over classification entropy (val-corrupted AURC worse in all 4 arms; dedup paired CI includes 0), extending MELBA-2026's composite-score negative result to the corruption+decontaminated regime. Principal residual risks remain: inherent BRISC train↔test overlap (40.2%, dedup-reported), BraTS subset scale (n=4 test), journal PDF/authorship polish, and the droplet destroy decision (reservation billing while off; balance verified live at $85.41).
 
-**Readiness: READY AFTER MINOR FIXES** (see FINAL_READINESS_DECISION.md). Not unconditional READY FOR SUBMISSION.
+**Readiness: READY AFTER MINOR FIXES** (unchanged decision class; blockers narrower — see FINAL_READINESS_DECISION.md).
 
-## Scope & methods
-Phases 1–17 executed in dependency order. Evidence artifacts in `verification/evidence/`: `inventory.json`, `env_models_checkpoints.json`, `metric_recomputation.json`, `leakage_recomputation.json`, `qc/` overlays, plus logs recorded in ENVIRONMENT_AUDIT.md. Test suite: `pytest tests -q -p no:cacheprovider` → **14 passed**. Model probes used `pretrained=False` (no weight downloads). Metrics recomputed offline from saved `probs/labels[/fg/masks]` files; nothing was retrained.
+## Methods & evidence
+Evidence regenerated this audit: `evidence/inventory.json` (refresh), `evidence/metric_recomputation.json` (rerun — now 19/19 exact), `evidence/verification2_refresh.json` (manifest integrity, dedup flags 402/1000, BraTS 0 violations, selective aggregate arithmetic diffs 0.0, manuscript phrase grep = 0 hits, bib=28 entries), checkpoint spot-hash verified identical to first-audit registry. Test suite: **27 passed** (14 prior + 13 research). No retraining; selective signals recomputed offline from stored probs (selective_results.json aggregates verified arithmetically exact).
 
 ## Key answers
-1. **Runs from clean environment?** PARTIAL — commands/entry points verified and executed on two real environments (local CUDA + AMD ROCm droplet, Dec 10–11); a from-scratch clean-env rerun was not performed during this audit (see REPRODUCIBILITY_CHECKLIST).
-2. **Datasets correctly identified/documented/separated?** PASS for BRISC/BraTS separation and roles; PARTIAL for licenses (BRISC CC-BY verified; BraTS local-copy licence/access undocumented in repo).
-3. **Leakage/split problems?** Train/val cluster-grouped with verified zero cluster spanning; **official train↔test near-dup overlap 40.2% is inherent to BRISC's official split** (HIGH for absolute claims, handled by dedup reporting). No patient-level claim for BRISC (correctly). BraTS patient overlap recomputed = 0.
-4. **Models match stated architectures?** PASS for implemented models (probes + param counts + checkpoint loads). ViT-B/16 and SimCLR are **not implemented** (documented exclusions, not hidden).
-5. **Training/selection/testing correct?** PASS — selection on validation macro-F1 only (trainer code), test evaluated via separate CLI after training; resume exercised twice in practice (power-off interruptions).
-6. **Metrics reproducible from saved predictions?** PASS — exact recomputation for 18/19 BRISC runs (cons_s44 prediction file not yet pulled locally; its stored metrics are consistent with the pulled pattern but recompute is pending — NOT VERIFIED for that one run).
-7. **Suitable classification/segmentation metrics?** PASS — full suite incl. per-class, AUC/AP, MCC/κ, ECE/Brier/NLL; Dice/IoU/sens/spec/precision + empty-mask handling; BraTS WT/TC/ET Dice+HD95 arithmetic verified (mask-level recompute not possible: BraTS prediction masks not saved — PARTIAL).
-8. **Uncertainty/calibration/explainability/robustness/external claims supported?** Uncertainty/calibration arithmetic PASS (exact); explainability PARTIAL (n=59 first-slice subset, lift 1.83×); robustness PASS arithmetic/protocol with shot-noise determinism bug found+fixed pre-audit and verified; **no external-validation claim is made** (correctly) — dedup subset only.
-9. **Novelty distinct?** PARTIAL — narrowed, honest framing: contributions are protocol + evaluation + falsified-gate negative result + selective prediction; no architecture-novelty claim survives contact with prior art, and the manuscript does not make one.
-10. **Reproducible & manuscript-ready?** PARTIAL → READY AFTER MINOR FIXES (see decision file).
-11. **Must fix before Dec 26:** verify 2 citations; pull cons_s44 predictions & recompute; journal PDF formatting; author block; destroy-or-keep droplet decision (reservation billing while off); optional BraTS full run.
+1. **Clean-environment run?** PARTIAL (unchanged) — commands executed on local CUDA + AMD ROCm envs; from-scratch reinstall not repeated.
+2. **Datasets identified/licensed/separated?** PARTIAL — BRISC CC-BY verified, BraTS labels verified; BraTS local licence/access still undocumented in-repo.
+3. **Leakage?** Train/val cluster-clean (0 spanning clusters, recomputed); official train↔test 40.2% near-dup (unchanged, dedup now reported **for all arms**: dedup acc .965–.985, Dice within .004 of full).
+4. **Models match docs?** PASS — plus new research modules (signals/abstention) tested (27 tests); ViT/SimCLR still absent (documented).
+5. **Training/selection/testing correct?** PASS — unchanged protocol; selective thresholds/temperature fitted on validation only (new experiments audited for this).
+6. **Metrics reproducible?** PASS — **19/19 BRISC classification exact**, seg s42 exact, MRRS/ensemble/temperature exact, selective aggregates exact, BraTS arithmetic exact (mask-level still impossible, PARTIAL).
+7. **Suitable metrics?** PASS — full suites as before + adaptive/classwise ECE in research phase.
+8. **Uncertainty/calibration/explainability/robustness/external supported?** Uncertainty/calibration arithmetic PASS; explainability PARTIAL (n=59 subset); robustness PASS (deterministic corruptions, incl. shot-noise fix); **no external claim made** (correct).
+9. **Novelty distinct?** PARTIAL→honestly negative for architecture/selective-signal claims; protocol+negative-result contribution stands (see LITERATURE_AND_NOVELTY_MATRIX).
+10. **Reproducible & manuscript-ready?** PARTIAL → READY AFTER MINOR FIXES.
+11. **Must fix before Dec 26:** droplet destroy decision (billing), journal PDF + author block, direct DOI re-verification for ResNet/DenseNet/BraTS-benchmark, fold fig8/10/11/12 generators into repo. No new training required.
 
 ## Limitations of this audit
-- AMD account balance not re-verified (browser logged out; last verified 2026-12-11: $86.75 available before that day's session).
-- BraTS mask-level metric recomputation impossible (predictions not persisted; only aggregates + per-case Dice in JSON).
-- MC-dropout raw stochastic passes not persisted; AUROC values verified for internal arithmetic consistency only insofar as stored summaries allow.
-- Clean-environment reinstall not executed (would take >1 h and downloads; documented commands were executed on the two existing environments).
+- AMD storage pricing not verified (no tariff page fetched); balance verified live this audit ($85.41).
+- BraTS mask-level recompute impossible (masks not persisted); MC raw passes not persisted.
+- Clean-environment reinstall not executed.
