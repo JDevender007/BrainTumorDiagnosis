@@ -30,3 +30,9 @@
 
 ## Local fallback if cloud not approved tomorrow
 30-epoch reduced protocol on RTX 3050: ~0.68 s/step × 16,320 steps ≈ 3.1h compute + overhead per arm (patch96 batch2 accum2 config brats_seg.yaml with --epochs 30).
+
+## Update 2026-12-12 (today)
+- Overnight billing settlement: Available Credits $64.59 → **$63.89** (−$0.70 final true-up; total usage $36.11). Frozen thereafter (verified live ×3).
+- Droplet recreation attempted: ATL1 + RIC1 both "GPUs currently unavailable" (on-demand and spot). Owner chose WAIT FOR CLOUD CAPACITY.
+- Resume trigger: user pings "check" → re-open https://devcloud.amd.com/gpus/new (MI300X x1, PyTorch 2.15.0 ROCm 10.2 image id 255564206, SSH key braintumor-devcloud-2026, name brain-tumor-brats2) → if capacity available create → pip/venv/torch steps above → upload via reproducibility/upload_sequential.py (D:\upload_parts100, 67×100MB, sequential ONLY — parallel scp triggers SSHD throttling) → train 4 concurrent (configs/brats_seg_parallel.yaml) → eval with --save-masks-dir → pullback → local verify → poweroff + destroy on confirmation.
+- Local assets unchanged: D:\brats_full.tar.gz (6.97GB), D:\upload_parts100 (67 parts), D:\brats_code_bundle.zip.
