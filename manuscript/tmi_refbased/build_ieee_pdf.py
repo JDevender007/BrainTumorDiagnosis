@@ -12,8 +12,9 @@ from reportlab.platypus import (BaseDocTemplate, Frame, PageTemplate, Paragraph,
                                 Spacer, NextPageTemplate, PageBreak, Table, TableStyle, KeepTogether)
 from reportlab.lib import colors
 
-SRC = pathlib.Path(__file__).with_name("BrainTumorDiagnosis_TMI_RefBased.md")
-OUT = pathlib.Path(__file__).with_name("BrainTumorDiagnosis_TMI_IEEE.pdf")
+import sys
+SRC = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else pathlib.Path(__file__).with_name("BrainTumorDiagnosis_TMI_RefBased.md")
+OUT = pathlib.Path(sys.argv[2]) if len(sys.argv) > 2 else pathlib.Path(__file__).with_name("BrainTumorDiagnosis_TMI_IEEE.pdf")
 PAGE_W, PAGE_H = LETTER
 ML, MR, MT, MB = 0.65 * inch, 0.65 * inch, 0.7 * inch, 0.7 * inch
 TEXT_W = PAGE_W - ML - MR
@@ -67,6 +68,8 @@ def later_pages(canvas, doc):
     canvas.drawCentredString(PAGE_W / 2, 0.4 * inch, str(doc.page))
     canvas.restoreState()
 
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+
 def parse(md):
     lines = md.splitlines()
     blocks = []
@@ -91,7 +94,13 @@ def parse(md):
             blocks.append(("h1", line[3:].strip())); j += 1; continue
         if line.startswith("### "):
             blocks.append(("h2", line[4:].strip())); j += 1; continue
-        if line.startswith("TABLE I"):
+        if line.startswith("!["):
+            m = re.match(r"!\[(.*?)\]\((.*?)\)", line)
+            if m:
+                blocks.append(("fig", (m.group(2), m.group(1))))
+            j += 1; continue
+        if line.startswith("TABLE "):
+            cap = line.strip()
             rows = []
             j += 1
             while j < len(blines) and not blines[j].strip().startswith("###"):
@@ -101,7 +110,7 @@ def parse(md):
                 elif rows and not s:
                     break
                 j += 1
-            blocks.append(("table", rows)); continue
+            blocks.append(("table", (cap, rows))); continue
         # paragraph: join until blank or heading
         para = [line]
         j += 1
@@ -142,8 +151,20 @@ def main():
             first_para = True
         elif kind == "h2":
             story.append(Paragraph(clean(content), S["h2"])); first_para = True
+        elif kind == "fig":
+            from reportlab.platypus import Image as RLImage
+            from PIL import Image as PILImage
+            rel, caption = content
+            ipath = ROOT / rel
+            if ipath.exists():
+                with PILImage.open(ipath) as im:
+                    aw, ah = im.size
+                w = COL_W; h = w * ah / aw
+                story.append(KeepTogether([RLImage(str(ipath), width=w, height=h),
+                                           Paragraph(clean(caption), S["figcap"])]))
+            first_para = False
         elif kind == "table":
-            rows = content
+            cap, rows = content
             if rows:
                 header = [Paragraph(clean(c), S["cellh"]) for c in rows[0]]
                 data = [header]
@@ -160,8 +181,8 @@ def main():
                     ("LEFTPADDING", (0, 0), (-1, -1), 3), ("RIGHTPADDING", (0, 0), (-1, -1), 3),
                     ("TOPPADDING", (0, 0), (-1, -1), 2), ("BOTTOMPADDING", (0, 0), (-1, -1), 2),
                 ]))
-                story.append(KeepTogether([Paragraph("TABLE I", S["tablecap"]),
-                                           Paragraph("MAIN RESULTS ON THE OFFICIAL BRISC TEST (n=1000)", S["tabtitle"]), t]))
+                story.append(KeepTogether([Paragraph(clean(cap.split()[0] + " " + cap.split()[1]) if len(cap.split()) > 1 else clean(cap), S["tablecap"]),
+                                           Paragraph(clean(" ".join(cap.split()[2:]).upper() or "RESULTS"), S["tabtitle"]), t]))
             first_para = False
         else:
             txt = content
