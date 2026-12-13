@@ -1,0 +1,231 @@
+{
+ "figures": {
+  "fig10_ablation.pdf": {
+   "pdf_pages": 1,
+   "pdf_ok": true,
+   "png_size": [
+    3869,
+    1342
+   ]
+  },
+  "fig11_gradcam.pdf": {
+   "pdf_pages": 1,
+   "pdf_ok": true,
+   "png_size": [
+    2601,
+    2661
+   ]
+  },
+  "fig12_failure_analysis.pdf": {
+   "pdf_pages": 1,
+   "pdf_ok": true,
+   "png_size": [
+    3488,
+    1779
+   ]
+  },
+  "fig1_architecture.pdf": {
+   "pdf_pages": 1,
+   "pdf_ok": true,
+   "png_size": [
+    2617,
+    1564
+   ]
+  },
+  "fig2_workflow.pdf": {
+   "pdf_pages": 1,
+   "pdf_ok": true,
+   "png_size": [
+    2617,
+    799
+   ]
+  },
+  "fig3_confusion_roc_pr.pdf": {
+   "pdf_pages": 1,
+   "pdf_ok": true,
+   "png_size": [
+    4423,
+    1371
+   ]
+  },
+  "fig6_segmentation_qualitative.pdf": {
+   "pdf_pages": 1,
+   "pdf_ok": true,
+   "png_size": [
+    5316,
+    916
+   ]
+  },
+  "fig7_calibration_riskcoverage.pdf": {
+   "pdf_pages": 1,
+   "pdf_ok": true,
+   "png_size": [
+    3271,
+    1228
+   ]
+  },
+  "fig8_seg_box.pdf": {
+   "pdf_pages": 1,
+   "pdf_ok": true,
+   "png_size": [
+    2384,
+    1317
+   ]
+  },
+  "fig9_robustness.pdf": {
+   "pdf_pages": 1,
+   "pdf_ok": true,
+   "png_size": [
+    2971,
+    1468
+   ]
+  },
+  "fig_research_architecture.pdf": {
+   "pdf_pages": 1,
+   "pdf_ok": true,
+   "png_size": [
+    2617,
+    1261
+   ]
+  },
+  "fig_research_auroc_all.pdf": {
+   "pdf_pages": 1,
+   "pdf_ok": true,
+   "png_size": [
+    2370,
+    1316
+   ]
+  },
+  "fig_research_auroc_single_cls_entropy.pdf": {
+   "pdf_pages": 1,
+   "pdf_ok": true,
+   "png_size": [
+    2390,
+    1316
+   ]
+  },
+  "fig_research_auroc_single_disagreement.pdf": {
+   "pdf_pages": 1,
+   "pdf_ok": true,
+   "png_size": [
+    2421,
+    1316
+   ]
+  },
+  "fig_research_auroc_single_seg_entropy.pdf": {
+   "pdf_pages": 1,
+   "pdf_ok": true,
+   "png_size": [
+    2401,
+    1316
+   ]
+  },
+  "fig_research_mrrs.pdf": {
+   "pdf_pages": 1,
+   "pdf_ok": true,
+   "png_size": [
+    2670,
+    1402
+   ]
+  },
+  "fig_research_riskcoverage_reliability42_val_clean.pdf": {
+   "pdf_pages": 1,
+   "pdf_ok": true,
+   "png_size": [
+    2070,
+    1468
+   ]
+  },
+  "fig_research_riskcoverage_reliability42_val_gaussian_noise.pdf": {
+   "pdf_pages": 1,
+   "pdf_ok": true,
+   "png_size": [
+    2070,
+    1468
+   ]
+  }
+ },
+ "figures_all_ok": true,
+ "bib_entries": 36,
+ "duplicate_dois": {},
+ "duplicate_titles": {},
+ "entries_without_doi": [],
+ "BrainTumorDiagnosis_TMI_v3.md": {
+  "cited": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35
+  ],
+  "listed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35
+  ],
+  "cited_not_listed": [],
+  "listed_not_cited": []
+ }
+}

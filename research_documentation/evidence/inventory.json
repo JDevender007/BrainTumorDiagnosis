@@ -1,0 +1,121 @@
+{
+ "py_files_by_dir": {
+  "datasets": {
+   "py": 6,
+   "md": 0,
+   "yaml": 0,
+   "pdf": 0,
+   "docx": 0
+  },
+  "models": {
+   "py": 14,
+   "md": 0,
+   "yaml": 0,
+   "pdf": 0,
+   "docx": 0
+  },
+  "training": {
+   "py": 2,
+   "md": 0,
+   "yaml": 0,
+   "pdf": 0,
+   "docx": 0
+  },
+  "evaluation": {
+   "py": 14,
+   "md": 0,
+   "yaml": 0,
+   "pdf": 0,
+   "docx": 0
+  },
+  "experiments": {
+   "py": 12,
+   "md": 0,
+   "yaml": 0,
+   "pdf": 0,
+   "docx": 0
+  },
+  "losses": {
+   "py": 4,
+   "md": 0,
+   "yaml": 0,
+   "pdf": 0,
+   "docx": 0
+  },
+  "metrics": {
+   "py": 2,
+   "md": 0,
+   "yaml": 0,
+   "pdf": 0,
+   "docx": 0
+  },
+  "visualization": {
+   "py": 7,
+   "md": 1,
+   "yaml": 0,
+   "pdf": 0,
+   "docx": 0
+  },
+  "tests": {
+   "py": 14,
+   "md": 0,
+   "yaml": 0,
+   "pdf": 0,
+   "docx": 0
+  },
+  "configs": {
+   "py": 0,
+   "md": 0,
+   "yaml": 8,
+   "pdf": 0,
+   "docx": 0
+  },
+  "manuscript": {
+   "py": 5,
+   "md": 8,
+   "yaml": 0,
+   "pdf": 26,
+   "docx": 7
+  },
+  "literature": {
+   "py": 0,
+   "md": 8,
+   "yaml": 0,
+   "pdf": 0,
+   "docx": 0
+  },
+  "reports": {
+   "py": 0,
+   "md": 12,
+   "yaml": 0,
+   "pdf": 0,
+   "docx": 0
+  },
+  "verification": {
+   "py": 0,
+   "md": 125,
+   "yaml": 0,
+   "pdf": 1,
+   "docx": 1
+  },
+  "research_documentation": {
+   "py": 1,
+   "md": 0,
+   "yaml": 0,
+   "pdf": 0,
+   "docx": 0
+  }
+ },
+ "counts": {
+  "brisc_manifest": true,
+  "brisc_cluster_split": true,
+  "brats_full_manifest": true,
+  "brats_subset_manifest": true
+ },
+ "root_py_total": 85,
+ "checkpoints_best_pt": 22,
+ "run_dirs": 22,
+ "tracked_files_git": 358,
+ "head": "d520d6a",
+ "branch": "research/novelty-development"
+}
