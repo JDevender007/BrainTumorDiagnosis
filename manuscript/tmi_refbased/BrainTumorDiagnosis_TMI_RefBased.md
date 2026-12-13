@@ -59,7 +59,14 @@ Versus the cluster-training pool (3,499) at τ=6, **402/1,000 test images (776 p
 ### B. Main Classification and Segmentation Results
 **TABLE I** summarizes official-test performance (n=1,000; de-duplicated n=598 in text). Concatenation attains the highest accuracy (0.9873±0.0032, Dice 0.8600); reliability (0.9857±0.0035, Dice 0.8577), consistency (0.9863±0.0038, Dice 0.8516), and attention (0.9800±0.0035, Dice 0.8508) are statistically indistinguishable from it after Holm correction. All multitask arms exceed DenseNet-121 classification-only (0.9770±0.0035; paired p=0.0013, CI excluding zero). De-duplicated accuracies span 0.965–0.985 (vs 0.976–0.991 full), i.e. ≤~1.1 points of leakage inflation after cluster-grouped training, with de-duplicated Dice within 0.004 per arm. Single-seed classification-only baselines: ConvNeXt-Tiny 0.9840, EfficientNetV2-S 0.9810, ResNet50 0.9800, Swin-T 0.9650.
 
-TABLE I (main results): Arm | Acc. (mean±SD) | Macro-F1 | ECE15 | Brier | Dice — Reliability 0.9857±0.0035 | 0.9863 | 0.0131 | 0.0262 | 0.8577; Consistency 0.9863±0.0038 | 0.9862 | 0.0112 | 0.0237 | 0.8516; Concatenation 0.9873±0.0032 | 0.9871 | 0.0116 | 0.0235 | 0.8600; Attention 0.9800±0.0035 | 0.9797 | 0.0177 | 0.0352 | 0.8508; DenseNet-cls 0.9770±0.0035 | 0.9785 | 0.0167 | 0.0386 | —.
+TABLE I
+| Arm | Acc. | Macro-F1 | ECE15 | Brier | Dice |
+|---|---|---|---|---|---|
+| Reliability | 0.9857±0.0035 | 0.9863 | 0.0131 | 0.0262 | 0.8577 |
+| Consistency | 0.9863±0.0038 | 0.9862 | 0.0112 | 0.0237 | 0.8516 |
+| Concatenation | 0.9873±0.0032 | 0.9871 | 0.0116 | 0.0235 | 0.8600 |
+| Attention | 0.9800±0.0035 | 0.9797 | 0.0177 | 0.0352 | 0.8508 |
+| DenseNet-cls | 0.9770±0.0035 | 0.9785 | 0.0167 | 0.0386 | — |
 
 ### C. Robustness Under Corruption
 Mean retention MRRS = mean(acc_corr/acc_clean) over the 30-cell grid (validation, seed 42) ranks ConvNeXt (0.840) > attention (0.793) > Swin (0.776) > concatenation (0.761) > reliability (0.743) > ResNet50 (0.732) > consistency (0.713) > DenseNet-cls (0.695) > EfficientNetV2-S (0.652). The reliability gate is near-constant on clean data (0.53±0.007) and does not modulate under corruption. Contrast reduction, blur, and strong noise dominate failures. No arm is robust in absolute terms; synthetic corruption is not evidence of site generalization.
