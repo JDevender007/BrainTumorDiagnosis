@@ -31,6 +31,12 @@
 ## Local fallback if cloud not approved tomorrow
 30-epoch reduced protocol on RTX 3050: ~0.68 s/step × 16,320 steps ≈ 3.1h compute + overhead per arm (patch96 batch2 accum2 config brats_seg.yaml with --epochs 30).
 
+## User instruction 2026-12-13: maximize parallel VRAM use (~100 GB target)
+- When droplet capacity returns: run MULTIPLE trainings in parallel targeting ~100 GB VRAM utilization on the MI300X (192 GB card).
+- Registered plan: launch 8 concurrent runs (STD + MDP × seeds 42/43/44/45), configs/brats_seg_parallel.yaml (batch4 × accum1, effective batch 4 = original protocol), then check `rocm-smi` VRAM; add processes / raise per-process batch (keeping effective batch via accumulation) until ~100 GB is reached, while monitoring that total throughput actually improves (GPU compute is likely the real bottleneck — report actual VRAM + throughput honestly, do not fake utilization by wasteful allocations).
+- Per-process VRAM estimate (batch4 patch96 AMP): ~6–12 GB → 8 processes ≈ 50–96 GB. Adjust count to land near 100 GB.
+- Upload remains sequential (SSHD throttling lesson); parallelism applies to TRAINING runs only.
+
 ## Update 2026-12-12 (today)
 - Overnight billing settlement: Available Credits $64.59 → **$63.89** (−$0.70 final true-up; total usage $36.11). Frozen thereafter (verified live ×3).
 - Droplet recreation attempted: ATL1 + RIC1 both "GPUs currently unavailable" (on-demand and spot). Owner chose WAIT FOR CLOUD CAPACITY.
