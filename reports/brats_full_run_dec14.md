@@ -31,3 +31,12 @@
 
 ## Run names (outputs/runs/)
 `brats_unet3d_s42`, `brats_unet3d_mdp0.3_s42`, `brats_unet3d_s43`, `brats_unet3d_mdp0.3_s43`, `brats_unet3d_s44`, `brats_unet3d_mdp0.3_s44`, `brats_unet3d_s45`, `brats_unet3d_mdp0.3_s45`
+
+## Completion addendum (2026-12-14, afternoon)
+- All 8 trainings finished (early stopping epochs 37–58, best epochs 25–45) + 8 full-test evals with masks (256) pulled back (173 MB archive) to `outputs/brats_full_pullback_dec14/`; all checkpoints strict-load locally.
+- Missing-modality ablation 8/8 completed and pulled back. MDP−STD mean Dice: full −0.027; −T1n +0.137; −T2/FLAIR +0.331; −T2w +0.034; −T1c +0.015 (case-level bootstrap in `research_documentation/evidence/brats_supplementary.json`).
+- Local recomputation from saved masks: Dice/HD95 diff 0.0 all runs; ASSD STD 1.88/2.94/2.89 mm, MDP 1.78/3.60/2.83 mm (WT/TC/ET). Evidence: `research_documentation/evidence/brats_full_recompute.json`.
+- Reduced-data supplementary: red50 (68 cases) mean Dice 0.7646, red25 (34) 0.6836 (seed 42; mask recompute diff 0.0).
+- Supplementary BRISC batch (19 runs: baseline seeds 43/44, ViT-B/16, focal/weighted/uncertainty losses, seg-only, res160/noaug/batch16/loss-weights) trained + evaluated on same droplet, pulled back to `outputs/brats_extra_pullback_dec14/` (1.7 GB, parted download). Evidence: `brats_supplementary.json`; manuscript v5 §IV-H.
+- **Droplet destroyed 2026-12-14** via AMD console (Actions → Destroy, name-confirmed; redirected to empty droplet list; SSH timeout verified). Billing stopped. No other billable resources created.
+- One code bug found+fixed during batch: weighted-CE class weights device (`losses/losses.py` moves weights to logits device); 36/36 tests pass after fix.

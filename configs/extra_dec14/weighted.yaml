@@ -1,0 +1,39 @@
+experiment:
+  name: brisc_reliability
+  task: brisc_multitask
+  seed: 42
+  epochs: 30
+  batch_size: 32
+  learning_rate: 0.0003
+  weight_decay: 0.0001
+  patience: 7
+  num_workers: 4
+  image_size: 224
+  amp: true
+  grad_clip: 1.0
+  grad_accumulation: 1
+model:
+  backbone: densenet121
+  pretrained: true
+  num_classes: 4
+  dropout: 0.3
+  fusion_dim: 256
+  fusion: concat
+  seg_decoder: unet
+  gate_use_disagreement: true
+  gate_use_quality: true
+  stop_grad_mask: true
+loss:
+  cls: weighted_ce
+  seg: dice_bce
+  cls_weight: 1.0
+  seg_weight: 0.5
+  consistency_weight: 0.0
+  reliability_weight: 0.0
+  weighting: fixed
+  label_smoothing: 0.0
+data:
+  brisc_root: data/external/brisc2025/brisc2025
+  split_manifest: data/splits/brisc_cluster_split.json
+  augment: true
+output_dir: outputs/runs

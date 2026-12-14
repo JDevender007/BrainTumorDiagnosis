@@ -38,6 +38,8 @@ class FocalLoss(nn.Module):
 def _cls_loss(kind: str, logits, targets, class_weights=None, label_smoothing: float = 0.0):
     if kind == "focal":
         return FocalLoss(label_smoothing=label_smoothing)(logits, targets)
+    if class_weights is not None:
+        class_weights = class_weights.to(logits.device)
     return F.cross_entropy(logits.float(), targets, weight=class_weights, label_smoothing=label_smoothing)
 
 

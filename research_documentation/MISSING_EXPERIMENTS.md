@@ -11,3 +11,9 @@
 |M7|BraTS licence/access documentation|Submission ethics statement|Owner records (MISSING)|$0|
 
 Status key: M1/M2 NOT COMPLETED (capacity/approval-blocked); M3 NOT COMPLETED (deprioritized after negative medium result); M4–M6 feasible now $0; M7 MISSING (owner).
+
+## Addendum 2026-12-14 (post cloud run)
+- **M1 COMPLETED.** Full BraTS 200-case protocol executed on AMD MI300X droplet `brain-tumor-brats2`: 8 trainings (STD+MDP × seeds 42–45, 60 epochs, patch 96), full-test evals with saved masks (256), missing-modality ablation (8/8), reduced-data runs (red50/red25). Local mask recomputation exact (Dice/HD95 diff 0.0, all runs). Results in manuscript v5 §IV-F, evidence `brats_full_recompute.json`. Headline: STD mean Dice 0.7595 vs MDP 0.7322 complete-input; MDP advantage under zeroed T2/FLAIR +0.331 and T1n +0.137 (case-level bootstrap CIs exclude 0).
+- Supplementary BRISC batch (19 runs) also executed same droplet and pulled back: baselines seeds 43/44 (3-seed complete), ViT-B/16 (acc 0.866), focal/weighted/uncertainty losses, seg-only, resolution/augmentation/batch/loss-weight variants. Evidence: `brats_supplementary.json`; manuscript §IV-H.
+- M2 (external UCSF-PDGM) still NOT COMPLETED — no external-validation claim made. M3 (CUGE full) still NOT COMPLETED (medium negative stands). M4–M6 were completed in earlier phases. M7 (BraTS licence paperwork) still MISSING (owner).
+- Droplet destroyed 2026-12-14 after verified pull-back (console-confirmed; SSH dead). Billing stopped.
