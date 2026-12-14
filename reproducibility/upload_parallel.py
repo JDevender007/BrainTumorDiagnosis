@@ -6,8 +6,10 @@ import concurrent.futures, pathlib, subprocess, sys, tempfile
 tar = pathlib.Path(sys.argv[1])
 remote_dir = sys.argv[2]
 ip = sys.argv[3]
+WORKERS = int(sys.argv[4]) if len(sys.argv) > 4 else 3
 key = str(pathlib.Path.home() / ".ssh/id_ed25519_amd_braintumor")
-parts_dir = pathlib.Path(tempfile.gettempdir()) / "upload_parts"
+parts_dir = pathlib.Path(sys.argv[5]) if len(sys.argv) > 5 else (pathlib.Path(tempfile.gettempdir()) / "upload_parts")
+RPARTS = "parts100" if "100" in parts_dir.name else "parts"
 if not parts_dir.exists() or not any(parts_dir.iterdir()):
     raise SystemExit("parts dir missing - run split first")
 parts = sorted(parts_dir.iterdir())
@@ -15,7 +17,7 @@ print(f"{len(parts)} parts, total {sum(p.stat().st_size for p in parts)/1e9:.2f}
 
 def remote_sizes():
     out = subprocess.run(["ssh", "-i", key, "-o", "BatchMode=yes", f"root@{ip}",
-                          "stat -c '%n %s' /shared-docker/brain-tumor/parts/part* 2>/dev/null"],
+                          f"stat -c '%n %s' /shared-docker/brain-tumor/{RPARTS}/part* 2>/dev/null"],
                          capture_output=True, text=True)
     sizes = {}
     for line in out.stdout.splitlines():
@@ -33,7 +35,7 @@ def up(p):
     last = ""
     for attempt in range(5):
         r = subprocess.run(["scp", "-i", key, "-o", "BatchMode=yes", "-o", "ConnectTimeout=30", str(p),
-                            f"root@{ip}:/shared-docker/brain-tumor/parts/{p.name}"],
+                            f"root@{ip}:/shared-docker/brain-tumor/{RPARTS}/{p.name}"],
                            capture_output=True, text=True)
         if r.returncode == 0:
             return p.name, True, ""
@@ -42,7 +44,7 @@ def up(p):
     return p.name, False, last
 
 done = fail = 0
-with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
+with concurrent.futures.ThreadPoolExecutor(max_workers=WORKERS) as ex:
     for name, ok, err in ex.map(up, todo):
         done += ok; fail += (not ok)
         if done % 20 == 0:
@@ -51,7 +53,7 @@ with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
             print("FAIL", name, err, flush=True)
 print(f"upload done ok={done} fail={fail}", flush=True)
 if fail == 0:
-    cmd = (f"cat /shared-docker/brain-tumor/parts/part* > /shared-docker/brain-tumor/upload.tar "
+    cmd = (f"cat /shared-docker/brain-tumor/{RPARTS}/part* > /shared-docker/brain-tumor/upload.tar "
            f"&& mkdir -p {remote_dir} && tar -xf /shared-docker/brain-tumor/upload.tar -C {remote_dir} "
            f"&& find {remote_dir} -type f | wc -l")
     r = subprocess.run(["ssh", "-i", key, "-o", "BatchMode=yes", f"root@{ip}", cmd],
