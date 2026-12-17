@@ -1,0 +1,223 @@
+{
+  "stats": {
+    "word_count": 7402,
+    "sentences": 395,
+    "sent_len_mean": 17.0,
+    "sent_len_sd": 13.8,
+    "sent_len_cv": 0.812,
+    "pct_sent_10_20_words": 30.4,
+    "lexical_diversity_ttr": 0.282,
+    "transition_per_1000w": {
+      "furthermore": 0.0,
+      "moreover": 0.0,
+      "additionally": 0.14,
+      "notably": 0.14,
+      "consequently": 0.0,
+      "therefore": 0.41,
+      "however": 0.41,
+      "in contrast": 0.0,
+      "for example": 0.0,
+      "in particular": 0.0,
+      "specifically": 0.14
+    },
+    "top_sentence_openers": [
+      [
+        "author to",
+        3
+      ],
+      [
+        "1007 978",
+        3
+      ],
+      [
+        "joint classification",
+        2
+      ],
+      [
+        "joint learning",
+        2
+      ],
+      [
+        "dare fuse",
+        2
+      ],
+      [
+        "6 points",
+        2
+      ],
+      [
+        "conformal prediction",
+        2
+      ],
+      [
+        "brats 2024",
+        2
+      ]
+    ],
+    "top_trigrams": [
+      [
+        "'' in proc",
+        14
+      ],
+      [
+        "on clean data",
+        9
+      ],
+      [
+        "doi 10 1109",
+        8
+      ],
+      [
+        "2026 doi 10",
+        7
+      ],
+      [
+        "huang et al",
+        6
+      ],
+      [
+        "the project record",
+        6
+      ],
+      [
+        "consumed mask multitask",
+        5
+      ],
+      [
+        "fine tuned multitask",
+        5
+      ],
+      [
+        "0 9800 0",
+        5
+      ],
+      [
+        "author to confirm",
+        5
+      ]
+    ],
+    "cite_keys": [
+      "ref1",
+      "ref10",
+      "ref11",
+      "ref12",
+      "ref13",
+      "ref14",
+      "ref15",
+      "ref16",
+      "ref17",
+      "ref18",
+      "ref19",
+      "ref2",
+      "ref20",
+      "ref21",
+      "ref22",
+      "ref23",
+      "ref24",
+      "ref25",
+      "ref26",
+      "ref27",
+      "ref28",
+      "ref29",
+      "ref3",
+      "ref30",
+      "ref31",
+      "ref32",
+      "ref33",
+      "ref34",
+      "ref35",
+      "ref4",
+      "ref5",
+      "ref6",
+      "ref7",
+      "ref8",
+      "ref9"
+    ],
+    "bib_keys": [
+      "ref1",
+      "ref10",
+      "ref11",
+      "ref12",
+      "ref13",
+      "ref14",
+      "ref15",
+      "ref16",
+      "ref17",
+      "ref18",
+      "ref19",
+      "ref2",
+      "ref20",
+      "ref21",
+      "ref22",
+      "ref23",
+      "ref24",
+      "ref25",
+      "ref26",
+      "ref27",
+      "ref28",
+      "ref29",
+      "ref3",
+      "ref30",
+      "ref31",
+      "ref32",
+      "ref33",
+      "ref34",
+      "ref35",
+      "ref4",
+      "ref5",
+      "ref6",
+      "ref7",
+      "ref8",
+      "ref9"
+    ],
+    "cited_not_listed": [],
+    "listed_not_cited": []
+  },
+  "overlap": {
+    "prior_versions_v5_v6_self": {
+      "target_8grams": 7392,
+      "overlap_8grams": 6090,
+      "overlap_pct_of_target": 82.39,
+      "example_overlaps": [
+        "independently with probability 0 3 per sample a",
+        "is required and supply its reference here no",
+        "what a benchmark must not reward the surviving",
+        "prefix for brats the design is comparative and",
+        "the official test with zero placement variance delong",
+        "be read as patient independence brats evidence although",
+        "labelled exploratory where they arose after seeing results",
+        "benchmark for brain tumour mri classification on brisc"
+      ]
+    },
+    "own_project_docs": {
+      "target_8grams": 7392,
+      "overlap_8grams": 219,
+      "overlap_pct_of_target": 2.96,
+      "example_overlaps": [
+        "kang et al thyroid nodule segmentation and classification",
+        "9857 0 0035 0 9863 0 0131 0",
+        "on patient grouped brats 2024 200 cases four",
+        "net deep synergistic interaction network for joint classification",
+        "10 1007 978 3 032 38079 1 39",
+        "specified in project documentation before the selective experiments",
+        "et al the multimodal brain tumor image segmentation",
+        "evidence guided learning for joint brain tumor mri"
+      ]
+    },
+    "references_bib_titles": {
+      "target_8grams": 7392,
+      "overlap_8grams": 80,
+      "overlap_pct_of_target": 1.08,
+      "example_overlaps": [
+        "evidence guided learning for joint brain tumor mri",
+        "performance a size matched multi seed mednext b",
+        "near duplicate contamination inflates brain mri benchmark performance",
+        "benchmark for brain tumour mri classification on brisc",
+        "u net convolutional networks for biomedical image segmentation",
+        "detection using convolutional deep learning methods and chosen",
+        "a gentle introduction to conformal prediction and distribution",
+        "for brain tumour mri classification on brisc 2025"
+      ]
+    }
+  }
+}
