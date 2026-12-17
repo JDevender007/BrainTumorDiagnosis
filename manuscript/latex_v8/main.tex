@@ -5,15 +5,13 @@
 \usepackage{cite}
 \usepackage{array}
 
-\renewenvironment{abstract}{\normalfont{\centering\normalfont\bfseries Abstract\par}\small}{\normalsize}
-\renewenvironment{IEEEkeywords}{\normalfont{\centering\normalfont\bfseries Index Terms\par}\small}{\normalsize}
 \begin{document}
 
 \title{Duplicate-Aware Evaluation of Joint Brain Tumor Classification and Segmentation in MRI: Cluster-Grouped Protocols, Fusion Ablations, and Corruption-Conditional Selective Prediction}
 
 \author{J.~Devender%
 \thanks{J. Devender is with the B.E. Computer Science and Engineering program, IFET College of Engineering (e-mail: jdevender007@gmail.com).}%
-\and
+\quad\and
 M.~Vinoth%
 \thanks{M. Vinoth is with the Department of Chemistry, IFET College of Engineering (e-mail: vinothifet1984@gmail.com).}}
 
@@ -56,6 +54,7 @@ Table~I summarizes this evidence base as we appraised it; the pattern it exposes
 \label{tab:prior}
 \centering
 \small
+\resizebox{\textwidth}{!}{%
 \begin{tabular}{@{}p{2.2cm}p{4.6cm}p{5.2cm}p{4.8cm}p{4.2cm}@{}}
 \toprule
 Study & Design & Split / evaluation & Headline result & Principal limitation \\
@@ -65,7 +64,7 @@ Vajjhala \emph{et al.} \cite{ref8} & Frozen ResNet / DINOv2 probes & Filtered of
 Huang \emph{et al.} \cite{ref6} & MedNeXt-B joint, 5 seeds & Screened vs replacement-contaminated, frozen 995 & Contamination +0.026 accuracy & Post hoc interventions; screen recall 5.8\% \\
 This study & Fine-tuned multitask (19 BRISC + 8 BraTS runs) & Cluster-grouped + de-duplicated & Dedup acc.\ up to 0.985; gate falsified & No patient IDs (BRISC); no external validation \\
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \end{table*}
 
 \subsection{Uncertainty, Calibration, and Deferral}
