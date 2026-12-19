@@ -1,0 +1,480 @@
+\documentclass[jimaging,article,submit,moreauthors]{Definitions/mdpi}
+\Title{A Systematic Evaluation of Joint Brain Tumor Classification and Segmentation Under Data Duplication and Image Corruptions}
+\Author{J. Devender \authormark{1,*}, and M. Vinoth \authormark{2}}
+\AuthorNames{J. Devender and M. Vinoth}
+\address{\affiliation{1}{B.E. Computer Science and Engineering, IFET College of Engineering, India; jdevender007@gmail.com} \affiliation{2}{Department of Chemistry, IFET College of Engineering, India; vinothifet1984@gmail.com}}
+\corres{Correspondence: jdevender007@gmail.com}
+\abstract{Brain-tumor models are only as trustworthy as the partitions used to evaluate them. Slice-based MRI benchmarks often place near-identical images on both sides of official train/test splits, so headline accuracy can reflect memorization rather than generalization to unseen scans. We audited BRISC 2025 (6,000 slices) by perceptual hashing and rebuilt the evaluation around duplicate clusters (3,311 clusters; no cluster spanning partitions). Under matched definitions, 402 of 1,000 official-test images have a $\leq$6-Hamming neighbour in the cluster-training pool (431 pairs at distance $\leq$4, vs.\ 439 reported elsewhere); 598 images remain after de-duplication. Consumed-mask multitask learning beat matched classification-only training ($98.73\pm0.32\%$ vs.\ $97.70\pm0.35\%$, paired $p=0.0013$), yet reliability gating, attention, presence consistency, and disagreement-based abstention gave no significant benefit over concatenation or entropy. Calibration was sound when clean (ECE $\approx$0.01) but collapsed under strong Gaussian noise (0.632); temperature scaling reached only 0.587. On patient-grouped BraTS 2024 (200 cases, four seeds per arm), modality dropout cost 0.027 mean Dice with complete inputs yet gained up to 0.331 when T2/FLAIR were missing. Duplicate-aware partitioning, de-duplicated reporting, and corruption-conditional uncertainty testing should be minimum practice for paired brain-tumor benchmarks. No patient-level or clinical claims are made.}
+\keyword{Brain tumor classification, MRI segmentation, data leakage, near-duplicate detection, multitask learning, calibration, selective prediction, robustness}
+\begin{document}
+\section{Introduction}
+\subsection{Background}
+Brain tumors are among the important neurological conditions investigated using magnetic resonance imaging. MRI provides detailed anatomical information and enables the assessment of abnormalities in brain tissue without relying on ionizing radiation. At acquisition, subject-specific excitation under severe $B_0/B_1$ inhomogeneity is now formulated as a basis-reduced adjoint optimization problem \cite{ref1}, and undersampled multimodal reconstruction benefits from cross-attention transfer between modalities \cite{ref2}. Different MRI sequences provide complementary information about tissue structure, tumor boundaries, enhancement patterns, and surrounding anatomical regions.
+
+The interpretation of brain MRI involves several related tasks. The first is classification, which determines the category associated with an image or lesion. The second is segmentation, which identifies the spatial region occupied by the tumor. Classification provides semantic information about the observed abnormality, whereas segmentation provides spatial information about its location and extent.
+
+Convolutional neural networks and other deep learning methods have been extensively investigated for both tasks. Models based on convolutional feature extraction, encoder-decoder architectures, attention mechanisms, and transformer-based representations have demonstrated strong performance in medical image analysis. Joint classification and segmentation approaches are particularly interesting because they allow shared image representations to support both semantic recognition and spatial localization.
+
+However, the quality of an evaluation depends not only on the model architecture but also on the construction of the dataset partitions. A model can achieve high classification accuracy when training and testing samples contain highly similar images. This situation is especially relevant to medical imaging datasets containing multiple slices from the same acquisition or closely related scans.
+
+If near-identical slices are distributed between training and testing sets, the evaluation may overestimate the model's ability to generalize to independent observations. The resulting performance can reflect familiarity with the image content rather than the ability to recognize previously unseen anatomical patterns.
+
+Consequently, improving model architecture alone is insufficient. Reliable medical image evaluation also requires careful dataset auditing, appropriate partitioning, explicit leakage analysis, and evaluation under realistic variations in image quality.
+
+\subsection{Near-Duplicate Contamination in Brain MRI Datasets}
+A major challenge in public MRI benchmarks is the possibility of repeated or near-identical observations. Even when exact file duplicates are removed, visually similar slices may remain in separate partitions.
+
+Near-duplicate images can occur because of: (1) multiple slices from the same MRI examination; (2) similar anatomical positions in neighbouring slices; (3) re-encoding or resizing of the same image; (4) different file representations of visually identical content; (5) dataset aggregation from overlapping sources; and (6) similar acquisition conditions and image preprocessing. A conventional random image-level split does not necessarily prevent these relationships from crossing training and testing boundaries.
+
+The BRISC 2025 dataset provides an appropriate setting for examining this problem because it contains multiple MRI slices but does not distribute patient identifiers. Although its original curation includes duplicate-removal procedures, independent audits have identified residual near-duplicate relationships.
+
+This study therefore treats duplicate contamination as an important evaluation variable rather than assuming that the official partition automatically guarantees independent testing.
+
+\subsection{Joint Classification and Segmentation}
+Classification and segmentation provide complementary information. A classification model predicts the tumor category, whereas a segmentation model identifies the pixels belonging to the tumor. Training these tasks jointly can allow the shared encoder to learn representations that are useful for both semantic and spatial objectives.
+
+In the present study, a DenseNet-121 encoder is combined with a U-Net-style decoder. The segmentation decoder predicts a soft tumor mask. This predicted mask is then used to obtain tumor-focused feature representations through probability-weighted pooling. The classifier therefore receives information from both the global image representation and the predicted tumor-region representation.
+
+The study investigates whether this interaction improves classification performance and whether more complicated fusion mechanisms provide additional benefits. Four principal approaches are considered: feature concatenation; attention-based fusion; reliability-gated fusion; and tumor-presence consistency. The purpose is not to introduce a new architecture but to evaluate the effectiveness of these mechanisms under a duplicate-aware experimental protocol.
+
+\subsection{Uncertainty and Robustness}
+High classification accuracy does not necessarily mean that a model can identify when its predictions are unreliable. Medical imaging systems may encounter images affected by noise, blur, brightness variation, contrast changes, compression, and other forms of degradation. Such changes can reduce prediction quality and invalidate confidence estimates learned from clean data.
+
+A reliable evaluation should therefore investigate not only whether a model predicts correctly but also whether its uncertainty estimates remain informative when the input distribution changes. This study examines Monte Carlo dropout; deep ensembles; temperature scaling; expected calibration error; Brier score; predictive entropy; risk--coverage curves; area under the risk--coverage curve; split-conformal prediction; and cross-task disagreement. These methods are evaluated using clean images and synthetic corruptions at multiple severity levels.
+
+\subsection{Volumetric Segmentation and Missing MRI Modalities}
+Two-dimensional slice classification and three-dimensional tumor segmentation represent different aspects of brain MRI analysis. A two-dimensional model processes individual image slices, whereas a three-dimensional model processes volumetric MRI information and can use spatial relationships between neighbouring slices and complementary MRI sequences.
+
+The BraTS 2024 dataset provides four MRI modalities: T1-weighted imaging; contrast-enhanced T1-weighted imaging; T2-weighted imaging; and FLAIR imaging. In practical imaging environments, not every modality may be available. Missing sequences can affect segmentation quality because different modalities provide complementary information about tumor regions.
+
+Modality dropout is one training strategy intended to improve tolerance to unavailable sequences: it randomly removes modality information during training so that the model is exposed to incomplete inputs. This study evaluates whether modality dropout improves segmentation when one or more MRI sequences are missing and measures its effect when all modalities are available.
+
+\subsection{Research Gap}
+Previous work has investigated brain tumor classification, segmentation, joint learning, duplicate detection, uncertainty estimation, and multimodal robustness. However, several evaluation questions remain important: (1) How much near-duplicate contamination exists under explicitly defined thresholds and comparison pools? (2) Does consumed-mask multitask learning retain an advantage over classification-only learning after duplicate-aware evaluation? (3) Do reliability-gated fusion and tumor-presence consistency improve performance over simple concatenation? (4) Does cross-task disagreement provide useful uncertainty information beyond classification entropy? (5) Does model calibration remain reliable under severe image degradation? (6) Can modality-dropout training improve volumetric segmentation when MRI sequences are missing? (7) How do additional architecture and training configurations behave under the same evaluation protocol? The present study addresses these questions through a combined benchmark-audit and model-evaluation framework.
+
+\subsection{Research Objectives}
+The principal objectives are: (1) to identify near-duplicate relationships in BRISC 2025 using perceptual hashing; (2) to construct a cluster-grouped data-partitioning protocol; (3) to quantify contamination using explicitly defined thresholds and comparison pools; (4) to evaluate consumed-mask multitask learning against classification-only learning; (5) to compare concatenation, attention, reliability gating, and presence-consistency mechanisms; (6) to investigate the effect of synthetic image corruption on classification robustness; (7) to assess calibration and uncertainty-estimation performance under clean and degraded conditions; (8) to evaluate three-dimensional segmentation using standard and modality-dropout training; (9) to examine the effects of missing MRI sequences on segmentation quality; and (10) to document negative results and methodological limitations transparently.
+
+\subsection{Research Questions}
+\textbf{RQ1:} What is the magnitude of near-duplicate contamination in BRISC 2025 under matched hashing thresholds and counting definitions?
+
+\textbf{RQ2:} Does consumed-mask multitask learning improve classification compared with a matched classification-only model?
+
+\textbf{RQ3:} Do reliability gating and presence consistency improve performance compared with simple feature concatenation?
+
+\textbf{RQ4:} Does uncertainty-based deferral remain effective when MRI images are degraded?
+
+\textbf{RQ5:} Does modality-dropout training improve volumetric segmentation when MRI sequences are unavailable?
+
+\subsection{Research Contributions}
+The study provides the following contributions. (1) \emph{Duplicate-aware evaluation:} a reproducible perceptual-hash-based procedure to identify and group near-duplicate MRI slices. (2) \emph{Leakage reconciliation:} contamination counts reported with their comparison pools, thresholds, and counting units. (3) \emph{Consumed-mask multitask evaluation:} a classification pathway that consumes features pooled using the predicted segmentation mask. (4) \emph{Fusion-mechanism comparison:} concatenation, attention, reliability gating, and presence consistency compared under a matched setting. (5) \emph{Corruption-conditional uncertainty evaluation:} calibration, uncertainty, and selective-prediction methods evaluated under ten synthetic corruption types and three severity levels. (6) \emph{Volumetric missing-modality evaluation:} standard and modality-dropout three-dimensional U-Net models compared using a patient-grouped BraTS 2024 protocol. (7) \emph{Transparent negative findings:} mechanisms that do not improve performance are reported alongside positive findings. (8) \emph{Reproducibility evidence:} stored predictions, model checkpoints, experiment configurations, split manifests, and verification tests support result reproducibility. The study does not claim a new neural network architecture; its primary contribution is methodological and evaluative.
+
+\section{Related Work}
+\subsection{Deep Learning for Brain MRI Analysis}
+Deep learning has become an important approach for medical image classification and segmentation. Convolutional neural networks can learn spatial features directly from MRI images and distinguish different tissue patterns. Saeedi \emph{et al.} \cite{ref3} investigated MRI-based brain tumor detection using convolutional and classical machine learning methods, demonstrating the usefulness of learned representations for separating principal tumor categories and healthy tissue. Kumar \emph{et al.} \cite{ref4} investigated MRI tissue segmentation using an unsupervised hybrid approach for Alzheimer's disease detection; although the clinical application differs, the work illustrates the importance of spatial tissue analysis in medical imaging. These studies provide relevant foundations, but strong classification performance does not automatically establish that evaluation partitions are free from near-duplicate contamination.
+
+\subsection{Joint Classification and Segmentation}
+Joint classification and segmentation allow a shared network to learn representations for semantic recognition and spatial localization. Wang \emph{et al.} \cite{ref10} investigated joint learning for lesion segmentation and classification in medical imaging. Zhu \emph{et al.} \cite{ref11} introduced synergistic interaction between classification and segmentation tasks. Kang \emph{et al.} \cite{ref12} examined intra-task and inter-task consistency for thyroid nodule analysis. Liu \emph{et al.} \cite{ref5} introduced DARE-FUSE for joint brain tumor MRI segmentation and classification, investigating domain-aligned evidence and interaction between the two tasks. Ren \emph{et al.} \cite{ref7} proposed uncertainty-informed mutual learning, using uncertainty information to guide exchange between classification and segmentation components. The present study builds on this direction by examining whether several cross-task interaction mechanisms provide measurable improvements after duplicate-aware evaluation.
+
+\subsection{Duplicate Detection and Data Leakage}
+Data leakage occurs when information from training observations becomes available, directly or indirectly, during testing. Yagis \emph{et al.} \cite{ref9} investigated the effect of data leakage in brain MRI classification and demonstrated that inappropriate data partitioning can influence reported performance. Vajjhala \emph{et al.} \cite{ref8} investigated BRISC 2025 using duplicate-aware frozen-feature evaluation, identifying near-duplicate relationships and a substantial performance difference between conventional and filtered evaluation settings. Huang \emph{et al.} \cite{ref6} examined near-duplicate contamination through matched training-set comparisons using MedNeXt-B, reporting that retaining detected test-linked near-duplicates increased classification accuracy. These findings motivate explicit duplicate detection before model evaluation. The present study extends the evaluation by examining fine-tuned multitask systems, segmentation performance, image corruption, and uncertainty estimation.
+
+\subsection{Uncertainty Estimation and Model Calibration}
+Predictive uncertainty is important when models operate on data that may differ from their training distribution. Gal and Ghahramani \cite{ref13} investigated dropout as a Bayesian approximation for representing uncertainty in deep learning. Lakshminarayanan \emph{et al.} \cite{ref14} proposed deep ensembles as a practical method for predictive uncertainty estimation. Guo \emph{et al.} \cite{ref15} investigated temperature scaling for neural network calibration. Geifman and El-Yaniv \cite{ref16} developed selective classification methods that allow a model to abstain from uncertain predictions. Angelopoulos and Bates \cite{ref17} presented a general introduction to conformal prediction and distribution-free uncertainty quantification. These methods provide a foundation for evaluating confidence and prediction reliability; however, calibration on clean data does not guarantee reliable uncertainty estimates under severe image degradation. Task-aware uncertainty evaluation in glioma \cite{ref18} and evidence-distillation approaches \cite{ref19} report related fragilities.
+
+\subsection{Multimodal MRI and Missing-Modality Segmentation}
+Multimodal MRI combines complementary anatomical and pathological information. Zhao \emph{et al.} \cite{ref33} investigated modality-adaptive feature interaction for brain tumor segmentation with missing modalities. Lee \emph{et al.} \cite{ref32} examined missing-modality-aware calibration for trustworthy brain tumor segmentation. These studies motivate the investigation of training procedures that expose segmentation models to incomplete modality combinations. The present study evaluates modality dropout using a separate three-dimensional U-Net and examines its effect on complete and incomplete MRI inputs.
+
+\subsection{Medical Imaging Evaluation Standards}
+Reliable medical imaging research requires careful documentation of data partitioning, model configuration, metric selection, uncertainty, and reproducibility. The CLAIM 2024 update \cite{ref34} provides recommendations for reporting artificial intelligence research in medical imaging. Metrics Reloaded \cite{ref35} discusses appropriate metric selection and evaluation practices for image analysis. The experimental reporting in this study follows the principles of transparent data partitioning, explicit metric definitions, uncertainty reporting, and reproducibility documentation.
+
+\section{Materials and Methods}
+\subsection{Study Design}
+This research is a retrospective secondary-analysis benchmark-evaluation study using publicly available brain MRI datasets. The work focuses on methodological evaluation rather than the development of a new neural network architecture. Two datasets are used: (1) BRISC 2025 for two-dimensional classification and segmentation experiments; and (2) BraTS 2024 for three-dimensional volumetric segmentation and missing-modality experiments. The principal BRISC analysis unit is an image because the distributed dataset does not contain patient identifiers. The BraTS analysis unit is a case, with cases grouped by patient prefix for the full patient-grouped protocol. The research hypotheses were specified in project documentation before the selective-prediction experiments; they were not externally preregistered. The main experimental questions were evaluated using matched model configurations, multiple random seeds, paired statistical tests, and saved predictions.
+
+\subsection{Datasets}
+\subsubsection{BRISC 2025}
+BRISC 2025 contains 6,000 contrast-enhanced T1-weighted brain MRI slices \cite{ref20} in four classification categories: glioma, meningioma, pituitary, and no tumor. The dataset includes binary tumor masks for 4,793 images. Its official partition consists of 5,000 training and 1,000 testing images. The dataset does not distribute patient, study, or scanner identifiers. Consequently, patient-independent generalization cannot be established using BRISC alone.
+
+\subsubsection{BraTS 2024}
+BraTS 2024 provides multimodal volumetric MRI data and segmentation labels \cite{ref21,ref22}. The local study copy contains 200 MRI cases from 39 patient groups identified using case prefixes, four MRI modalities, and volumetric segmentation annotations. The full protocol uses a patient-grouped partition of 136 training, 32 validation, and 32 testing cases. An earlier 24-case pilot was used during project development; it is retained for experimental provenance but is not included as the principal full-scale result. The study evaluates whole tumor (WT), tumor core (TC), and enhancing tumor (ET).
+
+\subsection{Duplicate Detection and Cluster Construction}
+\subsubsection{Motivation}
+The official BRISC partition is based on image-level observations, so near-duplicate images can occur across training and testing sets. To investigate this issue, a perceptual hashing procedure was implemented. Unlike cryptographic file hashing, perceptual hashing represents the visual structure of an image: images with similar visual patterns can produce similar hash values even when their file encodings differ.
+
+\subsubsection{Perceptual Hashing}
+Each image is converted to grayscale, resized to $32\times32$ pixels, transformed with a two-dimensional discrete cosine transform, and the low-frequency $8\times8$ DCT block is thresholded at its median to generate a 64-bit perceptual hash. For two images $I_i$ and $I_j$ with hashes $h_i$ and $h_j$, the Hamming distance is
+\begin{equation}
+d_H(h_i,h_j)=\sum_{k=1}^{64}\mathbb{1}(h_{ik}\neq h_{jk}),
+\end{equation}
+where $\mathbb{1}$ is the indicator function. A smaller Hamming distance indicates greater perceptual similarity. The primary cluster construction uses threshold $\tau=6$: two images are connected when $d_H(h_i,h_j)\leq 6$.
+
+\subsubsection{Connected-Component Grouping}
+A graph is constructed in which each image is a node and an edge connects two images when their Hamming distance satisfies the threshold; connected components represent groups of related images. This procedure produces 3,311 clusters (largest: 103 images). The official 5,000-image training pool is divided into cluster-grouped partitions of 3,499 training, 750 validation, and 751 cluster-held-out local-testing images. No cluster spans these three partitions. The official 1,000-image test set remains a separate evaluation pool; the 751-image cluster-held-out local test partition is not the same dataset as the 1,000-image official test set.
+
+\subsubsection{Exact Duplicate Verification}
+Two additional hashing procedures distinguish exact copies from perceptual similarities: SHA-256 over decoded pixel representations, and SHA-256 over stored file bytes. Pixel-level hashing can identify visually identical images even when file encoding differs, whereas byte-level hashing identifies identical stored files. This distinction is necessary because different file encodings can represent the same underlying image.
+
+\subsubsection{De-duplicated Evaluation}
+Official test images are compared against the cluster-training pool. Any test image with at least one training-pool neighbour satisfying the selected Hamming threshold is marked as potentially contaminated, and the de-duplicated subset excludes flagged images. At $\tau=6$ using the 3,499-image cluster-training pool: 1,000 official test images, 402 flagged, 776 near-duplicate pairs, 61 exact-hash matches, and 598 retained de-duplicated test images. Against the complete official training pool at the same threshold, 548 unique test images are flagged, leaving 452 unflagged. The retained counts 598 and 452 refer to different comparison pools and must not be treated as contradictory measurements of the same operation.
+
+\subsection{Two-Dimensional Multitask Architecture}
+\subsubsection{Architecture Overview}
+The BRISC two-dimensional model uses a shared DenseNet-121 encoder \cite{ref27} and a U-Net-style segmentation decoder \cite{ref25}. Classification-only baselines use ResNet-50 \cite{ref26}, EfficientNetV2-S \cite{ref28}, ConvNeXt-Tiny \cite{ref29}, Swin-T \cite{ref30}, and ViT-B/16 \cite{ref31} encoders; self-configuring segmentation pipelines such as nnU-Net \cite{ref24} remain the reference standard our decoder is compared against conceptually rather than retrained within budget. Its components are: MRI input processing; shared convolutional feature extraction; segmentation decoding; predicted soft-mask generation; probability-weighted tumor feature pooling; global and tumor-focused feature fusion; and classification prediction. The model receives a three-channel representation of each MRI image resized to $224\times224$ pixels. The DenseNet-121 encoder extracts hierarchical image features; the U-Net-style decoder uses skip connections to reconstruct a spatial tumor-probability map. The classification head receives both global image features and tumor-focused features.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{../../../outputs/figures/fig1_architecture.pdf}
+\caption{Multitask architecture. A shared encoder feeds a U-Net decoder; the predicted soft mask pools tumor-region features for the classification head. Fusion variants (gated, concatenated, attention) and the presence-consistency objective are ablated in Section~4.}
+\label{fig:arch}
+\end{figure}
+
+\subsubsection{Predicted-Mask Pooling}
+Let the encoder feature representation at spatial location $j$ be $F_j$, and let the predicted tumor probability be $p_j$. The tumor-focused representation is
+\begin{equation}
+t=\frac{\sum_j p_jF_j}{\sum_j p_j+\epsilon},
+\end{equation}
+where $\epsilon$ is a small numerical stabilizer. The predicted soft mask assigns greater importance to spatial locations with higher estimated tumor probability. Importantly, ground-truth segmentation masks are not passed into the classification pathway: the classifier consumes the model's predicted soft mask, avoiding direct use of target segmentation information during classification inference.
+
+\subsubsection{Global Feature Representation}
+Let $g$ denote the global feature representation extracted by the encoder. The model combines the global representation $g$ and the tumor-focused representation $t$; the fusion strategy is varied across experimental arms.
+
+\subsubsection{Concatenation Fusion}
+The concatenation model combines global and tumor-focused features, $f_{\mathrm{concat}}=[g;t]$, and passes the fused representation to the classification head. This is the reference multitask fusion mechanism.
+
+\subsubsection{Attention-Based Fusion}
+The attention-based model uses a learned mechanism to weight the available representations, allowing the network to emphasize information useful for classification. Its performance is compared against simple concatenation under the same evaluation framework.
+
+\subsubsection{Reliability-Gated Fusion}
+The reliability-gated model estimates the relative contribution of the global and tumor-focused representations using a learned gate,
+\begin{equation}
+g_{\mathrm{gate}}=\sigma(\operatorname{MLP}(s)),
+\end{equation}
+where $s$ contains segmentation entropy, foreground probability mass, the difference between preliminary and segmentation-derived tumor-presence estimates, image contrast, and image sharpness. The gate combines projected feature representations using a learned weighting mechanism, with the purpose of reducing the influence of unreliable features.
+
+\subsubsection{Tumor-Presence Consistency}
+The presence-consistency arm aligns the classifier's estimate of tumor presence, $P_{\mathrm{tumor}}=1-P(\mathrm{no\ tumor}\mid I)$, with the segmentation-derived presence estimate obtained from the predicted mask using a noisy-OR formulation. The consistency objective uses a bidirectional stop-gradient arrangement to align the two quantities during training, with the aim of reducing disagreement between classification and segmentation outputs.
+
+\subsection{Training Objectives}
+\subsubsection{Classification Loss}
+The primary classification objective is cross-entropy, $\mathcal{L}_{cls}=-\sum_{c=1}^{C}y_c\log(\hat{y}_c)$, where $C$ is the number of classes, $y_c$ is the ground-truth class indicator, and $\hat{y}_c$ is the predicted class probability. Focal loss and weighted cross-entropy are investigated as supplementary configurations.
+
+\subsubsection{Segmentation Loss}
+The segmentation objective combines Dice loss and binary cross-entropy, $\mathcal{L}_{seg}=\mathcal{L}_{\mathrm{Dice}}+\mathcal{L}_{\mathrm{BCE}}$. The Dice component encourages overlap between predicted and ground-truth tumor masks; the binary cross-entropy component provides pixel-level supervision.
+
+\subsubsection{Presence-Consistency Loss}
+The presence-consistency term encourages agreement between the classification-derived and segmentation-derived tumor-presence probabilities. Its contribution is evaluated through the consistency ablation.
+
+\subsubsection{Reliability Regression}
+An optional reliability-regression objective supervises the reliability mechanism using a mask-quality target based on an IoU threshold greater than 0.5. The experiment investigates whether this signal helps the gate identify useful feature representations.
+
+\subsubsection{Combined Objective}
+The multitask objective is expressed generally as
+\begin{equation}
+\mathcal{L}=\lambda_{cls}\mathcal{L}_{cls}+\lambda_{seg}\mathcal{L}_{seg}+\lambda_{cons}\mathcal{L}_{cons}+\lambda_{rel}\mathcal{L}_{rel},
+\end{equation}
+where the $\lambda$ terms determine the contribution of the corresponding objectives. Not every experimental configuration uses every loss term.
+
+\subsection{Three-Dimensional BraTS Segmentation}
+\subsubsection{Volumetric Model}
+A separate three-dimensional U-Net is used for BraTS segmentation. The model uses Instance Normalization and contains approximately 1,401,221 parameters. It processes volumetric patches of size $96\times96\times96$, with the four MRI modalities supplied as input channels.
+
+\subsubsection{Preprocessing}
+Each MRI volume is normalized using per-case $z$-score normalization within the brain mask, $x'=(x-\mu)/(\sigma+\epsilon)$, where $\mu$ and $\sigma$ are the mean and standard deviation within the selected brain region. Patch-based training is used to accommodate volumetric inputs.
+
+\subsubsection{Standard and Modality-Dropout Training}
+The standard model receives all available MRI modalities. The modality-dropout model independently removes each MRI sequence with probability $p=0.3$ for each training sample, exposing the network to incomplete modality combinations and investigating its ability to segment tumors when sequences are unavailable.
+
+\subsubsection{Inference and Regions}
+Sliding-window inference is used with an overlap of 0.5, and predicted volumetric masks are compared with the reference annotations. The evaluation focuses on whole tumor (WT), tumor core (TC), and enhancing tumor (ET).
+
+\subsection{Uncertainty Estimation}
+\subsubsection{Monte Carlo Dropout}
+Monte Carlo dropout is used to estimate predictive variability with 20 stochastic forward passes; BatchNorm is kept in evaluation mode while dropout is reactivated. For $T$ stochastic predictions, the mean probability is $\bar{p}(y\mid x)=\frac{1}{T}\sum_{t=1}^{T}p_t(y\mid x)$, and the variation among predictions provides an uncertainty estimate.
+
+\subsubsection{Deep Ensembles}
+Three independently trained model seeds are used to construct ensemble predictions, $p_{\mathrm{ens}}(y\mid x)=\frac{1}{M}\sum_{m=1}^{M}p_m(y\mid x)$ with $M=3$.
+
+\subsubsection{Temperature Scaling}
+Temperature scaling is applied to validation-fitted logits, $p_i=\operatorname{softmax}(z_i/T)$, where $T$ is the fitted temperature. Its purpose is to improve the relationship between predicted confidence and empirical correctness.
+
+\subsubsection{Predictive Entropy}
+Predictive entropy is calculated as $H(p)=-\sum_{c=1}^{C}p_c\log p_c$; higher entropy indicates greater uncertainty in the predicted class distribution.
+
+\subsubsection{Selective Prediction}
+Selective prediction allows a model to abstain from uncertain predictions. The study evaluates risk--coverage curves and the area under the risk--coverage curve (AURC); risk measures the error rate among accepted predictions, while coverage represents the fraction of observations retained for prediction.
+
+\subsubsection{Split-Conformal Prediction}
+Split-conformal prediction uses a nonconformity score $s(x,y)=1-p_y(x)$, calibrated on the cluster-held-out validation split. The resulting prediction sets are examined under clean and corrupted conditions.
+
+\subsection{Image Corruption and Robustness}
+The robustness study evaluates ten corruption types at three severity levels: Gaussian noise, shot noise, impulse noise, Gaussian blur, motion blur, brightness variation, contrast variation, pixelation, JPEG-like quantization, and bias field --- 30 corruption-severity combinations. Corruptions are applied in pixel space before normalization, with deterministic per-cell seeds. Mean relative retention of clean accuracy (MRRS) is $\mathrm{MRRS}=\frac{1}{N}\sum_{i=1}^{N}A_i/A_{\mathrm{clean}}$, where $A_i$ is accuracy under a corruption condition and $A_{\mathrm{clean}}$ is the corresponding clean accuracy.
+
+\subsection{Explainability Evaluation}
+The study examines spatial behaviour of model explanations using Grad-CAM, Grad-CAM++, occlusion, and integrated gradients. Grad-CAM localization is evaluated by the proportion of explanation mass inside the reference tumor mask, compared with a uniform reference to calculate localization lift. These measurements are treated as exploratory diagnostics rather than evidence of clinical reasoning.
+
+\subsection{Statistical Analysis}
+Statistical comparisons use paired evaluation procedures: exact McNemar tests; 2,000-sample bootstrap analysis; Holm correction across 36 statistical tests; and DeLong comparisons for AUC where estimable. For BRISC, the principal unit is the image, with cluster-based resampling also examined as a sensitivity analysis. For BraTS, the unit of analysis is the case. The main BRISC model experiments use seeds 42, 43, and 44; the BraTS experiments use seeds 42, 43, 44, and 45. The hypotheses were documented before the selective experiments but were not externally preregistered.
+
+\subsection{Training Configuration}
+The main training procedure uses AdamW optimization, cosine learning-rate scheduling, automatic mixed precision, validation-based early stopping, saved checkpoints, recorded random seeds, and stored prediction probabilities and labels. The official test data are used for final evaluation rather than repeated model selection. Experiment configurations, checkpoint hashes, prediction files, and split manifests are retained in the project record.
+
+\subsection{Reproducibility and Verification}
+The project includes experiment configurations, split manifests, checkpoint records, saved predictions, and automated verification tests. Completed checks include: BRISC accuracy recomputation (19/19 runs, zero reported difference); BraTS Dice and HD95 recomputation from saved masks (8/8 principal runs, zero reported aggregate difference); checkpoint strict-load verification; figure validity checks (18/18 passed); and automated tests (36/36 passed). The verification supports reproducibility of the retained experimental outputs, subject to the limitations of hardware-dependent floating-point behaviour.
+
+\section{Experiments and Results}
+\subsection{Duplicate Contamination in BRISC 2025}
+The first experiment examined near-duplicate relationships across BRISC. Using the 3,499-image cluster-training pool at perceptual-hash threshold six, the audit identified 402 of 1,000 official test images with at least one near-duplicate neighbour, representing 776 cross-pool pairs; 61 test images had exact perceptual-hash matches, and the de-duplicated test subset contained 598 images.
+
+\begin{table*}[!t]
+\caption{Duplicate-audit results}
+\label{tab:audit}
+\centering
+\small
+\begin{tabular}{@{}p{9.5cm}p{6.5cm}@{}}
+\toprule
+Measurement & Result \\
+\midrule
+BRISC images & 6,000 \\
+Official training / testing images & 5,000 / 1,000 \\
+Cluster count at $\tau=6$ & 3,311 \\
+Cluster-training / validation / local-test images & 3,499 / 750 / 751 \\
+Largest cluster & 103 \\
+Flagged official-test images vs.\ cluster-training pool ($\tau=6$) & 402 \\
+Near-duplicate pairs & 776 \\
+Exact-hash test matches & 61 \\
+De-duplicated official-test subset & 598 \\
+Flagged vs.\ full official pool ($\tau=6$) & 548 (452 retained) \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+Against the complete official training pool at threshold six, 548 unique test images were flagged, leaving 452 unflagged; the difference between 598 and 452 is caused by the different comparison pools and must not be treated as contradictory measurements of the same operation. At threshold four against the full pool, this audit identified 431 cross-split pairs versus 439 reported independently \cite{ref8}; 98 pixel-identical training images versus 104 reported; and only 7 byte-identical files --- identical content can exist in differently encoded files. Remaining differences were considered implementation-level (matching definitions, resizing, filtering). Threshold sensitivity (full-pool comparison, reliability seed 42) moved retained accuracy 0.9888 ($\tau=0$, $n=894$) $\rightarrow$ 0.9845 ($\tau=6$, $n=452$) $\rightarrow$ 0.9722 ($\tau=10$, $n=108$), while fusion-arm ranking was preserved; the primary 598-image result uses the cluster-training pool and must be reported separately. The audit demonstrates that exact-duplicate removal does not eliminate visually similar observations, and supports reporting threshold, pool, counting unit, flagged counts, and retained sample size together.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{../../../outputs/figures/fig2_workflow.pdf}
+\caption{Cluster-grouped evaluation protocol and leakage reconciliation. Hash-threshold sensitivity of retained test size and accuracy is tabulated in Section~4.1.}
+\label{fig:workflow}
+\end{figure}
+
+\subsection{Main BRISC Classification and Segmentation Results}
+The primary comparison evaluates four multitask fusion strategies against a classification-only DenseNet-121 model, using three random seeds.
+
+\begin{table}[!t]
+\caption{Main results on the official BRISC test set (mean $\pm$ SD, 3 seeds)}
+\label{tab:main}
+\centering
+\footnotesize
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Model & Accuracy & Macro-F1 & ECE15 & Brier & Dice \\
+\midrule
+Reliability & $0.9857\pm0.0035$ & 0.9863 & 0.0131 & 0.0262 & 0.8577 \\
+Consistency & $0.9863\pm0.0038$ & 0.9862 & 0.0112 & 0.0237 & 0.8516 \\
+Concatenation & $0.9873\pm0.0032$ & 0.9871 & 0.0116 & 0.0235 & 0.8600 \\
+Attention & $0.9800\pm0.0035$ & 0.9797 & 0.0177 & 0.0352 & 0.8508 \\
+DenseNet-cls & $0.9770\pm0.0035$ & 0.9785 & 0.0167 & 0.0386 & --- \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\subsubsection{Multitask Learning Performance}
+The concatenation multitask model achieved 0.9873 accuracy versus 0.9770 for the classification-only baseline, an absolute difference of approximately 1.03 percentage points. The paired comparison was statistically significant ($p=0.0013$) and survived Holm correction, supporting the use of predicted-mask features in the classification pathway within the evaluated BRISC setting. Multitask segmentation Dice reached approximately 0.85--0.86.
+
+\subsubsection{Fusion Comparison}
+Although multitask learning improved classification over the matched baseline, the four fusion mechanisms did not show statistically significant pairwise differences after correction. Concatenation produced the highest mean accuracy and Dice; attention performed less strongly; reliability gating and presence consistency did not demonstrate significant improvement over concatenation. Simple concatenation is therefore the reference fusion mechanism for the evaluated system. De-duplicated accuracies (0.965--0.985) preserve the ordering.
+
+\subsubsection{Reliability-Gate Behaviour}
+The reliability gate converged to approximately $0.53\pm0.007$, behaving similarly to a nearly fixed weighting rather than making strongly differentiated reliability-based decisions. Its entropy and presence signals saturate on clean images (noisy-OR presence is close to one for most tumor slices), and its IoU-threshold supervision may encourage predicting segmentation quality rather than downstream classification utility. The mechanism therefore produced no meaningful advantage over concatenation.
+
+\subsubsection{Presence-Consistency Behaviour}
+Presence consistency changed accuracy by no more than approximately 0.002 ($p=1.0$) and reduced corruption retention from 0.743 to 0.713. Encouraging agreement between two already-correlated quantities did not improve classification, and clean-data and corruption results must be considered together.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{../../../outputs/figures/fig3_confusion_roc_pr.pdf}
+\caption{Confusion matrix and ROC/PR curves for the reliability model on the official test. Tumor-versus-no-tumor AUC saturates at 1.000 for multitask arms; see Section~4.6.}
+\label{fig:roc}
+\end{figure}
+
+\subsection{Classification-Only Backbone Comparisons}
+Additional classification-only models examined whether performance was specific to DenseNet-121. Three-seed official-test accuracies were: ResNet50 $0.9837\pm0.0035$, ConvNeXt-Tiny $0.9827\pm0.0023$, EfficientNetV2-S $0.9780\pm0.0070$, and Swin-T $0.9753\pm0.0093$ --- all within the multitask band, indicating backbone choice alone did not explain fusion differences. The supplementary ViT-B/16 classification-only configuration achieved 0.8660 official-test accuracy (0.8495 de-duplicated), reported as a negative observation for that specific configuration rather than a general verdict on transformer architectures.
+
+\subsection{Corruption Robustness}
+Under the 30-cell corruption grid, mean relative retention ranked ConvNeXt-Tiny first (MRRS 0.840), followed by attention (0.793) and Swin-T (0.776); concatenation (0.761) and reliability (0.743) sat mid-pack, and consistency (0.713) trailed its base model. Strong Gaussian noise, contrast degradation, and blur dominated failures. High clean-data accuracy therefore does not imply robustness under degraded inputs; the reliability gate did not improve robustness over concatenation, and presence consistency --- approximately neutral on clean data --- reduced retention under corruption.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{../../../outputs/figures/fig9_robustness.pdf}
+\caption{Corruption robustness (MRRS) by model on held-out validation. The reliability gate does not improve retention over concatenation.}
+\label{fig:robust}
+\end{figure}
+
+\subsection{Calibration and Selective Prediction}
+On clean data, ensembles reached 0.987--0.992 accuracy with temperature-scaled ECE of approximately 0.005--0.014, and MC-dropout entropy provided useful error detection (AUROC 0.78--0.97). Under strong Gaussian noise, validation accuracy collapsed to approximately 0.312, ECE rose from approximately 0.010 to 0.632, and temperature scaling fitted on clean validation reduced it only to approximately 0.587 --- clean-fitted calibration cannot correct severe degradation. Disagreement-based abstention was worse than entropy as a composite under corruption (AURC 0.130 vs.\ 0.119 for reliability), with a de-duplicated paired difference of $+0.006$ (CI $[-0.001, 0.015]$) that includes zero. As a single signal, disagreement error-AUROC was condition-dependent (0.88 under blur vs.\ entropy 0.74; 0.52 under Gaussian noise vs.\ 0.79). Split-conformal prediction held 0.916 coverage under Gaussian noise when calibrated on same-condition validation, but only with mean set size 3.23 of 4 classes; on clean de-duplicated data coverage slipped to 0.876 at nominal 0.90 because de-duplication breaks exchangeability. Coverage must therefore be interpreted together with set size and calibration split.
+
+\subsection{AUC Saturation}
+Tumor-versus-no-tumor AUC reached 1.000 for the reliability, concatenation, and attention multitask arms. With zero placement variance, DeLong comparisons among them were non-estimable, and versus classification-only DenseNet the comparison was non-significant ($p=0.41$). A test set on which three independently trained systems achieve perfect separation cannot adjudicate between them; paired error-count tests on the de-duplicated subset remain informative, which is why superiority claims rest on them alone.
+
+\subsection{BraTS 2024 Volumetric Segmentation}
+The full patient-grouped protocol (200 cases; 136/32/32; patch 96; four seeds per arm) confirms the pilot pattern at scale. On complete inputs, the standard 3D U-Net reached WT/TC/ET Dice 0.8848/0.7045/0.6893 (mean $0.7595\pm0.0261$; HD95 10.45/13.41/9.78~mm; ASSD 1.88/2.94/2.89~mm), while modality-dropout training reached 0.8701/0.6756/0.6509 (mean $0.7322\pm0.0202$; HD95 9.47/13.59/9.56~mm; ASSD 1.78/3.60/2.83~mm). Case-level paired bootstrap MDP$-$STD differences were WT $-0.015$ [$-0.023,-0.008$], TC $-0.029$ [$-0.051,-0.009$], and ET $-0.038$ [$-0.067,-0.014$] --- a small, consistent clean-input cost. All aggregates recompute exactly from pulled-back saved masks (Dice and HD95 differences 0.0 for all eight runs).
+
+\begin{table*}[!t]
+\caption{BraTS full-protocol segmentation results (test $n=32$, 4 seeds/arm, patch 96; mean across seeds)}
+\label{tab:brats}
+\centering
+\small
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Region & STD Dice & MDP Dice & STD HD95 (mm) & MDP HD95 (mm) & STD ASSD (mm) & MDP ASSD (mm) \\
+\midrule
+WT & 0.8848 & 0.8701 & 10.45 & 9.47 & 1.88 & 1.78 \\
+TC & 0.7045 & 0.6756 & 13.41 & 13.59 & 2.94 & 3.60 \\
+ET & 0.6893 & 0.6509 & 9.78 & 9.56 & 2.89 & 2.83 \\
+Mean & 0.7595 & 0.7322 & --- & --- & --- & --- \\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+\subsection{Missing-Modality Evaluation}
+Under zeroed sequences the ordering reverses where it matters: removing T2/FLAIR raised MDP mean Dice by $+0.331$ (CI $[+0.284,+0.383]$; WT alone $+0.521$), and removing T1n by $+0.137$ ($[+0.085,+0.187]$); removing T2w ($+0.034$) and contrast-enhanced T1 ($+0.015$) yielded differences whose intervals include zero, with ET Dice under T1c/T2w removal slightly favouring STD. Without T1c the enhancing-tumor estimate collapses for both arms, while without T2/FLAIR whole-tumor extent survives only under dropout training. Single-modality inputs collapse for both arms (only-T1c mean Dice 0.101 STD / 0.123 MDP; only-T2/FLAIR 0.184/0.242).
+
+\subsection{Reduced-Data Experiments}
+Supplementary BraTS training-size checks (seed 42 only) reached mean Dice 0.7646 at 50\% training data (68 cases) and 0.6836 at 25\% (34 cases), versus 0.7246 for the full-data seed-42 standard run. Because these are single-seed comparisons, the 50\% result must not be interpreted as evidence that reducing training data improves segmentation; seed variance dominates that contrast, while the 25\% degradation is unambiguous.
+
+\subsection{Supplementary Configuration Ablations}
+Additional single-seed experiments (seed 42, cluster-grouped protocol) probed losses, task weights, resolution, augmentation, and batch size. All variants landed within about one accuracy point of the concatenation reference on both official and de-duplicated tests (Table~\ref{tab:supp}). Focal loss was nominally best (0.9850 official, 0.9766 de-duplicated, Dice 0.8650); class-weighted and uncertainty-weighted losses were unremarkable; segmentation-weight changes traded classification and Dice in opposite directions; resolution 160, no augmentation, batch 16, and reliability-loss supervision were neutral within noise. These single-seed ablations are exploratory and close the configuration space rather than support ranking claims.
+
+\begin{table}[!t]
+\caption{Supplementary single-seed configurations (seed 42; official test $n=1{,}000$, de-duplicated $n=598$)}
+\label{tab:supp}
+\centering
+\footnotesize
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Variant & Acc.\ official & Acc.\ de-duplicated & Seg.\ Dice \\
+\midrule
+Focal loss & 0.9850 & 0.9766 & 0.8650 \\
+Weighted CE & 0.9780 & 0.9666 & 0.8595 \\
+Uncertainty-weighted loss & 0.9770 & 0.9682 & 0.8336 \\
+Seg.\ weight 0.25 & 0.9800 & 0.9766 & 0.8510 \\
+Seg.\ weight 1.0 & 0.9750 & 0.9649 & 0.8466 \\
+Reliability loss ($w=0.5$) & 0.9800 & 0.9749 & 0.8570 \\
+Resolution 160 & 0.9800 & 0.9716 & 0.8451 \\
+No augmentation & 0.9820 & 0.9749 & 0.8572 \\
+Batch 16 & 0.9790 & 0.9699 & 0.8644 \\
+Segmentation-only & 0.2470* & 0.2191* & 0.8373 \\
+ViT-B/16 (cls-only) & 0.8660 & 0.8495 & --- \\
+\bottomrule
+\multicolumn{4}{@{}l}{\footnotesize *Classification head receives no loss by construction.}\\
+\end{tabular}}
+\end{table}
+
+\subsubsection{Segmentation-Only Decomposition}
+The segmentation-only run (classification weight zero) reached segmentation Dice 0.8373 without any classification supervision, versus 0.845--0.865 across multitask variants --- consumed-mask classification supervision is therefore not what makes the segmentation head work, just as segmentation supervision is what lifts classification (Section~4.2). Its classification accuracy (0.2470) is uninterpretable by construction.
+
+\subsection{Explainability Results}
+Grad-CAM faithfulness (mass-in-mask lift over uniform, seeded random 119-slice tumor sample) was $3.56\times$ overall but class-dependent (glioma $2.12\times$, meningioma $5.28\times$, pituitary $0.94\times$ --- no localization), and an earlier convenience sample yielded $1.83\times$, quantifying sampling dependence. Head-to-head, Grad-CAM ($3.01\times$, $n=24$) exceeded Grad-CAM++ ($2.05\times$); occlusion ($4.67\times$) and integrated gradients ($1.52\times$) used only 8 slices and are exploratory. Absolute mass-in-mask remains 0.064: heatmaps localize imperfectly and prove nothing about clinical reasoning.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{../../../outputs/figures/fig11_gradcam.pdf}
+\caption{Grad-CAM examples with ground-truth masks (top) and lowest-confidence failures (bottom). Pituitary localization fails; see text.}
+\label{fig:gradcam}
+\end{figure}
+
+\subsection{Counterfactual Utility-Gated Exchange}
+A counterfactual-utility-gated spatial exchange (CUGE) --- supervising exchange weights by measured downstream loss reduction rather than entropy or IoU proxies --- was implemented and trained at reduced (medium) scale. It underperformed both its no-exchange ablation (validation 0.715 vs.\ 0.823) and concatenation (0.807). Retained as a negative feasibility result, it completes a consistent pattern across three gating philosophies: on this benchmark, learned cross-task gating does not beat letting the classifier see both representations. No general claim about counterfactual interaction mechanisms is made, and CUGE was not expanded to a full multi-seed study after the negative medium result.
+
+\section{Discussion}
+\subsection{Duplicate-Aware Evaluation Changes Interpretation}
+The BRISC audit found substantial near-duplicate relationships across official pools, and the literature's apparent disagreements dissolve once counting unit, pool, threshold, and resize filter are matched. Exact-duplicate removal does not guarantee independent testing: neighbouring slices of the same scans are the correlated-observation leakage formalized by \cite{ref8,ref6}. Practical recommendation: construct duplicate-aware groups before partitioning, then model.
+
+\subsection{Consumed-Mask Multitask Learning Improves Classification}
+Every multitask arm beat the matched classification-only DenseNet by 0.3--1.0 accuracy points with paired significance, and segmentation Dice reached 0.85--0.86 as a by-product. The classifier receives the predicted soft mask through probability-weighted pooling --- global information plus tumor-focused features --- which supports the consumed-mask hypothesis within this protocol. This does not establish that all multitask models improve classification in general, nor any clinical generalization claim.
+
+\subsection{More Complex Fusion Does Not Guarantee Better Performance}
+Reliability gating converged to a near-fixed half-and-half mix because its entropy/presence signals saturate on clean data and its IoU-threshold supervision teaches mask quality rather than classification utility. Presence consistency aligns two quantities already correlated through the shared encoder, buying nothing clean and costing under corruption. Utility-supervised exchange (CUGE) fails for a related reason: when segmentation features rarely change the classification decision on clean data, measured utility is near-zero and noisy. None of this condemns cross-task interaction in general --- UML's evidential mediation \cite{ref7} and synergistic interaction networks \cite{ref11} report gains in other regimes --- but on paired 2D slices with a shared encoder, concatenation plus ensembles remains the design to beat, and future mechanisms should be required to beat it under corruption, not only on clean data.
+
+\subsection{Robustness and Calibration Must Be Evaluated Together}
+Clean-data performance is an incomplete description of model behaviour. ConvNeXt-Tiny retained the most accuracy under corruption; the reliability gate had nothing to modulate once its signals saturated jointly; and the consistency arm's degradation-transfer penalty warns against clean-data-only ablation. Calibration fitted on clean validation collapsed under strong noise (ECE 0.010 $\rightarrow$ 0.632; temperature scaling only to 0.587), because monotone recalibration cannot repair a ranking destroyed by noise. For medical imaging, confidently wrong predictions are harder to catch than uncertain ones, so calibration should be examined across input conditions, not only on clean validation.
+
+\subsection{Disagreement Is Not Universally Better Than Entropy}
+Disagreement-based abstention is redundant with entropy where data are clean and unreliable where they are not: as a composite it was worse than entropy alone in every arm under corruption, and as a single signal its error-AUROC ranged from 0.88 under blur to 0.52 under Gaussian noise. Disagreement may carry complementary information for mild degradations, but a single disagreement score should not be assumed reliable across conditions.
+
+\subsection{Conformal Prediction Requires Careful Interpretation}
+Calibrated on same-condition validation, conformal prediction held 0.916 coverage under Gaussian noise only by returning sets averaging 3.23 of 4 classes --- limited practical discrimination. On clean de-duplicated data, coverage slipped to 0.876 at nominal 0.90 because de-duplication breaks exchangeability. Coverage guarantees are only as meaningful as the splits that produced them, and must be reported with set size.
+
+\subsection{Missing-Modality Training Has a Conditional Benefit}
+Modality dropout trades complete-input performance (mean Dice 0.7322 vs.\ 0.7595) for robustness under selected missing-sequence conditions (largest: no T2/FLAIR, +0.331). Its usefulness depends on expected sequence availability at deployment; it is not universally superior, and single-modality inputs still collapse for both arms.
+
+\subsection{Backbone and Training-Configuration Findings}
+ResNet50, ConvNeXt-Tiny, EfficientNetV2-S, and Swin-T were broadly competitive with the multitask band, so backbone choice alone does not explain fusion differences. The ViT-B/16 configuration performed substantially worse in this setup --- a configuration-specific negative, not a transformer verdict. Supplementary loss/training variants were mostly neutral within noise; focal loss was nominally best single-seed but not established by multi-seed comparison. Exploratory configuration comparisons must not be read as principal rankings.
+
+\subsection{Explainability Does Not Establish Clinical Reasoning}
+Grad-CAM localization varied by class (pituitary lift $0.94\times$, below uniform), demonstrating that explanation maps are diagnostics of model behaviour, not evidence of medically meaningful reasoning. A visually plausible heatmap cannot establish clinical validity; expert anatomical assessment would be required.
+
+\subsection{Comparison With Previous Studies}
+Vajjhala \emph{et al.} \cite{ref8} used frozen features with duplicate-aware filtering (macro-F1 $\sim$77.3\%); our fine-tuned multitask models retain 98.5\% on the de-duplicated subset. The gap reflects fine-tuning capacity and different test constructions, not a contradiction, and cautions against cross-design number comparisons. Huang \emph{et al.} \cite{ref6} manipulated training-set composition (+2.6 points); we remove test-side duplicates after cluster-grouped training ($\leq$1.1-point drop) --- different estimands, compatible findings. If de-duplication moves fine-tuned accuracy by only $\sim$1 point, leakage still matters for three reasons: training-side retention changes what is learned (+2.6 points in \cite{ref6}); the saturated AUC ceiling hides ranking failure; and frozen-probe scores collapse by over 20 points under filtering \cite{ref8}, showing inflation depends on memorization capacity --- precisely what a benchmark must not reward.
+
+\subsection{Practical Implications}
+(1) Detect near-duplicates before training. (2) Partition at cluster level where grouping information exists. (3) Report official and de-duplicated results separately. (4) State threshold, pool, and counting unit with every overlap figure. (5) Compare multitask learning against a matched single-task baseline. (6) Require complex fusion to beat concatenation measurably. (7) Evaluate calibration under degraded inputs. (8) Report coverage with retained prediction quality. (9) Evaluate missing-modality robustness separately from complete-input performance. (10) Treat explainability as diagnostic, not proof of reasoning.
+
+\section{Limitations}
+\textbf{A. Absence of BRISC patient identifiers.} BRISC distributes no patient identifiers, so patient-level generalization is unverifiable there; perceptual-hash grouping reduces but cannot eliminate same-scan slice relationships, and must never be read as patient independence. \textbf{B. Lack of external validation.} No external dataset was evaluated; UCSF-PDGM (495 patients, CC BY 4.0 \cite{ref23}) is identified as the segmentation-only validation target pending overlap exclusion and compatibility confirmation. \textbf{C. Synthetic corruptions.} Controlled synthetic degradations cannot certify robustness across hospitals, scanners, protocols, or populations. \textbf{D. BraTS scope.} Full-scale within this dataset (32 test cases, four seeds) but single-dataset, single-split; results should not be generalized to all brain-tumor populations or conditions. \textbf{E. BraTS data-use documentation.} The local copy's access/licence documentation is unresolved in our records and must be completed by the authors before publication; no BraTS data are redistributed. \textbf{F. Bootstrap unit.} Primary BRISC bootstrap is image-level (group bootstrap over hash clusters, as in \cite{ref8}, is a recommended refinement); intervals coincide to $\sim$0.001 in our checks. \textbf{G. Explainability limits.} Small samples for occlusion/IG and class-dependent Grad-CAM failure (pituitary) limit explanation conclusions. \textbf{H. Architecture scope.} Attention U-Net, UNETR, Swin UNETR, anatomical consistency loss, full BRISC reduced-data grid, domain generalization, self-supervised pretraining, patient-level aggregation for BRISC, and full multi-seed CUGE were not completed and no results are claimed for them. \textbf{I. Hardware reproducibility.} Checkpoints, predictions, and configurations are retained, but GPU floating-point non-determinism means exact training-trajectory reproduction across environments may not be possible. \textbf{J. Clinical interpretation.} No prospective clinical evaluation, radiologist assessment, workflow integration, or patient-outcome analysis was performed; the models are not validated diagnostic systems.
+
+\section{Future Work}
+\textbf{A. Independent external validation} with frozen checkpoints (UCSF-PDGM identified, pending overlap exclusion and licence confirmation) is the immediate next step. \textbf{B. Patient-level evaluation} requires future datasets with patient/examination identifiers rather than hash surrogates. \textbf{C. Scanner/acquisition robustness} across institutions and protocols, complementing synthetic corruptions with real distribution shift. \textbf{D. Improved calibration} fitted under multiple corruption conditions (condition-aware uncertainty beyond clean-fitted temperature scaling). \textbf{E. Improved missing-modality models} (modality-specific encoders, learned modality masks, cross-modal reconstruction, modality-aware attention, feature imputation, missing-modality uncertainty), judged on both complete-input cost and missing-input benefit. \textbf{F. Radiologist evaluation} of explanations against expert-identified boundaries. \textbf{G. More segmentation baselines} (Attention U-Net, UNETR, Swin UNETR, nnU-Net pipelines). \textbf{H. Larger-scale statistics} with bigger independent cohorts, more seeds, and cluster-aware resampling.
+
+\section{Conclusion}
+Duplicate-aware evaluation changes both the numbers and the conclusions on BRISC 2025: contamination is large, definition-dependent in its exact count, and sufficient to saturate ranking metrics; consumed-mask multitask learning genuinely helps classification; and gating, consistency, and disagreement mechanisms that appear plausible on clean data do not survive paired, corruption-conditional testing. The BraTS study adds a conditional lesson: modality-dropout training sacrifices complete-input Dice (0.7322 vs.\ 0.7595) for large gains when T2/FLAIR or T1n are missing. The protocol and measurements reported here --- cluster-grouped splitting, definition-matched reconciliation, threshold sensitivity, de-duplicated reporting, and degradation-conditional uncertainty analysis --- are intended as reusable minimum practice for paired brain-tumor benchmarks, and as a caution against mistaking benchmark leakage for modeling progress. The immediate next step is frozen-checkpoint external validation on an independent glioma cohort; until such evidence exists, deployment claims for any of the systems studied here would be premature.
+\authorcontributions{Conceptualization, methodology, experiments, analysis and writing were carried out by the authors jointly; all authors reviewed the final manuscript.}
+\funding{No external funding was received for this study.}
+\institutionalreview{Retrospective secondary analysis of public, de-identified datasets; no new human-participant data were collected.}
+\informedconsent{Not applicable.}
+\dataavailability{BRISC 2025 is publicly available under its dataset terms. BraTS 2024 is distributed under challenge registration and data-use requirements. Derived split manifests and experimental artifacts are retained in the project record; original restricted imaging data will not be redistributed.}
+\acknowledgments{The authors acknowledge the providers of the BRISC 2025 and BraTS 2024 datasets. AI-assisted tools were used to support literature organization, language editing, and aspects of code and manuscript preparation; the authors are responsible for the experimental design, execution, interpretation, and verification of the reported results.}
+\conflictsofinterest{The authors declare no conflict of interest.}
+\begin{thebibliography}{00}
+\bibitem{ref1} J.~M. Drago \emph{et al.}, ``The Ritz adjoint method for MRI pulse design,'' \emph{IEEE Trans. Med. Imaging}, vol.~45, no.~9, pp.~4770--4783, Sep.~2026, doi: 10.1109/TMI.2026.3709056.
+\bibitem{ref2} C.-M. Feng \emph{et al.}, ``Multimodal transformer for accelerated MR imaging,'' \emph{IEEE Trans. Med. Imaging}, vol.~42, pp.~2804--2816, 2023, doi: 10.1109/TMI.2022.3180228.
+\bibitem{ref3} S. Saeedi \emph{et al.}, ``MRI-based brain tumor detection using convolutional deep learning methods and chosen machine learning techniques,'' \emph{BMC Med. Inform. Decis. Mak.}, vol.~23, 16, 2023, doi: 10.1186/s12911-023-02114-6.
+\bibitem{ref4} K. Kumar \emph{et al.}, ``An improved deep learning unsupervised approach for MRI tissue segmentation for Alzheimer's disease detection,'' \emph{IEEE Access}, vol.~12, pp.~188114--188121, 2024, doi: 10.1109/ACCESS.2024.3510454.
+\bibitem{ref5} Y. Liu \emph{et al.}, ``DARE-FUSE: Domain aligned evidence guided learning for joint brain tumor MRI segmentation and classification,'' \emph{npj Digit. Med.}, vol.~9, no.~1, 178, 2026, doi: 10.1038/s41746-026-02365-3.
+\bibitem{ref6} Y. Huang \emph{et al.}, ``Near-duplicate contamination inflates brain MRI benchmark performance: A size-matched, multi-seed MedNeXt-B study,'' \emph{Front. Med.}, vol.~13, 1955863, 2026, doi: 10.3389/fmed.2026.1955863.
+\bibitem{ref7} K. Ren \emph{et al.}, ``Uncertainty-informed mutual learning for joint medical image classification and segmentation,'' in \emph{Proc. MICCAI}, LNCS, pp.~35--45, 2023, doi: 10.1007/978-3-031-43901-8\_4.
+\bibitem{ref8} N.~R. Vajjhala, E. Ramollari, and R. Kumar, ``Validation is not enough: A duplicate-aware, reproducible frozen-feature benchmark for brain tumour MRI classification on BRISC 2025,'' \emph{Information}, vol.~17, no.~11, 1175, 2026, doi: 10.3390/info17111175.
+\bibitem{ref9} M. Yagis \emph{et al.}, ``Effect of data leakage in brain MRI classification using 2D convolutional neural networks,'' \emph{Sci. Rep.}, vol.~11, 22544, 2021, doi: 10.1038/s41598-021-01681-w.
+\bibitem{ref10} X. Wang \emph{et al.}, ``Joint learning of 3D lesion segmentation and classification for explainable COVID-19 diagnosis,'' \emph{IEEE Trans. Med. Imaging}, vol.~40, no.~9, pp.~2463--2476, 2021, doi: 10.1109/TMI.2021.3079709.
+\bibitem{ref11} M. Zhu, Z. Chen, and Y. Yuan, ``DSI-Net: Deep synergistic interaction network for joint classification and segmentation with endoscope images,'' \emph{IEEE Trans. Med. Imaging}, vol.~40, no.~12, pp.~3315--3325, 2021, doi: 10.1109/TMI.2021.3083586.
+\bibitem{ref12} Q. Kang \emph{et al.}, ``Thyroid nodule segmentation and classification in ultrasound images through intra- and inter-task consistent learning,'' \emph{Med. Image Anal.}, vol.~79, 102443, 2022, doi: 10.1016/j.media.2022.102443.
+\bibitem{ref13} Y. Gal and Z. Ghahramani, ``Dropout as a Bayesian approximation: Representing model uncertainty in deep learning,'' in \emph{Proc. ICML}, 2016, arXiv:1506.02142.
+\bibitem{ref14} B. Lakshminarayanan, A. Pritzel, and C. Blundell, ``Simple and scalable predictive uncertainty estimation using deep ensembles,'' in \emph{Proc. NeurIPS}, 2017, arXiv:1612.01474.
+\bibitem{ref15} C. Guo \emph{et al.}, ``On calibration of modern neural networks,'' in \emph{Proc. ICML}, 2017, arXiv:1706.04599.
+\bibitem{ref16} Y. Geifman and R. El-Yaniv, ``Selective classification for deep neural networks,'' in \emph{Proc. NeurIPS}, 2017, arXiv:1705.08500.
+\bibitem{ref17} A.~N. Angelopoulos and S. Bates, ``A gentle introduction to conformal prediction and distribution-free uncertainty quantification,'' arXiv:2107.07511, 2021.
+\bibitem{ref18} G.~E. Mosquera Rojas \emph{et al.}, ``Towards trustworthy AI for glioma diagnosis: A task-aware evaluation of uncertainty quantification,'' \emph{Mach. Learn. Biomed. Imaging (MELBA)}, 2026, doi: 10.59275/j.melba.2026-456d.
+\bibitem{ref19} J. Zhao and S. Li, ``When evidence modeling meets knowledge distillation,'' \emph{Med. Image Anal.}, vol.~105, 103677, 2025, doi: 10.1016/j.media.2025.103677.
+\bibitem{ref20} A. Fateh \emph{et al.}, ``BRISC: Annotated dataset for brain tumor segmentation and classification,'' \emph{Sci. Data}, vol.~13, 361, 2026, doi: 10.1038/s41597-026-06753-y.
+\bibitem{ref21} B.~H. Menze \emph{et al.}, ``The multimodal brain tumor image segmentation benchmark (BRATS),'' \emph{IEEE Trans. Med. Imaging}, vol.~34, no.~10, pp.~1993--2024, 2015, doi: 10.1109/TMI.2014.2377694.
+\bibitem{ref22} C. de Verdier \emph{et al.}, ``BraTS 2024 post-treatment glioma challenge,'' arXiv:2405.18368, 2024.
+\bibitem{ref23} E. Calabrese \emph{et al.}, ``The UCSF Preoperative Diffuse Glioma MRI (UCSF-PDGM) dataset,'' \emph{The Cancer Imaging Archive}, doi: 10.7937/tcia.bdgf-8v37, 2022 (CC BY 4.0).
+\bibitem{ref24} F. Isensee \emph{et al.}, ``nnU-Net: A self-configuring method for deep learning-based biomedical image segmentation,'' \emph{Nat. Methods}, vol.~18, pp.~203--211, 2021.
+\bibitem{ref25} O. Ronneberger, P. Fischer, and T. Brox, ``U-Net: Convolutional networks for biomedical image segmentation,'' in \emph{Proc. MICCAI}, 2015.
+\bibitem{ref26} K. He \emph{et al.}, ``Deep residual learning for image recognition,'' in \emph{Proc. CVPR}, pp.~770--778, 2016, doi: 10.1109/CVPR.2016.90.
+\bibitem{ref27} G. Huang \emph{et al.}, ``Densely connected convolutional networks,'' in \emph{Proc. CVPR}, pp.~2261--2269, 2017, doi: 10.1109/CVPR.2017.243.
+\bibitem{ref28} M. Tan and Q. Le, ``EfficientNet: Rethinking model scaling for convolutional neural networks,'' in \emph{Proc. ICML}, 2019, arXiv:1905.11946.
+\bibitem{ref29} Z. Liu \emph{et al.}, ``A ConvNet for the 2020s,'' in \emph{Proc. CVPR}, 2022, arXiv:2201.03545.
+\bibitem{ref30} Z. Liu \emph{et al.}, ``Swin transformer: Hierarchical vision transformer using shifted windows,'' in \emph{Proc. ICCV}, 2021.
+\bibitem{ref31} A. Dosovitskiy \emph{et al.}, ``An image is worth 16x16 words: Transformers for image recognition at scale,'' in \emph{Proc. ICLR}, 2021, arXiv:2010.11929.
+\bibitem{ref32} S. Lee \emph{et al.}, ``Missing modality-aware calibration for trustworthy brain tumor segmentation,'' in \emph{Proc. MICCAI}, LNCS, 2026, doi: 10.1007/978-3-032-38079-1\_39.
+\bibitem{ref33} Z. Zhao, H. Yang, and J. Sun, ``Modality-adaptive feature interaction for brain tumor segmentation with missing modalities,'' in \emph{Proc. MICCAI}, LNCS, 2022, doi: 10.1007/978-3-031-16443-9\_18.
+\bibitem{ref34} M. Tejani \emph{et al.}, ``Checklist for Artificial Intelligence in Medical Imaging (CLAIM): 2024 update,'' \emph{Radiol. Artif. Intell.}, vol.~6, e240300, 2024, doi: 10.1148/ryai.240300.
+\bibitem{ref35} L. Maier-Hein \emph{et al.}, ``Metrics reloaded: Recommendations for image analysis validation,'' \emph{Nat. Methods}, vol.~21, pp.~195--212, 2024, doi: 10.1038/s41592-023-02151-z.
+\end{thebibliography}
+\end{document}
