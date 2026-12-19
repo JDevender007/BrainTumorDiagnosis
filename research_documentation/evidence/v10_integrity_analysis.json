@@ -1,20 +1,20 @@
 {
   "stats": {
-    "word_count": 9444,
-    "sentences": 587,
+    "word_count": 9022,
+    "sentences": 559,
     "sent_len_mean": 14.6,
-    "sent_len_sd": 10.2,
-    "sent_len_cv": 0.701,
+    "sent_len_sd": 10.3,
+    "sent_len_cv": 0.707,
     "pct_sent_10_20_words": 39.5,
-    "lexical_diversity_ttr": 0.215,
+    "lexical_diversity_ttr": 0.216,
     "transition_per_1000w": {
       "furthermore": 0.0,
       "moreover": 0.0,
       "additionally": 0.0,
       "notably": 0.0,
-      "consequently": 0.21,
-      "therefore": 0.85,
-      "however": 0.32,
+      "consequently": 0.22,
+      "therefore": 0.89,
+      "however": 0.33,
       "in contrast": 0.0,
       "for example": 0.0,
       "in particular": 0.0,
@@ -30,15 +30,7 @@
         4
       ],
       [
-        "this study",
-        4
-      ],
-      [
         "the present",
-        4
-      ],
-      [
-        "brats 2024",
         4
       ],
       [
@@ -51,6 +43,14 @@
       ],
       [
         "near duplicate",
+        3
+      ],
+      [
+        "the brisc",
+        3
+      ],
+      [
+        "this study",
         3
       ]
     ],
@@ -80,10 +80,6 @@
         7
       ],
       [
-        "author confirmation required",
-        7
-      ],
-      [
         "2026 doi 10",
         7
       ],
@@ -93,6 +89,10 @@
       ],
       [
         "mask multitask learning",
+        6
+      ],
+      [
+        "near duplicate contamination",
         6
       ]
     ],
@@ -175,62 +175,62 @@
   },
   "overlap": {
     "prior_versions_v5_v6_self": {
-      "target_8grams": 9395,
-      "overlap_8grams": 1220,
-      "overlap_pct_of_target": 12.99,
+      "target_8grams": 8974,
+      "overlap_8grams": 1213,
+      "overlap_pct_of_target": 13.52,
       "example_overlaps": [
-        "0032 0 9871 0 0116 0 0235 0",
-        "imaging vol 34 no 10 pp 1993 2024",
-        "9871 0 0116 0 0235 0 8600 attention",
-        "set on which three independently trained systems achieve",
-        "0 521 and removing t1n by 0 137",
-        "6893 0 6509 9 78 9 56 2",
-        "9850 0 9766 0 8650 weighted ce 0",
-        "were specified in project documentation before the selective"
+        "ranking metrics consumed mask multitask learning genuinely helps",
+        "pp 2463 2476 2021 doi 10 1109 tmi",
+        "vit b 16 cls only 0 8660 0",
+        "et al nnu net a self configuring method",
+        "al near duplicate contamination inflates brain mri benchmark",
+        "leakage in brain mri classification using 2d convolutional",
+        "as a bayesian approximation representing model uncertainty in",
+        "learn biomed imaging melba 2026 doi 10 59275"
       ]
     },
     "prior_version_v9_self": {
-      "target_8grams": 9395,
-      "overlap_8grams": 9035,
-      "overlap_pct_of_target": 96.17,
+      "target_8grams": 8974,
+      "overlap_8grams": 8607,
+      "overlap_pct_of_target": 95.91,
       "example_overlaps": [
-        "imaging vol 34 no 10 pp 1993 2024",
-        "of clean accuracy mrrs is mrrs n i",
-        "and a clean is the corresponding clean accuracy",
-        "the hypotheses were documented before the selective experiments",
-        "3d u net reached wt tc et dice",
-        "same operation at threshold four against the full",
-        "encoded files remaining differences were considered implementation level",
-        "s contains segmentation entropy foreground probability mass the"
+        "contamination in brain mri datasets a major challenge",
+        "statistics with bigger independent cohorts more seeds and",
+        "contains 6 000 contrast enhanced t1 weighted brain",
+        "zero as a single signal disagreement error auroc",
+        "ablation reliability regression an optional reliability regression objective",
+        "project documentation before the selective prediction experiments they",
+        "joint classification and segmentation joint classification and segmentation",
+        "2025 brisc 2025 contains 6 000 contrast enhanced"
       ]
     },
     "own_project_docs": {
-      "target_8grams": 9395,
-      "overlap_8grams": 171,
-      "overlap_pct_of_target": 1.82,
+      "target_8grams": 8974,
+      "overlap_8grams": 169,
+      "overlap_pct_of_target": 1.88,
       "example_overlaps": [
-        "0032 0 9871 0 0116 0 0235 0",
-        "et al missing modality aware calibration for trustworthy",
-        "9871 0 0116 0 0235 0 8600 attention",
-        "bates a gentle introduction to conformal prediction and",
-        "were specified in project documentation before the selective",
-        "ai for glioma diagnosis a task aware evaluation",
-        "kang et al thyroid nodule segmentation and classification",
-        "duplicate contamination inflates brain mri benchmark performance a"
+        "glioma 2 12 meningioma 5 28 pituitary 0",
+        "reproducible frozen feature benchmark for brain tumour mri",
+        "et al nnu net a self configuring method",
+        "0 0038 0 9862 0 0112 0 0237",
+        "al near duplicate contamination inflates brain mri benchmark",
+        "but collapsed under strong gaussian noise 0 632",
+        "de verdier et al brats 2024 post treatment",
+        "huang et al near duplicate contamination inflates brain"
       ]
     },
     "references_bib_titles": {
-      "target_8grams": 9395,
+      "target_8grams": 8974,
       "overlap_8grams": 80,
-      "overlap_pct_of_target": 0.85,
+      "overlap_pct_of_target": 0.89,
       "example_overlaps": [
-        "ai for glioma diagnosis a task aware evaluation",
-        "bayesian approximation representing model uncertainty in deep learning",
+        "an image is worth 16x16 words transformers for",
+        "reproducible frozen feature benchmark for brain tumour mri",
+        "as a bayesian approximation representing model uncertainty in",
+        "self configuring method for deep learning based biomedical",
         "duplicate contamination inflates brain mri benchmark performance a",
-        "duplicate aware reproducible frozen feature benchmark for brain",
-        "domain aligned evidence guided learning for joint brain",
-        "for glioma diagnosis a task aware evaluation of",
-        "configuring method for deep learning based biomedical image",
+        "inflates brain mri benchmark performance a size matched",
+        "detection using convolutional deep learning methods and chosen",
         "a bayesian approximation representing model uncertainty in deep"
       ]
     }
