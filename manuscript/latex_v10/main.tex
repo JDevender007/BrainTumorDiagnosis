@@ -455,26 +455,6 @@ Vajjhala \emph{et al.} \cite{ref8} used frozen features with duplicate-aware fil
 \section{Conclusion}
 Duplicate-aware evaluation changes both the numbers and the conclusions on BRISC 2025: contamination is large, definition-dependent in its exact count, and sufficient to saturate ranking metrics; consumed-mask multitask learning genuinely helps classification; and gating, consistency, and disagreement mechanisms that appear plausible on clean data do not survive paired, corruption-conditional testing. The BraTS study adds a conditional lesson: modality-dropout training sacrifices complete-input Dice (0.7322 vs.\ 0.7595) for large gains when T2/FLAIR or T1n are missing. The protocol and measurements reported here --- cluster-grouped splitting, definition-matched reconciliation, threshold sensitivity, de-duplicated reporting, and degradation-conditional uncertainty analysis --- are intended as reusable minimum practice for paired brain-tumor benchmarks, and as a caution against mistaking benchmark leakage for modeling progress. The immediate next step is frozen-checkpoint external validation on an independent glioma cohort; until such evidence exists, deployment claims for any of the systems studied here would be premature.
 
-\appendix
-\section{Additional Methodological Notes}
-\textbf{A.1. Why threshold six?} The headline threshold is deliberately conservative (more removal than $\tau=4$); sensitivity analysis shows rankings robust across $\tau\in[0,10]$, while absolute dedup scores must be quoted with their $\tau$ and pool. \textbf{A.2. Why report both official and de-duplicated results?} They measure different evaluation populations and must never be combined into one value. \textbf{A.3. Why concatenation as reference?} It is simple, avoids learned reliability machinery, and was not beaten by any evaluated alternative. \textbf{A.4. Why is modality dropout not universally better?} Incomplete-input training trades complete-input performance for missing-input robustness; usefulness depends on expected sequence availability. \textbf{A.5. Why is external validation necessary?} Performance here does not guarantee performance across hospitals, scanners, protocols, or populations.
-
-\section*{Acknowledgment}
-The authors acknowledge the providers of the BRISC 2025 and BraTS 2024 datasets and the researchers whose previous work informed the study.
-
-Use of AI-assisted tools: AI-assisted tools were used to support literature organization, language editing, and aspects of code and manuscript preparation. The authors are responsible for the experimental design, execution, interpretation, and verification of the reported results.
-
-\section*{Declarations}
-\textbf{Ethics approval and consent.} This study is a retrospective secondary analysis of public, de-identified datasets. No new human-participant data were collected.
-
-\textbf{Data availability.} BRISC 2025 is publicly available under the dataset terms described in its associated publication \cite{ref20}. BraTS 2024 is distributed under challenge registration and data-use requirements \cite{ref22,ref23}. Derived split manifests and experimental result artifacts are retained in the project record; original restricted imaging data will not be redistributed.
-
-\textbf{Code availability.} The research implementation is maintained in the BrainTumorDiagnosis project repository (https://github.com/JDevender007/BrainTumorDiagnosis).
-
-\textbf{Competing interests.} The authors declare no competing interests.
-
-\textbf{Funding.} No external funding was received for this study.
-
 \begin{thebibliography}{00}
 \bibitem{ref1} J.~M. Drago \emph{et al.}, ``The Ritz adjoint method for MRI pulse design,'' \emph{IEEE Trans. Med. Imaging}, vol.~45, no.~9, pp.~4770--4783, Sep.~2026, doi: 10.1109/TMI.2026.3709056.
 \bibitem{ref2} C.-M. Feng \emph{et al.}, ``Multimodal transformer for accelerated MR imaging,'' \emph{IEEE Trans. Med. Imaging}, vol.~42, pp.~2804--2816, 2023, doi: 10.1109/TMI.2022.3180228.
