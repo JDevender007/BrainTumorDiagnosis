@@ -1,0 +1,238 @@
+{
+  "stats": {
+    "word_count": 9444,
+    "sentences": 587,
+    "sent_len_mean": 14.6,
+    "sent_len_sd": 10.2,
+    "sent_len_cv": 0.701,
+    "pct_sent_10_20_words": 39.5,
+    "lexical_diversity_ttr": 0.215,
+    "transition_per_1000w": {
+      "furthermore": 0.0,
+      "moreover": 0.0,
+      "additionally": 0.0,
+      "notably": 0.0,
+      "consequently": 0.21,
+      "therefore": 0.85,
+      "however": 0.32,
+      "in contrast": 0.0,
+      "for example": 0.0,
+      "in particular": 0.0,
+      "specifically": 0.0
+    },
+    "top_sentence_openers": [
+      [
+        "the study",
+        6
+      ],
+      [
+        "joint classification",
+        4
+      ],
+      [
+        "this study",
+        4
+      ],
+      [
+        "the present",
+        4
+      ],
+      [
+        "brats 2024",
+        4
+      ],
+      [
+        "the official",
+        4
+      ],
+      [
+        "duplicate aware",
+        3
+      ],
+      [
+        "near duplicate",
+        3
+      ]
+    ],
+    "top_trigrams": [
+      [
+        "'' in proc",
+        14
+      ],
+      [
+        "classification and segmentation",
+        13
+      ],
+      [
+        "doi 10 1109",
+        8
+      ],
+      [
+        "consumed mask multitask",
+        7
+      ],
+      [
+        "et al investigated",
+        7
+      ],
+      [
+        "on clean data",
+        7
+      ],
+      [
+        "author confirmation required",
+        7
+      ],
+      [
+        "2026 doi 10",
+        7
+      ],
+      [
+        "cluster training pool",
+        6
+      ],
+      [
+        "mask multitask learning",
+        6
+      ]
+    ],
+    "cite_keys": [
+      "ref1",
+      "ref10",
+      "ref11",
+      "ref12",
+      "ref13",
+      "ref14",
+      "ref15",
+      "ref16",
+      "ref17",
+      "ref18",
+      "ref19",
+      "ref2",
+      "ref20",
+      "ref21",
+      "ref22",
+      "ref23",
+      "ref24",
+      "ref25",
+      "ref26",
+      "ref27",
+      "ref28",
+      "ref29",
+      "ref3",
+      "ref30",
+      "ref31",
+      "ref32",
+      "ref33",
+      "ref34",
+      "ref35",
+      "ref4",
+      "ref5",
+      "ref6",
+      "ref7",
+      "ref8",
+      "ref9"
+    ],
+    "bib_keys": [
+      "ref1",
+      "ref10",
+      "ref11",
+      "ref12",
+      "ref13",
+      "ref14",
+      "ref15",
+      "ref16",
+      "ref17",
+      "ref18",
+      "ref19",
+      "ref2",
+      "ref20",
+      "ref21",
+      "ref22",
+      "ref23",
+      "ref24",
+      "ref25",
+      "ref26",
+      "ref27",
+      "ref28",
+      "ref29",
+      "ref3",
+      "ref30",
+      "ref31",
+      "ref32",
+      "ref33",
+      "ref34",
+      "ref35",
+      "ref4",
+      "ref5",
+      "ref6",
+      "ref7",
+      "ref8",
+      "ref9"
+    ],
+    "cited_not_listed": [],
+    "listed_not_cited": []
+  },
+  "overlap": {
+    "prior_versions_v5_v6_self": {
+      "target_8grams": 9395,
+      "overlap_8grams": 1220,
+      "overlap_pct_of_target": 12.99,
+      "example_overlaps": [
+        "0032 0 9871 0 0116 0 0235 0",
+        "imaging vol 34 no 10 pp 1993 2024",
+        "9871 0 0116 0 0235 0 8600 attention",
+        "set on which three independently trained systems achieve",
+        "0 521 and removing t1n by 0 137",
+        "6893 0 6509 9 78 9 56 2",
+        "9850 0 9766 0 8650 weighted ce 0",
+        "were specified in project documentation before the selective"
+      ]
+    },
+    "prior_version_v9_self": {
+      "target_8grams": 9395,
+      "overlap_8grams": 9035,
+      "overlap_pct_of_target": 96.17,
+      "example_overlaps": [
+        "imaging vol 34 no 10 pp 1993 2024",
+        "of clean accuracy mrrs is mrrs n i",
+        "and a clean is the corresponding clean accuracy",
+        "the hypotheses were documented before the selective experiments",
+        "3d u net reached wt tc et dice",
+        "same operation at threshold four against the full",
+        "encoded files remaining differences were considered implementation level",
+        "s contains segmentation entropy foreground probability mass the"
+      ]
+    },
+    "own_project_docs": {
+      "target_8grams": 9395,
+      "overlap_8grams": 171,
+      "overlap_pct_of_target": 1.82,
+      "example_overlaps": [
+        "0032 0 9871 0 0116 0 0235 0",
+        "et al missing modality aware calibration for trustworthy",
+        "9871 0 0116 0 0235 0 8600 attention",
+        "bates a gentle introduction to conformal prediction and",
+        "were specified in project documentation before the selective",
+        "ai for glioma diagnosis a task aware evaluation",
+        "kang et al thyroid nodule segmentation and classification",
+        "duplicate contamination inflates brain mri benchmark performance a"
+      ]
+    },
+    "references_bib_titles": {
+      "target_8grams": 9395,
+      "overlap_8grams": 80,
+      "overlap_pct_of_target": 0.85,
+      "example_overlaps": [
+        "ai for glioma diagnosis a task aware evaluation",
+        "bayesian approximation representing model uncertainty in deep learning",
+        "duplicate contamination inflates brain mri benchmark performance a",
+        "duplicate aware reproducible frozen feature benchmark for brain",
+        "domain aligned evidence guided learning for joint brain",
+        "for glioma diagnosis a task aware evaluation of",
+        "configuring method for deep learning based biomedical image",
+        "a bayesian approximation representing model uncertainty in deep"
+      ]
+    }
+  }
+}
