@@ -1,0 +1,191 @@
+\relax 
+\citation{ref1}
+\citation{ref2}
+\@writefile{toc}{\contentsline {section}{\numberline {I}Introduction}{1}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {I-A}}Background}{1}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {I-B}}Near-Duplicate Contamination in Brain MRI Datasets}{1}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {I-C}}Joint Classification and Segmentation}{2}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {I-D}}Uncertainty and Robustness}{2}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {I-E}}Volumetric Segmentation and Missing MRI Modalities}{2}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {I-F}}Research Gap}{2}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {I-G}}Research Objectives}{2}{}\protected@file@percent }
+\citation{ref3}
+\citation{ref4}
+\citation{ref10}
+\citation{ref11}
+\citation{ref12}
+\citation{ref5}
+\citation{ref7}
+\citation{ref9}
+\citation{ref8}
+\citation{ref6}
+\citation{ref13}
+\citation{ref14}
+\citation{ref15}
+\citation{ref16}
+\citation{ref17}
+\citation{ref18}
+\citation{ref19}
+\citation{ref33}
+\citation{ref32}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {I-H}}Research Questions}{3}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {I-I}}Research Contributions}{3}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {II}Related Work}{3}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-A}}Deep Learning for Brain MRI Analysis}{3}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-B}}Joint Classification and Segmentation}{3}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-C}}Duplicate Detection and Data Leakage}{3}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-D}}Uncertainty Estimation and Model Calibration}{3}{}\protected@file@percent }
+\citation{ref34}
+\citation{ref35}
+\citation{ref20}
+\citation{ref21,ref22}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-E}}Multimodal MRI and Missing-Modality Segmentation}{4}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-F}}Medical Imaging Evaluation Standards}{4}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {III}Materials and Methods}{4}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-A}}Study Design}{4}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-B}}Datasets}{4}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-B}1}BRISC 2025}{4}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-B}2}BraTS 2024}{4}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-C}}Duplicate Detection and Cluster Construction}{4}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-C}1}Motivation}{4}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-C}2}Perceptual Hashing}{4}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-C}3}Connected-Component Grouping}{4}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-C}4}Exact Duplicate Verification}{4}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-C}5}De-duplicated Evaluation}{4}{}\protected@file@percent }
+\citation{ref27}
+\citation{ref25}
+\citation{ref26}
+\citation{ref28}
+\citation{ref29}
+\citation{ref30}
+\citation{ref31}
+\citation{ref24}
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Multitask architecture. A shared encoder feeds a U-Net decoder; the predicted soft mask pools tumor-region features for the classification head. Fusion variants (gated, concatenated, attention) and the presence-consistency objective are ablated in Section~IV.}}{5}{}\protected@file@percent }
+\newlabel{fig:arch}{{1}{5}{}{figure.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-D}}Two-Dimensional Multitask Architecture}{5}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-D}1}Architecture Overview}{5}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-D}2}Predicted-Mask Pooling}{5}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-D}3}Global Feature Representation}{5}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-D}4}Concatenation Fusion}{5}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-D}5}Attention-Based Fusion}{5}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-D}6}Reliability-Gated Fusion}{5}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-D}7}Tumor-Presence Consistency}{5}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-E}}Training Objectives}{5}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-E}1}Classification Loss}{5}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-E}2}Segmentation Loss}{5}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-E}3}Presence-Consistency Loss}{5}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-E}4}Reliability Regression}{6}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-E}5}Combined Objective}{6}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-F}}Three-Dimensional BraTS Segmentation}{6}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-F}1}Volumetric Model}{6}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-F}2}Preprocessing}{6}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-F}3}Standard and Modality-Dropout Training}{6}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-F}4}Inference and Regions}{6}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-G}}Uncertainty Estimation}{6}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-G}1}Monte Carlo Dropout}{6}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-G}2}Deep Ensembles}{6}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-G}3}Temperature Scaling}{6}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-G}4}Predictive Entropy}{6}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-G}5}Selective Prediction}{6}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-G}6}Split-Conformal Prediction}{6}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-H}}Image Corruption and Robustness}{6}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-I}}Explainability Evaluation}{6}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-J}}Statistical Analysis}{6}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-K}}Training Configuration}{6}{}\protected@file@percent }
+\citation{ref8}
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces Cluster-grouped evaluation protocol and leakage reconciliation. Hash-threshold sensitivity of retained test size and accuracy is tabulated in Section~IV-A.}}{7}{}\protected@file@percent }
+\newlabel{fig:workflow}{{2}{7}{}{figure.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-L}}Reproducibility and Verification}{7}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {IV}Experiments and Results}{7}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-A}}Duplicate Contamination in BRISC 2025}{7}{}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Confusion matrix and ROC/PR curves for the reliability model on the official test. Tumor-versus-no-tumor AUC saturates at 1.000 for multitask arms; see Section~IV-F.}}{7}{}\protected@file@percent }
+\newlabel{fig:roc}{{3}{7}{}{figure.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-B}}Main BRISC Classification and Segmentation Results}{7}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {IV-B}1}Multitask Learning Performance}{7}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {IV-B}2}Fusion Comparison}{7}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {IV-B}3}Reliability-Gate Behaviour}{7}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {IV-B}4}Presence-Consistency Behaviour}{7}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-C}}Classification-Only Backbone Comparisons}{7}{}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {I}{\ignorespaces Duplicate-audit results}}{8}{}\protected@file@percent }
+\newlabel{tab:audit}{{I}{8}{}{table.1}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {II}{\ignorespaces Main results on the official BRISC test set (mean $\pm $ SD, 3 seeds)}}{8}{}\protected@file@percent }
+\newlabel{tab:main}{{II}{8}{}{table.2}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces Corruption robustness (MRRS) by model on held-out validation. The reliability gate does not improve retention over concatenation.}}{8}{}\protected@file@percent }
+\newlabel{fig:robust}{{4}{8}{}{figure.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-D}}Corruption Robustness}{8}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-E}}Calibration and Selective Prediction}{8}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-F}}AUC Saturation}{8}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-G}}BraTS 2024 Volumetric Segmentation}{8}{}\protected@file@percent }
+\citation{ref8,ref6}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-H}}Missing-Modality Evaluation}{9}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-I}}Reduced-Data Experiments}{9}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-J}}Supplementary Configuration Ablations}{9}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {IV-J}1}Segmentation-Only Decomposition}{9}{}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces Grad-CAM examples with ground-truth masks (top) and lowest-confidence failures (bottom). Pituitary localization fails; see text.}}{9}{}\protected@file@percent }
+\newlabel{fig:gradcam}{{5}{9}{}{figure.5}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-K}}Explainability Results}{9}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-L}}Counterfactual Utility-Gated Exchange}{9}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {V}Discussion}{9}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-A}}Duplicate-Aware Evaluation Changes Interpretation}{9}{}\protected@file@percent }
+\citation{ref7}
+\citation{ref11}
+\@writefile{lot}{\contentsline {table}{\numberline {III}{\ignorespaces BraTS full-protocol segmentation results (test $n=32$, 4 seeds/arm, patch 96; mean across seeds)}}{10}{}\protected@file@percent }
+\newlabel{tab:brats}{{III}{10}{}{table.3}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {IV}{\ignorespaces Supplementary single-seed configurations (seed 42; official test $n=1{,}000$, de-duplicated $n=598$)}}{10}{}\protected@file@percent }
+\newlabel{tab:supp}{{IV}{10}{}{table.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-B}}Consumed-Mask Multitask Learning Improves Classification}{10}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-C}}More Complex Fusion Does Not Guarantee Better Performance}{10}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-D}}Robustness and Calibration Must Be Evaluated Together}{10}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-E}}Disagreement Is Not Universally Better Than Entropy}{10}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-F}}Conformal Prediction Requires Careful Interpretation}{10}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-G}}Missing-Modality Training Has a Conditional Benefit}{10}{}\protected@file@percent }
+\citation{ref8}
+\citation{ref6}
+\citation{ref6}
+\citation{ref8}
+\citation{ref23}
+\citation{ref8}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-H}}Backbone and Training-Configuration Findings}{11}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-I}}Explainability Does Not Establish Clinical Reasoning}{11}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-J}}Comparison With Previous Studies}{11}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-K}}Practical Implications}{11}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {VI}Limitations}{11}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {VII}Future Work}{11}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {VIII}Conclusion}{11}{}\protected@file@percent }
+\bibcite{ref1}{1}
+\bibcite{ref2}{2}
+\bibcite{ref3}{3}
+\bibcite{ref4}{4}
+\bibcite{ref5}{5}
+\bibcite{ref6}{6}
+\bibcite{ref7}{7}
+\bibcite{ref8}{8}
+\bibcite{ref9}{9}
+\bibcite{ref10}{10}
+\bibcite{ref11}{11}
+\bibcite{ref12}{12}
+\bibcite{ref13}{13}
+\bibcite{ref14}{14}
+\bibcite{ref15}{15}
+\bibcite{ref16}{16}
+\bibcite{ref17}{17}
+\bibcite{ref18}{18}
+\bibcite{ref19}{19}
+\bibcite{ref20}{20}
+\bibcite{ref21}{21}
+\bibcite{ref22}{22}
+\bibcite{ref23}{23}
+\bibcite{ref24}{24}
+\bibcite{ref25}{25}
+\bibcite{ref26}{26}
+\bibcite{ref27}{27}
+\bibcite{ref28}{28}
+\bibcite{ref29}{29}
+\bibcite{ref30}{30}
+\bibcite{ref31}{31}
+\bibcite{ref32}{32}
+\bibcite{ref33}{33}
+\bibcite{ref34}{34}
+\bibcite{ref35}{35}
+\@writefile{toc}{\contentsline {section}{References}{12}{}\protected@file@percent }
+\gdef \@abspage@last{12}

@@ -74,9 +74,10 @@ paras = doc.paragraphs
 # ---------- author separator ----------
 author = next(p for p in paras if p.style.name == "Author")
 author.text = ""
-r = author.add_run("J. Devender"); r.font.name = FONT; r.font.size = Pt(11)
-r = author.add_run("\u2003\u2003\u2003");
-r = author.add_run("M. Vinoth"); r.font.name = FONT; r.font.size = Pt(11)
+for i, name in enumerate(("J. Devender", "M. Vinoth", "Ravichandran M.")):
+    if i:
+        author.add_run("\u2003\u2003")
+    r = author.add_run(name); r.font.name = FONT; r.font.size = Pt(11)
 
 # ---------- abstract run-in ----------
 abs_head = next(p for p in paras if p.style.name == "Heading 1" and p.text.strip() == "Abstract")
