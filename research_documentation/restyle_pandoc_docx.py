@@ -198,5 +198,42 @@ for p in doc.paragraphs:
         for rr in p.runs:
             rr.font.size = Pt(8); rr.font.name = FONT
 
+# ---------- rebuild the reference list (pandoc merged all 35 into one paragraph) ----------
+tex_src = pathlib.Path("manuscript/latex_v10/main.tex").read_text(encoding="utf-8")
+bib_entries = re.findall(r"\\bibitem\{([^}]*)\}(.*?)(?=\\bibitem|\\end\{thebibliography\})", tex_src, flags=re.S)
+print("bib entries in tex:", len(bib_entries))
+
+def clean_latex(s):
+    s = s.replace("---", "\u2014").replace("--", "\u2013").replace("~", " ")
+    s = s.replace("``", "\u201c").replace("''", "\u201d")
+    s = re.sub(r"\\(?:emph|textit)\{([^{}]*)\}", r"\1", s)
+    s = re.sub(r"\\[a-zA-Z]+\*?(\[[^\]]*\])?(\{[^{}]*\})?", "", s)
+    s = s.replace("{", "").replace("}", "")
+    s = s.replace("\x01", "%").replace("\x02", "&")
+    s = s.replace(r"\%", "%").replace(r"\&", "&").replace(r"\_", "_")
+    return re.sub(r"\s+", " ", s).strip()
+
+# remove the merged references paragraph(s)
+for p in list(doc.paragraphs):
+    if "Maier-Hein" in p.text and len(p.text) > 1000:
+        p._element.getparent().remove(p._element)
+        print("removed merged references paragraph")
+
+head = doc.add_paragraph()
+head.alignment = WD_ALIGN_PARAGRAPH.CENTER
+head.paragraph_format.space_before = Pt(10)
+head.paragraph_format.space_after = Pt(4)
+rh = head.add_run("References")
+rh.bold = True; rh.font.small_caps = True; rh.font.size = Pt(9); rh.font.name = FONT
+
+for i, (key, raw) in enumerate(bib_entries, start=1):
+    rp = doc.add_paragraph()
+    rp.paragraph_format.left_indent = Inches(0.22)
+    rp.paragraph_format.first_line_indent = Inches(-0.22)
+    rp.paragraph_format.space_after = Pt(2)
+    rp.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
+    run = rp.add_run(f"[{i}] " + clean_latex(raw))
+    run.font.size = Pt(8); run.font.name = FONT
+
 doc.save(OUT)
 print("wrote", OUT, OUT.stat().st_size, "bytes")
