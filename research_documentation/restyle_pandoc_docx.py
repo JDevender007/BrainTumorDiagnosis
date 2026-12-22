@@ -74,7 +74,7 @@ paras = doc.paragraphs
 # ---------- author separator ----------
 author = next(p for p in paras if p.style.name == "Author")
 author.text = ""
-for i, name in enumerate(("J. Devender", "M. Vinoth", "Ravichandran M.")):
+for i, name in enumerate(("J. Devender", "M. Vinoth", "M. Ravichandran")):
     if i:
         author.add_run("\u2003\u2003")
     r = author.add_run(name); r.font.name = FONT; r.font.size = Pt(11)
